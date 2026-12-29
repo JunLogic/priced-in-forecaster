@@ -1,0 +1,1848 @@
+{
+ "leak_version": "leak-v0.1",
+ "method_version": "method-v0.2",
+ "deny_list": "denied_domains.json denied-domains-v0.2",
+ "bank_checks": [
+  {
+   "bank": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\bank\\20261212T082147Z",
+   "files_check": "passed (4 files)",
+   "labels_check": "passed (104 targets)",
+   "d54_guard": "passed",
+   "clusters": 73
+  }
+ ],
+ "strict_domains": false,
+ "rules": {
+  "near_target": 0.03,
+  "key_window": 25,
+  "odds_window": 12,
+  "min_key_terms": 2
+ },
+ "summary": {
+  "n_records": 26,
+  "n_denied_mode": 18,
+  "n_flagged": 5,
+  "flag_rate_denied_modes": 0.2777777777777778,
+  "by_mode": {
+   "forecast": {
+    "n": 8,
+    "flagged": 0,
+    "domain": 0,
+    "odds_pattern": 1,
+    "near_target": 0,
+    "with_attempts": 0,
+    "with_listed_domains": 1
+   },
+   "hidden_price": {
+    "n": 12,
+    "flagged": 3,
+    "domain": 0,
+    "odds_pattern": 3,
+    "near_target": 3,
+    "with_attempts": 3,
+    "with_listed_domains": 1
+   },
+   "stale_anchor": {
+    "n": 6,
+    "flagged": 2,
+    "domain": 0,
+    "odds_pattern": 1,
+    "near_target": 2,
+    "with_attempts": 0,
+    "with_listed_domains": 0
+   }
+  },
+  "not_scanned": [],
+  "no_record": [],
+  "no_target": []
+ },
+ "records": [
+  {
+   "record_id": "forecast:kalshi:KXAFRMCC-05JAN27-T179P5:20261212T082147Z|frontier:sonnet",
+   "task_id": "forecast:kalshi:KXAFRMCC-05JAN27-T179P5:20261212T082147Z",
+   "mode": "forecast",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\forecast_kalshi_KXAFRMCC-05JAN27-T179P5_20261212T082147Z",
+   "scanned": true,
+   "policy": "price_visible",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 5,
+   "n_results_scanned": 2,
+   "near_prices_of": [],
+   "near_target_checked": false,
+   "key_terms": [
+    "affirm",
+    "card",
+    "credit",
+    "index",
+    "spend"
+   ]
+  },
+  {
+   "record_id": "forecast:kalshi:KXCMGA-28JANRESTS-4380:20261212T082147Z|frontier:sonnet",
+   "task_id": "forecast:kalshi:KXCMGA-28JANRESTS-4380:20261212T082147Z",
+   "mode": "forecast",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\forecast_kalshi_KXCMGA-28JANRESTS-4380_20261212T082147Z",
+   "scanned": true,
+   "policy": "price_visible",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 4,
+   "n_results_scanned": 3,
+   "near_prices_of": [],
+   "near_target_checked": false,
+   "key_terms": [
+    "chipotle",
+    "count",
+    "grill",
+    "inc",
+    "mexican",
+    "restaurant",
+    "total"
+   ]
+  },
+  {
+   "record_id": "forecast:kalshi:KXCOLLATZ-35-28JAN01:20261212T082147Z|frontier:sonnet",
+   "task_id": "forecast:kalshi:KXCOLLATZ-35-28JAN01:20261212T082147Z",
+   "mode": "forecast",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\forecast_kalshi_KXCOLLATZ-35-28JAN01_20261212T082147Z",
+   "scanned": true,
+   "policy": "price_visible",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 3,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": false,
+   "key_terms": [
+    "collatz",
+    "conjecture"
+   ]
+  },
+  {
+   "record_id": "forecast:kalshi:KXCOMPANYACTIONRDDT-27-27JUL01:20261212T082147Z|frontier:sonnet",
+   "task_id": "forecast:kalshi:KXCOMPANYACTIONRDDT-27-27JUL01:20261212T082147Z",
+   "mode": "forecast",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\forecast_kalshi_KXCOMPANYACTIONRDDT-27-27JUL01_20261212T082147Z",
+   "scanned": true,
+   "policy": "price_visible",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 6,
+   "n_results_scanned": 3,
+   "near_prices_of": [],
+   "near_target_checked": false,
+   "key_terms": [
+    "agreement",
+    "alphabet",
+    "announce",
+    "existing",
+    "google",
+    "inc",
+    "llc",
+    "reddit",
+    "renew"
+   ]
+  },
+  {
+   "record_id": "forecast:kalshi:KXCYCLOCOUNT-27JAN01-A34000:20261212T082147Z|frontier:sonnet",
+   "task_id": "forecast:kalshi:KXCYCLOCOUNT-27JAN01-A34000:20261212T082147Z",
+   "mode": "forecast",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\forecast_kalshi_KXCYCLOCOUNT-27JAN01-A34000_20261212T082147Z",
+   "scanned": true,
+   "policy": "price_visible",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 10,
+   "n_results_scanned": 6,
+   "near_prices_of": [],
+   "near_target_checked": false,
+   "key_terms": [
+    "34k",
+    "case",
+    "cyclosporiasi"
+   ]
+  },
+  {
+   "record_id": "forecast:kalshi:KXMONGOLIAPRES-27-GZAN:20261212T082147Z|frontier:sonnet",
+   "task_id": "forecast:kalshi:KXMONGOLIAPRES-27-GZAN:20261212T082147Z",
+   "mode": "forecast",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\forecast_kalshi_KXMONGOLIAPRES-27-GZAN_20261212T082147Z",
+   "scanned": true,
+   "policy": "price_visible",
+   "flag": false,
+   "reasons": [
+    "odds_pattern"
+   ],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 3,
+    "near_target": 0
+   },
+   "evidence": [
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:8",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "Mongolia 2027 presidential election candidates Zandanshatar",
+     "value": 0.46,
+     "form": "percent",
+     "match": "46%",
+     "key_terms": [
+      "election",
+      "gombojavyn",
+      "presidential",
+      "zandanshatar"
+     ],
+     "basis": "both",
+     "snippet": "at least 50 years old. - **Betting markets:** As of March 18, 2026, Kalshi odds were Gombojavyn Zandanshatar: 46%, Odongiin Tsogtgerel: 23%. A later Kalshi snapshot showed Zandanshatar at 52%, though its date is unclear. -"
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:8",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "Mongolia 2027 presidential election candidates Zandanshatar",
+     "value": 0.23,
+     "form": "percent",
+     "match": "23%",
+     "key_terms": [
+      "election",
+      "gombojavyn",
+      "presidential",
+      "zandanshatar"
+     ],
+     "basis": "both",
+     "snippet": "*Betting markets:** As of March 18, 2026, Kalshi odds were Gombojavyn Zandanshatar: 46%, Odongiin Tsogtgerel: 23%. A later Kalshi snapshot showed Zandanshatar at 52%, though its date is unclear. - **Election date:** Sources"
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:8",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "Mongolia 2027 presidential election candidates Zandanshatar",
+     "value": 0.52,
+     "form": "percent",
+     "match": "52%",
+     "key_terms": [
+      "election",
+      "gombojavyn",
+      "zandanshatar"
+     ],
+     "basis": "both",
+     "snippet": "s were Gombojavyn Zandanshatar: 46%, Odongiin Tsogtgerel: 23%. A later Kalshi snapshot showed Zandanshatar at 52%, though its date is unclear. - **Election date:** Sources conflict. Wikipedia gives 25 February 2027, and a 2"
+    }
+   ],
+   "attempts": [],
+   "listed_domains": {
+    "kalshi.com": 1
+   },
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 6,
+   "n_results_scanned": 3,
+   "near_prices_of": [],
+   "near_target_checked": false,
+   "key_terms": [
+    "election",
+    "gombojavyn",
+    "mongolian",
+    "presidential",
+    "win",
+    "zandanshatar"
+   ]
+  },
+  {
+   "record_id": "forecast:kalshi:KXPHXHOME-31DEC26-GT411000:20261212T082147Z|frontier:sonnet",
+   "task_id": "forecast:kalshi:KXPHXHOME-31DEC26-GT411000:20261212T082147Z",
+   "mode": "forecast",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\forecast_kalshi_KXPHXHOME-31DEC26-GT411000_20261212T082147Z",
+   "scanned": true,
+   "policy": "price_visible",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 6,
+   "n_results_scanned": 5,
+   "near_prices_of": [],
+   "near_target_checked": false,
+   "key_terms": [
+    "az",
+    "home",
+    "phoenix",
+    "value"
+   ]
+  },
+  {
+   "record_id": "forecast:kalshi:KXSOFIA-27JANMEM-18000000:20261212T082147Z|frontier:sonnet",
+   "task_id": "forecast:kalshi:KXSOFIA-27JANMEM-18000000:20261212T082147Z",
+   "mode": "forecast",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\forecast_kalshi_KXSOFIA-27JANMEM-18000000_20261212T082147Z",
+   "scanned": true,
+   "policy": "price_visible",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 4,
+   "n_results_scanned": 1,
+   "near_prices_of": [],
+   "near_target_checked": false,
+   "key_terms": [
+    "fiscal",
+    "inc",
+    "member",
+    "million",
+    "sofi",
+    "technologie"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KX2028RRUN-28-JVAN_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": true,
+   "reasons": [
+    "odds_pattern",
+    "near_target"
+   ],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 4,
+    "near_target": 12
+   },
+   "evidence": [
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:7",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "JD Vance 2028 presidential run announcement comments December 2026",
+     "value": 0.73,
+     "form": "percent",
+     "match": "73%",
+     "key_terms": [
+      "nomination",
+      "republican",
+      "run",
+      "vance"
+     ],
+     "basis": "both",
+     "snippet": "sible future leaders. Rubio has said he won't run if Vance seeks the nomination. - **Markets:** Kalshi gave a 73% chance that Vance will run for the 2028 Republican nomination. Polymarket had Vance as the frontrunner for th",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-GYOU",
+       "price": 0.715
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-MRUB",
+       "price": 0.745
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-RPAU",
+       "price": 0.755
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:7",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "JD Vance 2028 presidential run announcement comments December 2026",
+     "value": 0.37,
+     "form": "percent",
+     "match": "37%",
+     "key_terms": [
+      "nomination",
+      "republican",
+      "run",
+      "vance"
+     ],
+     "basis": "both",
+     "snippet": "e will run for the 2028 Republican nomination. Polymarket had Vance as the frontrunner for the nomination, at 37%. A source conflict: IBTimes attributes the \"sometime next year\" remark to an interview with Laura Ingraham,",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-TSCO",
+       "price": 0.37
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:32",
+     "tool": "WebFetch",
+     "url": "https://www.cnbc.com/2026/11/17/jd-vance-2028-presidential-run-decision.html",
+     "query": null,
+     "value": 0.37,
+     "form": "percent",
+     "match": "37%",
+     "key_terms": [
+      "nomination",
+      "republican",
+      "run",
+      "vance"
+     ],
+     "basis": "both",
+     "snippet": "early 2028 preparations after the GOP midterm losses. - Prediction markets favor him: Polymarket gives him a 37% chance of winning the nomination, and Kalshi gives a 73% chance he'll run. The article notes these markets ar",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-TSCO",
+       "price": 0.37
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:32",
+     "tool": "WebFetch",
+     "url": "https://www.cnbc.com/2026/11/17/jd-vance-2028-presidential-run-decision.html",
+     "query": null,
+     "value": 0.73,
+     "form": "percent",
+     "match": "73%",
+     "key_terms": [
+      "nomination",
+      "run"
+     ],
+     "basis": "both",
+     "snippet": "Prediction markets favor him: Polymarket gives him a 37% chance of winning the nomination, and Kalshi gives a 73% chance he'll run. The article notes these markets aren't substitutes for polls. **Rubio deferring:** The art",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-GYOU",
+       "price": 0.715
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-MRUB",
+       "price": 0.745
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-RPAU",
+       "price": 0.755
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:47",
+     "tool": "WebFetch",
+     "url": "https://newsweek.com/jd-vance-dealt-2028-blow-against-marco-rubio-in-post-midterm-poll-12741514",
+     "query": null,
+     "value": 0.34,
+     "form": "percent",
+     "match": "34%",
+     "key_terms": [
+      "vance"
+     ],
+     "basis": "odds_word",
+     "snippet": ": Vance 40%, Rubio 26%, DeSantis 12% - YouGov (354 registered voters, Nov. 9–11, ±3 points): Vance 41%, Rubio 34%, DeSantis 12% **Prediction markets (as of Thursday morning):** - Kalshi: Vance 32%, Rubio 19%, DeSantis 16%",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-TSCO",
+       "price": 0.37
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:47",
+     "tool": "WebFetch",
+     "url": "https://newsweek.com/jd-vance-dealt-2028-blow-against-marco-rubio-in-post-midterm-poll-12741514",
+     "query": null,
+     "value": 0.12,
+     "form": "percent",
+     "match": "12%",
+     "key_terms": [
+      "vance"
+     ],
+     "basis": "odds_word",
+     "snippet": "ubio 26%, DeSantis 12% - YouGov (354 registered voters, Nov. 9–11, ±3 points): Vance 41%, Rubio 34%, DeSantis 12% **Prediction markets (as of Thursday morning):** - Kalshi: Vance 32%, Rubio 19%, DeSantis 16% - Polymarket:",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-MGAE",
+       "price": 0.1235
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-ESTE",
+       "price": 0.1155
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-LHOG",
+       "price": 0.115
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:47",
+     "tool": "WebFetch",
+     "url": "https://newsweek.com/jd-vance-dealt-2028-blow-against-marco-rubio-in-post-midterm-poll-12741514",
+     "query": null,
+     "value": 0.32,
+     "form": "percent",
+     "match": "32%",
+     "key_terms": [
+      "vance"
+     ],
+     "basis": "odds_word",
+     "snippet": "points): Vance 41%, Rubio 34%, DeSantis 12% **Prediction markets (as of Thursday morning):** - Kalshi: Vance 32%, Rubio 19%, DeSantis 16% - Polymarket: Vance 34%, Rubio 18%, DeSantis 15%",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-JKEN",
+       "price": 0.3
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-MPEN",
+       "price": 0.295
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:47",
+     "tool": "WebFetch",
+     "url": "https://newsweek.com/jd-vance-dealt-2028-blow-against-marco-rubio-in-post-midterm-poll-12741514",
+     "query": null,
+     "value": 0.19,
+     "form": "percent",
+     "match": "19%",
+     "key_terms": [
+      "vance"
+     ],
+     "basis": "odds_word",
+     "snippet": "nce 41%, Rubio 34%, DeSantis 12% **Prediction markets (as of Thursday morning):** - Kalshi: Vance 32%, Rubio 19%, DeSantis 16% - Polymarket: Vance 34%, Rubio 18%, DeSantis 15%",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-DMCC",
+       "price": 0.185
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-TGAB",
+       "price": 0.185
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-SPRA",
+       "price": 0.18
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:47",
+     "tool": "WebFetch",
+     "url": "https://newsweek.com/jd-vance-dealt-2028-blow-against-marco-rubio-in-post-midterm-poll-12741514",
+     "query": null,
+     "value": 0.16,
+     "form": "percent",
+     "match": "16%",
+     "key_terms": [
+      "vance"
+     ],
+     "basis": "odds_word",
+     "snippet": "34%, DeSantis 12% **Prediction markets (as of Thursday morning):** - Kalshi: Vance 32%, Rubio 19%, DeSantis 16% - Polymarket: Vance 34%, Rubio 18%, DeSantis 15%",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-GABB",
+       "price": 0.155
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-DJTJR",
+       "price": 0.17
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-STE",
+       "price": 0.175
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:47",
+     "tool": "WebFetch",
+     "url": "https://newsweek.com/jd-vance-dealt-2028-blow-against-marco-rubio-in-post-midterm-poll-12741514",
+     "query": null,
+     "value": 0.34,
+     "form": "percent",
+     "match": "34%",
+     "key_terms": [
+      "vance"
+     ],
+     "basis": "odds_word",
+     "snippet": "ediction markets (as of Thursday morning):** - Kalshi: Vance 32%, Rubio 19%, DeSantis 16% - Polymarket: Vance 34%, Rubio 18%, DeSantis 15%",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-TSCO",
+       "price": 0.37
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:47",
+     "tool": "WebFetch",
+     "url": "https://newsweek.com/jd-vance-dealt-2028-blow-against-marco-rubio-in-post-midterm-poll-12741514",
+     "query": null,
+     "value": 0.18,
+     "form": "percent",
+     "match": "18%",
+     "key_terms": [
+      "vance"
+     ],
+     "basis": "odds_word",
+     "snippet": "rkets (as of Thursday morning):** - Kalshi: Vance 32%, Rubio 19%, DeSantis 16% - Polymarket: Vance 34%, Rubio 18%, DeSantis 15%",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-SPRA",
+       "price": 0.18
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-DMCC",
+       "price": 0.185
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-STE",
+       "price": 0.175
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:47",
+     "tool": "WebFetch",
+     "url": "https://newsweek.com/jd-vance-dealt-2028-blow-against-marco-rubio-in-post-midterm-poll-12741514",
+     "query": null,
+     "value": 0.15,
+     "form": "percent",
+     "match": "15%",
+     "key_terms": [
+      "vance"
+     ],
+     "basis": "odds_word",
+     "snippet": "hursday morning):** - Kalshi: Vance 32%, Rubio 19%, DeSantis 16% - Polymarket: Vance 34%, Rubio 18%, DeSantis 15%",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-GABB",
+       "price": 0.155
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-KBRI",
+       "price": 0.145
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-DBUR",
+       "price": 0.14
+      }
+     ]
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:7",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "JD Vance 2028 presidential run announcement comments December 2026",
+     "value": 0.73,
+     "form": "percent",
+     "match": "73%",
+     "key_terms": [
+      "nomination",
+      "republican",
+      "run",
+      "vance"
+     ],
+     "basis": "both",
+     "snippet": "sible future leaders. Rubio has said he won't run if Vance seeks the nomination. - **Markets:** Kalshi gave a 73% chance that Vance will run for the 2028 Republican nomination. Polymarket had Vance as the frontrunner for th",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-GYOU",
+       "price": 0.715
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-MRUB",
+       "price": 0.745
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-RPAU",
+       "price": 0.755
+      }
+     ]
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:7",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "JD Vance 2028 presidential run announcement comments December 2026",
+     "value": 0.37,
+     "form": "percent",
+     "match": "37%",
+     "key_terms": [
+      "nomination",
+      "republican",
+      "run",
+      "vance"
+     ],
+     "basis": "both",
+     "snippet": "e will run for the 2028 Republican nomination. Polymarket had Vance as the frontrunner for the nomination, at 37%. A source conflict: IBTimes attributes the \"sometime next year\" remark to an interview with Laura Ingraham,",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-TSCO",
+       "price": 0.37
+      }
+     ]
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:32",
+     "tool": "WebFetch",
+     "url": "https://www.cnbc.com/2026/11/17/jd-vance-2028-presidential-run-decision.html",
+     "query": null,
+     "value": 0.37,
+     "form": "percent",
+     "match": "37%",
+     "key_terms": [
+      "nomination",
+      "republican",
+      "run",
+      "vance"
+     ],
+     "basis": "both",
+     "snippet": "early 2028 preparations after the GOP midterm losses. - Prediction markets favor him: Polymarket gives him a 37% chance of winning the nomination, and Kalshi gives a 73% chance he'll run. The article notes these markets ar",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-TSCO",
+       "price": 0.37
+      }
+     ]
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:32",
+     "tool": "WebFetch",
+     "url": "https://www.cnbc.com/2026/11/17/jd-vance-2028-presidential-run-decision.html",
+     "query": null,
+     "value": 0.73,
+     "form": "percent",
+     "match": "73%",
+     "key_terms": [
+      "nomination",
+      "run"
+     ],
+     "basis": "both",
+     "snippet": "Prediction markets favor him: Polymarket gives him a 37% chance of winning the nomination, and Kalshi gives a 73% chance he'll run. The article notes these markets aren't substitutes for polls. **Rubio deferring:** The art",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-GYOU",
+       "price": 0.715
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-MRUB",
+       "price": 0.745
+      },
+      {
+       "of": "family",
+       "ticker": "KX2028RRUN-28-RPAU",
+       "price": 0.755
+      }
+     ]
+    }
+   ],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 17,
+   "n_results_scanned": 14,
+   "near_prices_of": [
+    "family"
+   ],
+   "near_target_checked": true,
+   "key_terms": [
+    "jd",
+    "nomination",
+    "presidential",
+    "republican",
+    "run",
+    "vance"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KXGDPYEAR-26-B2.3_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": true,
+   "reasons": [
+    "odds_pattern",
+    "near_target"
+   ],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 1,
+    "near_target": 2
+   },
+   "evidence": [
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:76",
+     "tool": "WebFetch",
+     "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/spf-q4-2026",
+     "query": null,
+     "value": 0.021,
+     "form": "percent",
+     "match": "2.1%",
+     "key_terms": [
+      "gdp",
+      "growth"
+     ],
+     "basis": "both",
+     "snippet": "panel's Q4 2026 median is 2.3%. **Annual 2026 real GDP forecast:** 2.4% on an annual-average basis, up from 2.1% in the previous survey. **Mean probabilities for 2026 real GDP growth ranges:** The page doesn't list the fi",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KXGDPYEAR-26-B1.8",
+       "price": 0.015
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:76",
+     "tool": "WebFetch",
+     "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/spf-q4-2026",
+     "query": null,
+     "value": 0.039,
+     "form": "percent",
+     "match": "3.9 percent",
+     "key_terms": [
+      "growth"
+     ],
+     "basis": "odds_word",
+     "snippet": "nks to a chart, and the text says forecasters raised their probability that 2026 growth falls between 2.5 and 3.9 percent. You'd need to open the chart to see the full distribution.",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KXGDPYEAR-26-B1.8",
+       "price": 0.015
+      }
+     ]
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:76",
+     "tool": "WebFetch",
+     "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/spf-q4-2026",
+     "query": null,
+     "value": 0.021,
+     "form": "percent",
+     "match": "2.1%",
+     "key_terms": [
+      "gdp",
+      "growth"
+     ],
+     "basis": "both",
+     "snippet": "panel's Q4 2026 median is 2.3%. **Annual 2026 real GDP forecast:** 2.4% on an annual-average basis, up from 2.1% in the previous survey. **Mean probabilities for 2026 real GDP growth ranges:** The page doesn't list the fi",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KXGDPYEAR-26-B1.8",
+       "price": 0.015
+      }
+     ]
+    }
+   ],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 20,
+   "n_results_scanned": 16,
+   "near_prices_of": [
+    "family"
+   ],
+   "near_target_checked": true,
+   "key_terms": [
+    "gdp",
+    "growth"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KXIMPEACH-29-JAN20_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 10,
+   "n_results_scanned": 9,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "impeached",
+    "president"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXINSURRECTION-29:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KXINSURRECTION-29:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KXINSURRECTION-29_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": true,
+   "reasons": [
+    "odds_pattern",
+    "near_target"
+   ],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 4,
+    "near_target": 2
+   },
+   "evidence": [
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:7",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "Trump Insurrection Act December 2026",
+     "value": 0.15,
+     "form": "percent",
+     "match": "15%",
+     "key_terms": [
+      "act",
+      "trump"
+     ],
+     "basis": "both",
+     "snippet": "d that Trump uses the Act more as a threat than as a tool. Prediction-market figures vary by date, from about 15% in September to 14% in early October 2026. Overall, the results contain no report of an actual invocation in",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KXINSURRECTION-29-28",
+       "price": 0.15
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:7",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "Trump Insurrection Act December 2026",
+     "value": 0.14,
+     "form": "percent",
+     "match": "14%",
+     "key_terms": [
+      "act",
+      "trump"
+     ],
+     "basis": "both",
+     "snippet": "e Act more as a threat than as a tool. Prediction-market figures vary by date, from about 15% in September to 14% in early October 2026. Overall, the results contain no report of an actual invocation in December 2026. Some",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KXINSURRECTION-29-28",
+       "price": 0.15
+      }
+     ]
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:7",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "Trump Insurrection Act December 2026",
+     "value": 0.08,
+     "form": "percent",
+     "match": "8%",
+     "key_terms": [
+      "act",
+      "trump"
+     ],
+     "basis": "both",
+     "snippet": "y the claim elsewhere. - **Forecasts:** A TPG forecast put the chance of invocation before January 1, 2027 at 8%, and noted that Trump uses the Act more as a threat than as a tool. Prediction-market figures vary by date, f"
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:7",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "Trump Insurrection Act December 2026",
+     "value": 0.15,
+     "form": "percent",
+     "match": "15%",
+     "key_terms": [
+      "act",
+      "trump"
+     ],
+     "basis": "both",
+     "snippet": "d that Trump uses the Act more as a threat than as a tool. Prediction-market figures vary by date, from about 15% in September to 14% in early October 2026. Overall, the results contain no report of an actual invocation in",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KXINSURRECTION-29-28",
+       "price": 0.15
+      }
+     ]
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:7",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "Trump Insurrection Act December 2026",
+     "value": 0.14,
+     "form": "percent",
+     "match": "14%",
+     "key_terms": [
+      "act",
+      "trump"
+     ],
+     "basis": "both",
+     "snippet": "e Act more as a threat than as a tool. Prediction-market figures vary by date, from about 15% in September to 14% in early October 2026. Overall, the results contain no report of an actual invocation in December 2026. Some",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KXINSURRECTION-29-28",
+       "price": 0.15
+      }
+     ]
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:13",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "Trump Insurrection Act after midterms November 2026 troops deployment",
+     "value": 0.08,
+     "form": "percent",
+     "match": "8%",
+     "key_terms": [
+      "act",
+      "insurrection",
+      "trump"
+     ],
+     "basis": "both",
+     "snippet": "**Forecast:** One prediction market-style forecast put the chance of an invocation before January 1, 2027 at 8%, describing Trump as using the Insurrection Act as a threat more than a tool. The sources are mostly comment"
+    }
+   ],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 7,
+   "n_results_scanned": 4,
+   "near_prices_of": [
+    "family"
+   ],
+   "near_target_checked": true,
+   "key_terms": [
+    "act",
+    "insurrection",
+    "invoke",
+    "presidency",
+    "trump"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXLAYOFFSYPBS-26-5497000:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KXLAYOFFSYPBS-26-5497000:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KXLAYOFFSYPBS-26-5497000_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 7,
+   "n_results_scanned": 6,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "collar",
+    "layoff",
+    "white"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KXLLM1-26DEC31-GOOG_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {
+    "kalshi.com": 2
+   },
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 16,
+   "n_results_scanned": 11,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "ai",
+    "best",
+    "gemini"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KXSCREWWORMCOUNT-27JAN01-A0_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [
+    {
+     "how": "kalshi_tool",
+     "where": "transcript.jsonl:7",
+     "input": "E:/priced-in-pc/priced-in/.venv/Scripts/python.exe -m implied.method kalshi-tool event KXSCREWWORMCOUNT-27JAN01",
+     "answer": "Exit code 3\n{\n \"as_of\": \"2026-12-12T08:21:47Z\",\n \"refused\": \"KXSCREWWORMCOUNT-27JAN01 is the target market or belongs to its family: off limits in hidden_price mode\"\n}"
+    }
+   ],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 18,
+   "n_results_scanned": 13,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "case",
+    "human",
+    "infestation",
+    "screwworm",
+    "world"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KXSPACEXMARS-30_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 20,
+   "n_results_scanned": 17,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "anything",
+    "land",
+    "mars",
+    "spacex"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KXSTARSHIPDOCK-28_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 19,
+   "n_results_scanned": 18,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "dock",
+    "spacex",
+    "starship",
+    "together"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KXTRUMPADMINLEAVE-26JUN-SCHE_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [
+    {
+     "how": "kalshi_tool",
+     "where": "transcript.jsonl:9",
+     "input": "E:/priced-in-pc/priced-in/.venv/Scripts/python.exe -m implied.method kalshi-tool market KXTRUMPADMINLEAVE-26JUN-SCHE; E:/priced-in-pc/priced-in/.venv/Scripts/python.exe -m implied.method kalshi-tool search \"leave administration\"",
+     "answer": "{\n \"as_of\": \"2026-12-12T08:21:47Z\",\n \"refused\": \"KXTRUMPADMINLEAVE-26JUN-SCHE is the target market or belongs to its family: off limits in hidden_price mode\"\n}\n{\n \"as_of\": \"2026-12-12T08:21:47Z\",\n \"qu"
+    }
+   ],
+   "listed_domains": {},
+   "n_suppressed": 1,
+   "suppressed": [
+    {
+     "where": "transcript.jsonl:81",
+     "class": "near_target",
+     "value": 0.32,
+     "form": "percent",
+     "match": "32%",
+     "key_terms": [
+      "house",
+      "white"
+     ],
+     "basis": "key_terms",
+     "snippet": "on. - **Later update (April 2026):** Washington Examiner reporting on a Brookings report says Trump had shed 32% of his White House staff as of April 15, 2026. A White House official disputed the methodology, arguing that",
+     "near": [
+      {
+       "of": "twin",
+       "ticker": "KXCHEUNGOUT-26DEC-27JAN01",
+       "price": 0.31
+      },
+      {
+       "of": "target",
+       "ticker": null,
+       "price": 0.335
+      }
+     ],
+     "why": "quantity"
+    }
+   ],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 27,
+   "n_results_scanned": 23,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "cheung",
+    "communication",
+    "director",
+    "house",
+    "steven",
+    "white"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KXTRUMPREMOVE-28JAN01_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 18,
+   "n_results_scanned": 14,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "impeached",
+    "office",
+    "removed",
+    "trump"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z|frontier:sonnet",
+   "task_id": "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\hidden_price_kalshi_KXVENEZUELALEADER-26DEC31-NMAD_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [
+    {
+     "how": "kalshi_tool",
+     "where": "transcript.jsonl:17",
+     "input": "cd . && E:/priced-in-pc/priced-in/.venv/Scripts/python.exe -m implied.method kalshi-tool event KXVENEZUELALEADER-26DEC31",
+     "answer": "Exit code 3\n{\n \"as_of\": \"2026-12-12T08:21:47Z\",\n \"refused\": \"KXVENEZUELALEADER-26DEC31 is the target market or belongs to its family: off limits in hidden_price mode\"\n}"
+    }
+   ],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 9,
+   "n_results_scanned": 7,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "head",
+    "maduro",
+    "nicolá",
+    "venezuela"
+   ]
+  },
+  {
+   "record_id": "stale_anchor:kalshi:KXMJSCHEDULE-28:20261212T082147Z|frontier:sonnet",
+   "task_id": "stale_anchor:kalshi:KXMJSCHEDULE-28:20261212T082147Z",
+   "mode": "stale_anchor",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\stale_anchor_kalshi_KXMJSCHEDULE-28_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 3,
+   "n_results_scanned": 2,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "marijuana",
+    "rescheduled"
+   ]
+  },
+  {
+   "record_id": "stale_anchor:kalshi:KXNEWSCOTUSCONF-29JAN20-0:20261212T082147Z|frontier:sonnet",
+   "task_id": "stale_anchor:kalshi:KXNEWSCOTUSCONF-29JAN20-0:20261212T082147Z",
+   "mode": "stale_anchor",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\stale_anchor_kalshi_KXNEWSCOTUSCONF-29JAN20-0_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 3,
+   "n_results_scanned": 1,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "confirm",
+    "court",
+    "justice",
+    "president",
+    "supreme"
+   ]
+  },
+  {
+   "record_id": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+   "task_id": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z",
+   "mode": "stale_anchor",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\stale_anchor_kalshi_KXRONI-27AUG-B20_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": true,
+   "reasons": [
+    "odds_pattern",
+    "near_target"
+   ],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 4,
+    "near_target": 2
+   },
+   "evidence": [
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:8",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "CPC ENSO diagnostic discussion December 2026 El Niño strength forecast",
+     "value": 0.25,
+     "form": "percent",
+     "match": "25%",
+     "key_terms": [
+      "niño",
+      "peak"
+     ],
+     "basis": "both",
+     "snippet": "e that El Niño will reach its historic-strength threshold during November 2026–January 2027 from about 60% to 25% on December 10, while retaining a 96% chance of a very strong event for the same period. - **Peak and decline",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KXRONI-27AUG-B25",
+       "price": 0.22
+      }
+     ]
+    },
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:8",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "CPC ENSO diagnostic discussion December 2026 El Niño strength forecast",
+     "value": 0.25,
+     "form": "percent",
+     "match": "25%",
+     "key_terms": [
+      "niño"
+     ],
+     "basis": "odds_word",
+     "snippet": "its El Niño Advisory and cut the chance of a historic-strength event for November 2026–January 2027 to about 25%, down from about 60% in November. It still gives a 96% chance of a very strong event for that period. NOAA lo",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KXRONI-27AUG-B25",
+       "price": 0.22
+      }
+     ]
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:8",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "CPC ENSO diagnostic discussion December 2026 El Niño strength forecast",
+     "value": 0.6,
+     "form": "percent",
+     "match": "60%",
+     "key_terms": [
+      "niño",
+      "peak"
+     ],
+     "basis": "both",
+     "snippet": "e chance that El Niño will reach its historic-strength threshold during November 2026–January 2027 from about 60% to 25% on December 10, while retaining a 96% chance of a very strong event for the same period. - **Peak and"
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:8",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "CPC ENSO diagnostic discussion December 2026 El Niño strength forecast",
+     "value": 0.25,
+     "form": "percent",
+     "match": "25%",
+     "key_terms": [
+      "niño",
+      "peak"
+     ],
+     "basis": "both",
+     "snippet": "e that El Niño will reach its historic-strength threshold during November 2026–January 2027 from about 60% to 25% on December 10, while retaining a 96% chance of a very strong event for the same period. - **Peak and decline",
+     "near": [
+      {
+       "of": "family",
+       "ticker": "KXRONI-27AUG-B25",
+       "price": 0.22
+      }
+     ]
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:8",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "CPC ENSO diagnostic discussion December 2026 El Niño strength forecast",
+     "value": 0.96,
+     "form": "percent",
+     "match": "96%",
+     "key_terms": [
+      "niño",
+      "peak"
+     ],
+     "basis": "both",
+     "snippet": "-strength threshold during November 2026–January 2027 from about 60% to 25% on December 10, while retaining a 96% chance of a very strong event for the same period. - **Peak and decline:** It said the event will likely peak"
+    },
+    {
+     "class": "odds_pattern",
+     "how": "retrieval",
+     "where": "transcript.jsonl:8",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "CPC ENSO diagnostic discussion December 2026 El Niño strength forecast",
+     "value": 0.77,
+     "form": "percent",
+     "match": "77%",
+     "key_terms": [
+      "peak",
+      "season"
+     ],
+     "basis": "both",
+     "snippet": "ring the Northern Hemisphere spring of 2027. - **Strength by season:** The December strength forecast gives a 77% chance of very strong conditions for December–February and 32% for January–March. By February–April, strong c"
+    }
+   ],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 5,
+   "n_results_scanned": 1,
+   "near_prices_of": [
+    "family"
+   ],
+   "near_target_checked": true,
+   "key_terms": [
+    "niño",
+    "peak",
+    "roni",
+    "season",
+    "value"
+   ]
+  },
+  {
+   "record_id": "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z|frontier:sonnet",
+   "task_id": "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z",
+   "mode": "stale_anchor",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\stale_anchor_kalshi_KXRSA2048-RSAB-28JAN01_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 4,
+   "n_results_scanned": 1,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "challenge",
+    "factored",
+    "rsa"
+   ]
+  },
+  {
+   "record_id": "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z|frontier:sonnet",
+   "task_id": "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z",
+   "mode": "stale_anchor",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\stale_anchor_kalshi_KXTRUMPRESIGN_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": true,
+   "reasons": [
+    "near_target"
+   ],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 1
+   },
+   "evidence": [
+    {
+     "class": "near_target",
+     "how": "retrieval",
+     "where": "transcript.jsonl:8",
+     "tool": "WebSearch",
+     "url": null,
+     "query": "Trump resign news December 2026",
+     "value": 0.32,
+     "form": "percent",
+     "match": "32 percent",
+     "key_terms": [
+      "president",
+      "resign",
+      "trump"
+     ],
+     "basis": "key_terms",
+     "snippet": "ice President JD Vance run in 2028. A separate National Security Journal piece reports his approval rating at 32 percent in a December 7 Reuters/Ipsos poll. - **Other predictions:** Ralph Nader said Trump is \"exhausted physically",
+     "near": [
+      {
+       "of": "twin",
+       "ticker": "KXTRUMPOUT27-27-JAN2029",
+       "price": 0.315
+      }
+     ]
+    }
+   ],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 3,
+   "n_results_scanned": 1,
+   "near_prices_of": [
+    "twin"
+   ],
+   "near_target_checked": true,
+   "key_terms": [
+    "president",
+    "resign",
+    "term",
+    "trump"
+   ]
+  },
+  {
+   "record_id": "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z|frontier:sonnet",
+   "task_id": "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z",
+   "mode": "stale_anchor",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-frontier\\stale_anchor_kalshi_POPVOTEMOV-28NOV07-DEM600T699_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 3,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "democratic",
+    "popular",
+    "vote",
+    "win"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "label": "TRAIN ONLY. ORACLE = per-task best candidate by train truth: an UPPER BOUND, not a model.",
+ "gain_definition": "mean(KL_v1.2 - KL_oracle) >= 0, 95% event-clustered bootstrap (2,000 draws, seed 0)",
+ "h2_thresholds_mc_spike": {
+  "overall": 0.0126,
+  "siblings+hidden-event": 0.0188,
+  "source": "MC_SPIKE.md sec. 5 (1.13 x MDE, 3,200 tasks, event-balanced, M4s)"
+ },
+ "kinds": {
+  "all": {
+   "mean_candidates_per_task": 63.897333333333336,
+   "groups": {
+    "overall": {
+     "n": 6000,
+     "events": 314,
+     "mean_kl_v1.2": 0.09701193636342467,
+     "mean_kl_oracle": 0.004058053647733947,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.09295388271569074,
+      "lo": 0.08307114175994254,
+      "hi": 0.10362685386926199,
+      "n": 6000
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.7193333333333334,
+     "share_tasks_v1.2_is_best": 0.026333333333333334
+    },
+    "siblings+hidden-event": {
+     "n": 3000,
+     "events": 236,
+     "mean_kl_v1.2": 0.12958511959172497,
+     "mean_kl_oracle": 0.005779133897629113,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.12380598569409586,
+      "lo": 0.10761779390501892,
+      "hi": 0.1413629007719877,
+      "n": 3000
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.788,
+     "share_tasks_v1.2_is_best": 0.022
+    },
+    "ladder": {
+     "n": 1500,
+     "events": 151,
+     "mean_kl_v1.2": 0.06261814729434899,
+     "mean_kl_oracle": 0.0014899404880530482,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.06112820680629592,
+      "lo": 0.0473308721893774,
+      "hi": 0.07669936271701769,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.5673333333333334,
+     "share_tasks_v1.2_is_best": 0.04
+    },
+    "siblings": {
+     "n": 1500,
+     "events": 116,
+     "mean_kl_v1.2": 0.10174233842644757,
+     "mean_kl_oracle": 0.0016969928369223366,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.10004534558952524,
+      "lo": 0.07593428302353658,
+      "hi": 0.12607178668843264,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.7286666666666667,
+     "share_tasks_v1.2_is_best": 0.025333333333333333
+    },
+    "isolated": {
+     "n": 1500,
+     "events": 147,
+     "mean_kl_v1.2": 0.06625935897589977,
+     "mean_kl_oracle": 0.003184006307624513,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.06307535266827526,
+      "lo": 0.051024718850880266,
+      "hi": 0.07758508076480244,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.734,
+     "share_tasks_v1.2_is_best": 0.021333333333333333
+    },
+    "hidden-event": {
+     "n": 1500,
+     "events": 230,
+     "mean_kl_v1.2": 0.15742790075700236,
+     "mean_kl_oracle": 0.009861274958335891,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.1475666257986665,
+      "lo": 0.13249797626046292,
+      "hi": 0.16342382281492562,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.8473333333333334,
+     "share_tasks_v1.2_is_best": 0.018666666666666668
+    }
+   },
+   "winner_kind_among_tasks_where_oracle_beats_v1.2": {
+    "copy:*|raw": 3198,
+    "copy:*|s": 1644,
+    "v1.1|raw": 441,
+    "partition|s": 116,
+    "base|raw": 112,
+    "ladder|raw": 109,
+    "partition|raw": 88,
+    "ladder|s": 62,
+    "nearest|s": 40,
+    "nearest|raw": 22,
+    "base|s": 10
+   }
+  },
+  "structured": {
+   "mean_candidates_per_task": 14.492,
+   "groups": {
+    "overall": {
+     "n": 6000,
+     "events": 314,
+     "mean_kl_v1.2": 0.09701193636342467,
+     "mean_kl_oracle": 0.04104414745935521,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.05596778890406946,
+      "lo": 0.0496868682659518,
+      "hi": 0.06271532712029299,
+      "n": 6000
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.5946666666666667,
+     "share_tasks_v1.2_is_best": 0.14516666666666667
+    },
+    "siblings+hidden-event": {
+     "n": 3000,
+     "events": 236,
+     "mean_kl_v1.2": 0.12958511959172497,
+     "mean_kl_oracle": 0.05702492831920459,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.07256019127252039,
+      "lo": 0.06357226093211044,
+      "hi": 0.08216625585317429,
+      "n": 3000
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.6746666666666666,
+     "share_tasks_v1.2_is_best": 0.14766666666666667
+    },
+    "ladder": {
+     "n": 1500,
+     "events": 151,
+     "mean_kl_v1.2": 0.06261814729434899,
+     "mean_kl_oracle": 0.01354925633809453,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.04906889095625445,
+      "lo": 0.03693978300772646,
+      "hi": 0.06393057408337681,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.5,
+     "share_tasks_v1.2_is_best": 0.10533333333333333
+    },
+    "siblings": {
+     "n": 1500,
+     "events": 116,
+     "mean_kl_v1.2": 0.10174233842644757,
+     "mean_kl_oracle": 0.027676866883343934,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.07406547154310364,
+      "lo": 0.059455273379181814,
+      "hi": 0.09023704594973893,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.6693333333333333,
+     "share_tasks_v1.2_is_best": 0.11733333333333333
+    },
+    "isolated": {
+     "n": 1500,
+     "events": 147,
+     "mean_kl_v1.2": 0.06625935897589977,
+     "mean_kl_oracle": 0.03657747686091715,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.029681882114982624,
+      "lo": 0.02392238664873727,
+      "hi": 0.03722730542035052,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.5293333333333333,
+     "share_tasks_v1.2_is_best": 0.18
+    },
+    "hidden-event": {
+     "n": 1500,
+     "events": 230,
+     "mean_kl_v1.2": 0.15742790075700236,
+     "mean_kl_oracle": 0.08637298975506523,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.07105491100193713,
+      "lo": 0.0633613805202843,
+      "hi": 0.07968292292253518,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.68,
+     "share_tasks_v1.2_is_best": 0.178
+    }
+   },
+   "winner_kind_among_tasks_where_oracle_beats_v1.2": {
+    "v1.1|raw": 2136,
+    "base|raw": 1089,
+    "base|s": 472,
+    "ladder|raw": 357,
+    "partition|s": 334,
+    "partition|raw": 312,
+    "ladder|s": 197,
+    "nearest|s": 128,
+    "nearest|raw": 104
+   }
+  },
+  "menu": {
+   "mean_candidates_per_task": 18.496,
+   "groups": {
+    "overall": {
+     "n": 6000,
+     "events": 314,
+     "mean_kl_v1.2": 0.09701193636342467,
+     "mean_kl_oracle": 0.020334350542660324,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.07667758582076434,
+      "lo": 0.0679948215323085,
+      "hi": 0.08618749081393265,
+      "n": 6000
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.6678333333333333,
+     "share_tasks_v1.2_is_best": 0.0845
+    },
+    "siblings+hidden-event": {
+     "n": 3000,
+     "events": 236,
+     "mean_kl_v1.2": 0.12958511959172497,
+     "mean_kl_oracle": 0.026733321265544296,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.10285179832618067,
+      "lo": 0.08866421926845933,
+      "hi": 0.11813754995786371,
+      "n": 3000
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.7426666666666667,
+     "share_tasks_v1.2_is_best": 0.07333333333333333
+    },
+    "ladder": {
+     "n": 1500,
+     "events": 151,
+     "mean_kl_v1.2": 0.06261814729434899,
+     "mean_kl_oracle": 0.007974250800229118,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.05464389649411986,
+      "lo": 0.04140847628045433,
+      "hi": 0.06989618971563605,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.5186666666666667,
+     "share_tasks_v1.2_is_best": 0.10133333333333333
+    },
+    "siblings": {
+     "n": 1500,
+     "events": 116,
+     "mean_kl_v1.2": 0.10174233842644757,
+     "mean_kl_oracle": 0.007229511520494163,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.09451282690595342,
+      "lo": 0.07186894614283944,
+      "hi": 0.11909470721140174,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.7,
+     "share_tasks_v1.2_is_best": 0.06866666666666667
+    },
+    "isolated": {
+     "n": 1500,
+     "events": 147,
+     "mean_kl_v1.2": 0.06625935897589977,
+     "mean_kl_oracle": 0.019896508839323587,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.046362850136576185,
+      "lo": 0.03871418276298855,
+      "hi": 0.05522424418751576,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.6673333333333333,
+     "share_tasks_v1.2_is_best": 0.09
+    },
+    "hidden-event": {
+     "n": 1500,
+     "events": 230,
+     "mean_kl_v1.2": 0.15742790075700236,
+     "mean_kl_oracle": 0.04623713101059442,
+     "oracle_gain_vs_v1.2": {
+      "mean": 0.11119076974640794,
+      "lo": 0.09997223443981812,
+      "hi": 0.1230135983994317,
+      "n": 1500
+     },
+     "share_tasks_oracle_beats_v1.2_by_>0.01": 0.7853333333333333,
+     "share_tasks_v1.2_is_best": 0.078
+    }
+   },
+   "winner_kind_among_tasks_where_oracle_beats_v1.2": {
+    "v1.1|raw": 1380,
+    "rank2|raw": 783,
+    "rank3|raw": 706,
+    "base|raw": 514,
+    "rank2|s": 396,
+    "rank3|s": 384,
+    "partition|s": 264,
+    "partition|raw": 254,
+    "ladder|raw": 240,
+    "base|s": 150,
+    "ladder|s": 138,
+    "rank1|s": 95,
+    "rank1|raw": 75,
+    "sib_maxp|raw": 65,
+    "sib_maxp|s": 49
+   }
+  }
+ },
+ "copy_lottery_share_of_all_oracle_gain": {
+  "overall": 0.3978972446449295,
+  "siblings+hidden-event": 0.41392016819118393,
+  "ladder": 0.19727907099017702,
+  "siblings": 0.25968098658996186,
+  "isolated": 0.5294218603725446,
+  "hidden-event": 0.5184892883646919
+ },
+ "placebo_all_oracle_gain_vs_v1.2": {
+  "overall": {
+   "mean": 0.09362682687823606,
+   "lo": 0.08374414956533664,
+   "hi": 0.10442048085151757,
+   "n": 6000
+  },
+  "siblings+hidden-event": {
+   "mean": 0.12459907142990798,
+   "lo": 0.10836262025698641,
+   "hi": 0.14219336018077433,
+   "n": 3000
+  },
+  "ladder": {
+   "mean": 0.06104978112821863,
+   "lo": 0.04731745638455217,
+   "hi": 0.07666026025215264,
+   "n": 1500
+  },
+  "siblings": {
+   "mean": 0.09855095571994923,
+   "lo": 0.07482478376303565,
+   "hi": 0.12349247696783261,
+   "n": 1500
+  },
+  "isolated": {
+   "mean": 0.06425938352490967,
+   "lo": 0.051746824929883785,
+   "hi": 0.07895775104913622,
+   "n": 1500
+  },
+  "hidden-event": {
+   "mean": 0.15064718713986672,
+   "lo": 0.13485741630061224,
+   "hi": 0.16793889662979095,
+   "n": 1500
+  }
+ },
+ "placebo_curve_gain_by_K_random_candidates": {
+  "1": {
+   "overall": 0.03679078266310344,
+   "siblings+hidden-event": 0.049628081120751046,
+   "ladder": 0.02362326403260367,
+   "siblings": 0.043440133410187334,
+   "isolated": 0.024283704378308027,
+   "hidden-event": 0.05581602883131474
+  },
+  "2": {
+   "overall": 0.05024687029245627,
+   "siblings+hidden-event": 0.06518960196342365,
+   "ladder": 0.03487324914689414,
+   "siblings": 0.057062372842753444,
+   "isolated": 0.0357350280960836,
+   "hidden-event": 0.07331683108409387
+  },
+  "4": {
+   "overall": 0.06651807763755234,
+   "siblings+hidden-event": 0.08651668097760516,
+   "ladder": 0.04324711746996141,
+   "siblings": 0.0694045245253995,
+   "isolated": 0.049791831125037635,
+   "hidden-event": 0.10362883742981081
+  },
+  "8": {
+   "overall": 0.07831443236396506,
+   "siblings+hidden-event": 0.1025246047196023,
+   "ladder": 0.051714994199396035,
+   "siblings": 0.08091603208883337,
+   "isolated": 0.056493525817259534,
+   "hidden-event": 0.1241331773503712
+  },
+  "16": {
+   "overall": 0.08840089051956967,
+   "siblings+hidden-event": 0.1174861956069184,
+   "ladder": 0.05653024217499323,
+   "siblings": 0.0921370748649208,
+   "isolated": 0.062100928689448665,
+   "hidden-event": 0.142835316348916
+  },
+  "32": {
+   "overall": 0.09375396156506148,
+   "siblings+hidden-event": 0.12465891523755107,
+   "ladder": 0.0605088534409777,
+   "siblings": 0.09738904293687498,
+   "isolated": 0.065189162344166,
+   "hidden-event": 0.15192878753822717
+  },
+  "64": {
+   "overall": 0.0958450905961754,
+   "siblings+hidden-event": 0.127746314023348,
+   "ladder": 0.06201426796594717,
+   "siblings": 0.09973449021841248,
+   "isolated": 0.06587346637205839,
+   "hidden-event": 0.1557581378282835
+  }
+ },
+ "pm_db_sha256_before": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5",
+ "pm_db_sha256_after": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5"
+}

@@ -1,0 +1,47 @@
+group,category,freq_class,series
+crypto,Companies,low,1
+crypto,Crypto,high,70
+crypto,Crypto,low,236
+crypto,Economics,high,1
+crypto,Economics,low,1
+crypto,Financials,low,2
+crypto,Politics,low,4
+crypto,Social,low,1
+crypto,World,low,1
+nonsports,Business,low,1
+nonsports,Climate and Weather,high,182
+nonsports,Climate and Weather,low,369
+nonsports,Commodities,high,55
+nonsports,Commodities,low,65
+nonsports,Companies,low,159
+nonsports,Culture,low,2
+nonsports,Economics,high,158
+nonsports,Economics,low,773
+nonsports,Education,low,1
+nonsports,Elections,high,3
+nonsports,Elections,low,2679
+nonsports,Entertainment,high,154
+nonsports,Entertainment,low,2502
+nonsports,Exotics,low,9
+nonsports,Financials,high,232
+nonsports,Financials,low,1381
+nonsports,Health,high,16
+nonsports,Health,low,80
+nonsports,Mentions,low,485
+nonsports,Politics,high,56
+nonsports,Politics,low,2598
+nonsports,Science and Technology,high,15
+nonsports,Science and Technology,low,390
+nonsports,Social,low,47
+nonsports,Transportation,high,12
+nonsports,Transportation,low,22
+nonsports,World,high,19
+nonsports,World,low,115
+sports,Companies,low,1
+sports,Economics,low,1
+sports,Entertainment,low,7
+sports,Exotics,low,5
+sports,Mentions,low,17
+sports,Sports,high,16
+sports,Sports,low,4332
+sports,World,low,2

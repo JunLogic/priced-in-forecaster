@@ -1,0 +1,97 @@
+{
+  "record_id": "fx04_stale_anchor_h1",
+  "mode": "stale_anchor",
+  "as_of": "2026-11-20T00:00:00Z",
+  "question": {
+    "question_id": "SYN-FX04_STALE_ANCHOR_H1",
+    "text": "Synthetic question fx04_stale_anchor_h1?",
+    "resolution_criteria": "Resolves YES if the synthetic event happens by the deadline.",
+    "deadline": "2026-12-31",
+    "edge_cases": [
+      "If the event is postponed, resolves NO."
+    ],
+    "venue": "synthetic",
+    "market_ticker": "SYN-FX04_STALE_ANCHOR_H1",
+    "event_ticker": "SYN-EVENT",
+    "family_id": null,
+    "family_relation": null
+  },
+  "base_rate": {
+    "reference_class": "Market price at the anchor time.",
+    "p0": 0.4,
+    "n": 1,
+    "source": "task anchor",
+    "computation": "p0 = anchor price",
+    "source_published_at": null,
+    "tool": null
+  },
+  "decomposition": null,
+  "evidence": [
+    {
+      "id": "e1",
+      "claim": "Synthetic evidence item 1.",
+      "source_url": "https://example.org/i",
+      "published_at": "2026-11-17T09:30:00Z",
+      "retrieved_at": "2026-11-20T00:10:00Z",
+      "direction": "down",
+      "log_lr": -0.25,
+      "reason": "Synthetic: this report is more likely if NO.",
+      "enabled": true
+    }
+  ],
+  "updates": {
+    "prior_source": "base_rate",
+    "prior": 0.4,
+    "logit_prior": -0.4054651081081643,
+    "sum_log_lr": -0.25,
+    "logit_q_raw": -0.6554651081081643,
+    "q_raw": 0.34175904662527123
+  },
+  "calibration": {
+    "method": "H1",
+    "params": {
+      "a": 0.05,
+      "b": 0.9,
+      "w": 0.1,
+      "base_rate": 0.35
+    },
+    "q": 0.3663858669293458
+  },
+  "q": 0.3663858669293458,
+  "coherence": [],
+  "log": {
+    "runner_id": "synthetic-runner",
+    "model": "synthetic-model",
+    "method_version": "method-v0.7",
+    "news_snapshot": null,
+    "tool_calls": [
+      {
+        "tool": "WebSearch",
+        "input": "synthetic query",
+        "at": null
+      }
+    ],
+    "retrieval_log": [
+      {
+        "url": "https://data.example.org/reference-class",
+        "retrieved_at": "2026-11-20T00:10:00Z"
+      },
+      {
+        "url": "https://example.org/i",
+        "retrieved_at": "2026-11-20T00:10:00Z"
+      }
+    ],
+    "market_price_seen": null,
+    "anchor_price": 0.4,
+    "anchor_as_of": "2026-11-15T00:00:00Z",
+    "transcript_path": null,
+    "started_at": "2026-11-20T00:00:05Z",
+    "finished_at": "2026-11-20T00:20:00Z"
+  },
+  "chain": {
+    "prev_hash": null,
+    "hash": null
+  },
+  "change_log": [],
+  "notes": "SYNTHETIC fixture"
+}

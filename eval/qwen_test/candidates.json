@@ -1,0 +1,27 @@
+{
+ "status": "registered",
+ "registered_at": "2026-12-06T15:07:51Z",
+ "decision": "D-73",
+ "note": "Qwen cohort test: candidate configurations, written 7 Dec 2026 BEFORE any Qwen training (Prompt 29, docs/build/QWEN_KALSHI_PREREG_DRAFT.md section 5). The architecture chat sets status to 'registered' (and may cut candidates) before the first training run counts. Each candidate is trained once (seed 0) on all TRAIN rows, plus K = 3 event-fold OOF models (fold_seed 0) for lambda (D-71). A candidate that cannot run (VRAM, missing data) is reported as not_run. Teacher-target runs are ablations (D-69) and never candidates.",
+ "max_configs": 5,
+ "tie_margin": 0.005,
+ "metric": "TUNE mean KL(B) - KL(shrunk q), event-clustered bootstrap 2,000 draws, seed 0 (reported)",
+ "tie_order": ["params_b ascending", "soft before text", "Kalshi-only before +Polymarket", "id"],
+ "candidates": [
+  {"id": "C1", "model": "Qwen/Qwen3-1.7B", "params_b": 1.7, "target_mode": "soft", "polymarket_train": false,
+   "caps": {"max_clues": 40, "question_chars": 160, "target_chars": 300}, "max_prompt_tokens": 4096,
+   "when": "always (the TrainConfig defaults; Prompt 31's first run)"},
+  {"id": "C2", "model": "Qwen/Qwen3-1.7B", "params_b": 1.7, "target_mode": "text", "polymarket_train": false,
+   "caps": {"max_clues": 40, "question_chars": 160, "target_chars": 300}, "max_prompt_tokens": 4096,
+   "when": "always"},
+  {"id": "C3", "model": "Qwen/Qwen3-1.7B", "params_b": 1.7, "target_mode": "soft", "polymarket_train": true,
+   "caps": {"max_clues": 40, "question_chars": 160, "target_chars": 300}, "max_prompt_tokens": 4096,
+   "when": "only if Prompt 28's Polymarket TRAIN rows land and pass the D-54 guard"},
+  {"id": "C4", "model": "Qwen/Qwen3-4B-Instruct-2507", "params_b": 4.0, "target_mode": "soft", "polymarket_train": false,
+   "caps": {"max_clues": 40, "question_chars": 160, "target_chars": 300}, "max_prompt_tokens": 4096, "quant4": true,
+   "when": "only if the NF4 run fits in VRAM without a shared-memory spill over 512 MiB"},
+  {"id": "C5", "model": "Qwen/Qwen3-4B-Instruct-2507", "params_b": 4.0, "target_mode": "soft", "polymarket_train": true,
+   "caps": {"max_clues": 40, "question_chars": 160, "target_chars": 300}, "max_prompt_tokens": 4096, "quant4": true,
+   "when": "only if both C3 and C4 conditions hold"}
+ ]
+}

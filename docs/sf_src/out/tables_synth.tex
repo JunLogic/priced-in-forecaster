@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l r r l l l l@{}}
+\toprule
+stratum & $n$ & base KL & heuristic & ensemble$_{16}$ & oracle$_{16}$ & headroom\\
+\midrule
+ladder & 67 & 0.226 & \vcell{$+0.212$$^{\ast}$}{$[+0.137,+0.300]$} & \vcell{$+0.144$$^{\ast}$}{$[+0.058,+0.241]$} & \vcell{$+0.224$$^{\ast}$}{$[+0.150,+0.315]$} & \vcell{$+0.009$$^{\ast}$}{$[+0.004,+0.015]$}\\
+siblings & 27 & 0.166 & \vcell{$+0.157$$^{\ast}$}{$[+0.036,+0.321]$} & \vcell{$+0.081$$^{\ast}$}{$[+0.002,+0.196]$} & \vcell{$+0.162$$^{\ast}$}{$[+0.044,+0.324]$} & \vcell{$+0.034$}{$[-0.002,+0.103]$}\\
+isolated & 33 & 0.319 & \vcell{$+0.000$}{$[+0.000,+0.000]$} & \vcell{$+0.171$$^{\ast}$}{$[+0.044,+0.315]$} & \vcell{$+0.308$$^{\ast}$}{$[+0.189,+0.448]$} & \vcell{$+0.011$}{$[-0.001,+0.027]$}\\
+hidden\mbox{-}event & 21 & 0.341 & \vcell{$+0.000$}{$[+0.000,+0.000]$} & \vcell{$+0.140$$^{\ast}$}{$[+0.000,+0.345]$} & \vcell{$+0.332$$^{\ast}$}{$[+0.180,+0.530]$} & \vcell{$+0.015$}{$[-0.005,+0.035]$}\\
+\midrule
+all & 148 & 0.252 & \vcell{$+0.124$$^{\ast}$}{$[+0.081,+0.177]$} & \vcell{$+0.138$$^{\ast}$}{$[+0.080,+0.202]$} & \vcell{$+0.247$$^{\ast}$}{$[+0.191,+0.313]$} & \vcell{$+0.015$$^{\ast}$}{$[+0.005,+0.030]$}\\
+\bottomrule
+\end{tabular}
+\caption{Synthetic universe (known dynamics), masked mode. KL improvement over the baseline (positive is better), mean and 95\% bootstrap CI over tasks; $^{\ast}$ CI excludes zero. Headroom = oracle $-$ null oracle.}
+\label{tab:synth-masked}
+\end{table}

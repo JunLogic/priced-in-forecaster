@@ -1,0 +1,371 @@
+{
+ "what": "L1 recheck of stored smoke records under D-87.5 (method-v0.3), no model call, read-only on runs/",
+ "old_checker": "method-v0.2 (method-m5 5f2846c)",
+ "new_checker": "method-v0.3 (method-fix2)",
+ "runs_root": "E:/priced-in-pc/priced-in-m3/runs/method",
+ "batches": {
+  "m5-frontier": {
+   "n_records": 26,
+   "old_pass": 26,
+   "new_pass": 17,
+   "old_failed_checks": {},
+   "new_failed_checks": {
+    "base_rate_provenance": 9
+   },
+   "records_with_tool_outputs": 26,
+   "reported": {
+    "n": 26,
+    "no_tool_call_rate": 0.0,
+    "unretrieved_source_rate": 0.0,
+    "base_rate_n_unseen_rate": 0.3462
+   },
+   "records": {
+    "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate n = 18 occurs in no tool output or retrieved page of this run (7 outputs); count with a tool (kalshi-tool, code) and copy its printed count"
+     }
+    },
+    "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate n = 237 occurs in no tool output or retrieved page of this run (15 outputs); count with a tool (kalshi-tool, code) and copy its printed count"
+     }
+    },
+    "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate n = 41 occurs in no tool output or retrieved page of this run (17 outputs); count with a tool (kalshi-tool, code) and copy its printed count"
+     }
+    },
+    "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate n = 20 occurs in no tool output or retrieved page of this run (9 outputs); count with a tool (kalshi-tool, code) and copy its printed count"
+     }
+    },
+    "hidden_price:kalshi:KXLAYOFFSYPBS-26-5497000:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate n = 25 occurs in no tool output or retrieved page of this run (6 outputs); count with a tool (kalshi-tool, code) and copy its printed count"
+     }
+    },
+    "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate n = 65 occurs in no tool output or retrieved page of this run (23 outputs); count with a tool (kalshi-tool, code) and copy its printed count"
+     }
+    },
+    "hidden_price:kalshi:KXINSURRECTION-29:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate n = 20 occurs in no tool output or retrieved page of this run (5 outputs); count with a tool (kalshi-tool, code) and copy its printed count"
+     }
+    },
+    "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "stale_anchor:kalshi:KXNEWSCOTUSCONF-29JAN20-0:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "stale_anchor:kalshi:KXMJSCHEDULE-28:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "forecast:kalshi:KXCMGA-28JANRESTS-4380:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "forecast:kalshi:KXCOMPANYACTIONRDDT-27-27JUL01:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "forecast:kalshi:KXMONGOLIAPRES-27-GZAN:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "forecast:kalshi:KXCOLLATZ-35-28JAN01:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate n = 100 occurs in no tool output or retrieved page of this run (1 outputs); count with a tool (kalshi-tool, code) and copy its printed count"
+     }
+    },
+    "forecast:kalshi:KXCYCLOCOUNT-27JAN01-A34000:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "forecast:kalshi:KXSOFIA-27JANMEM-18000000:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate n = 4 occurs in no tool output or retrieved page of this run (2 outputs); count with a tool (kalshi-tool, code) and copy its printed count"
+     }
+    },
+    "forecast:kalshi:KXPHXHOME-31DEC26-GT411000:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    },
+    "forecast:kalshi:KXAFRMCC-05JAN27-T179P5:20261212T082147Z|frontier:sonnet": {
+     "old_pass": true,
+     "new_pass": true,
+     "new_failed": {}
+    }
+   }
+  },
+  "m5-local-smoke10": {
+   "n_records": 10,
+   "old_pass": 9,
+   "new_pass": 0,
+   "old_failed_checks": {
+    "large_update_sources": 1
+   },
+   "new_failed_checks": {
+    "sources_retrieved": 2,
+    "base_rate_provenance": 10,
+    "large_update_sources": 1
+   },
+   "records_with_tool_outputs": 10,
+   "reported": {
+    "n": 10,
+    "no_tool_call_rate": 1.0,
+    "unretrieved_source_rate": 0.2,
+    "base_rate_n_unseen_rate": 1.0
+   },
+   "records": {
+    "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "sources_retrieved": "e1: https://www.google.com/ai/research was never opened or listed in this run (no retrieval at all); e2: https://www.openai.com/blog was never opened or listed in this run (no retrieval at all); e3: h",
+      "base_rate_provenance": "base rate (n = 40, source \"Kalshi historical data (markets --series 'Best AI 2026' --status settled)\") came from no tool output: the run opened no page and ran no tool that could produce it"
+     }
+    },
+    "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z|local:qwen3:8b": {
+     "old_pass": false,
+     "new_pass": false,
+     "new_failed": {
+      "sources_retrieved": "e1: https://www.presidencia.gob.ve/Site/Web/Principal/paginas/classIndex.php was never opened or listed in this run (no retrieval at all); e2: https://www.presidencia.gob.ve/Site/Web/Principal/paginas",
+      "base_rate_provenance": "base rate (n = 40, source 'Judgment, no data') came from no tool output: the run opened no page and ran no tool that could produce it",
+      "large_update_sources": "|sum log_lr| = 4.2 > 1 but the items in that direction come from 1 registrable domain(s) (presidencia.gob.ve 4.2); without the largest the others push 0, need >= 0.2"
+     }
+    },
+    "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate (n = 40, source \"Kalshi historical data (markets --series 'Republican Nomination' --status settle\") came from no tool output: the run opened no page and ran no tool that could produce it"
+     }
+    },
+    "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate (n = 40, source 'kalshi_tool markets --series KXSCREWWORMCOUNT --status settled') came from no tool output: the run opened no page and ran no tool that could produce it"
+     }
+    },
+    "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate (n = 40, source 'kalshi:markets --series GDPYEAR --status settled') came from no tool output: the run opened no page and ran no tool that could produce it"
+     }
+    },
+    "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate (n = 40, source 'kalshi_tool markets --series impeachment-removal --status settled') came from no tool output: the run opened no page and ran no tool that could produce it"
+     }
+    },
+    "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate (n = 40, source \"Kalshi historical data (markets --series 'Mars landing' --status settled)\") came from no tool output: the run opened no page and ran no tool that could produce it"
+     }
+    },
+    "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate (n = 40, source \"kalshi_tool markets --series 'Starship Docking' --status settled\") came from no tool output: the run opened no page and ran no tool that could produce it"
+     }
+    },
+    "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate (n = 40, source 'Kalshi historical data on similar questions') came from no tool output: the run opened no page and ran no tool that could produce it"
+     }
+    },
+    "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate (n = 40, source 'kalshi_tool markets --series impeachment --status settled') came from no tool output: the run opened no page and ran no tool that could produce it"
+     }
+    }
+   }
+  },
+  "m3-functional": {
+   "n_records": 1,
+   "old_pass": 0,
+   "new_pass": 0,
+   "old_failed_checks": {
+    "source_dates": 1
+   },
+   "new_failed_checks": {
+    "source_dates": 1
+   },
+   "records_with_tool_outputs": 1,
+   "reported": {
+    "n": 1,
+    "no_tool_call_rate": 0.0,
+    "unretrieved_source_rate": 0.0,
+    "base_rate_n_unseen_rate": 0.0
+   },
+   "records": {
+    "hidden_price:kalshi:KXWATECHEMP-27FEB28-T265000:20261211T184358Z|frontier:sonnet": {
+     "old_pass": false,
+     "new_pass": false,
+     "new_failed": {
+      "source_dates": "base_rate: the source is a URL without source_published_at"
+     }
+    }
+   }
+  },
+  "m3-local-functional": {
+   "n_records": 1,
+   "old_pass": 1,
+   "new_pass": 0,
+   "old_failed_checks": {},
+   "new_failed_checks": {
+    "base_rate_provenance": 1
+   },
+   "records_with_tool_outputs": 1,
+   "reported": {
+    "n": 1,
+    "no_tool_call_rate": 1.0,
+    "unretrieved_source_rate": 0.0,
+    "base_rate_n_unseen_rate": 0.0
+   },
+   "records": {
+    "hidden_price:kalshi:KXWATECHEMP-27FEB28-T265000:20261211T184358Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate (n = 12, source 'Kalshi historical data for similar markets') came from no tool output: the run opened no page and ran no tool that could produce it"
+     }
+    }
+   }
+  },
+  "m3-local-functional-2": {
+   "n_records": 1,
+   "old_pass": 1,
+   "new_pass": 0,
+   "old_failed_checks": {},
+   "new_failed_checks": {
+    "base_rate_provenance": 1
+   },
+   "records_with_tool_outputs": 1,
+   "reported": {
+    "n": 1,
+    "no_tool_call_rate": 0.0,
+    "unretrieved_source_rate": 0.0,
+    "base_rate_n_unseen_rate": 0.0
+   },
+   "records": {
+    "hidden_price:kalshi:KXWATECHEMP-27FEB28-T265000:20261211T184358Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate n = 12 occurs in no tool output or retrieved page of this run (7 outputs); count with a tool (kalshi-tool, code) and copy its printed count"
+     }
+    }
+   }
+  },
+  "m3-local-functional-3": {
+   "n_records": 1,
+   "old_pass": 1,
+   "new_pass": 0,
+   "old_failed_checks": {},
+   "new_failed_checks": {
+    "base_rate_provenance": 1
+   },
+   "records_with_tool_outputs": 1,
+   "reported": {
+    "n": 1,
+    "no_tool_call_rate": 1.0,
+    "unretrieved_source_rate": 0.0,
+    "base_rate_n_unseen_rate": 1.0
+   },
+   "records": {
+    "hidden_price:kalshi:KXWATECHEMP-27FEB28-T265000:20261211T184358Z|local:qwen3:8b": {
+     "old_pass": true,
+     "new_pass": false,
+     "new_failed": {
+      "base_rate_provenance": "base rate (n = 12, source 'Kalshi historical data for similar markets') came from no tool output: the run opened no page and ran no tool that could produce it"
+     }
+    }
+   }
+  }
+ }
+}

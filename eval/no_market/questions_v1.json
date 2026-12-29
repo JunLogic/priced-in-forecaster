@@ -1,0 +1,85 @@
+{
+ "bank": "no_market_v1",
+ "written_at": "2026-12-18",
+ "written_by": "Prompt 76 build session (hand-written, WS-7e)",
+ "note": "Questions with NO market. Scoring is L1 now and L3 at resolution only (no price, so no L2 and no hidden_price). Run one with: python -m implied.method forecast --question-json eval/no_market/questions_v1.json --question-id <id> --out <dir>. Not pilot questions; never training targets.",
+ "questions": [
+  {
+   "id": "nm1-us-shutdown",
+   "mode": "no_market",
+   "spec": {
+    "text": "Will a lapse in US federal appropriations (a government shutdown) begin between 19 December 2026 and 31 January 2027?",
+    "resolution_criteria": "Resolves YES if, at any time from 2026-12-19 00:00 to 2027-01-31 23:59 US Eastern time, a lapse in appropriations begins for any part of the US federal government, so that the Office of Management and Budget directs affected agencies to carry out shutdown plans. Resolves NO otherwise. Sources: OMB statements and major US news reports.",
+    "deadline": "2027-01-31",
+    "category": "politics",
+    "edge_cases": [
+     "A lapse that lasts only a few hours (for example overnight, before a bill is signed) still counts if OMB directs agencies to begin shutdown procedures.",
+     "A lapse that began before 19 December 2026 does not count, even if it continues into the window.",
+     "A full-year funding law or a continuing resolution that covers the whole window means NO."
+    ],
+    "search_terms": ["government shutdown", "continuing resolution", "appropriations"]
+   }
+  },
+  {
+   "id": "nm2-ukraine-ceasefire",
+   "mode": "no_market",
+   "spec": {
+    "text": "Will Russia and Ukraine both sign a ceasefire or armistice agreement covering the whole front line that takes effect by 15 February 2027?",
+    "resolution_criteria": "Resolves YES if, by 2027-02-15 23:59 UTC, official representatives of both the Russian and the Ukrainian governments have signed a written ceasefire, truce or armistice agreement that covers the whole front line (not only a region, energy infrastructure or a holiday pause), and its stated start time has passed. Resolves NO otherwise. Sources: official government statements and major international news agencies.",
+    "deadline": "2027-02-15",
+    "category": "geopolitics",
+    "edge_cases": [
+     "A unilateral ceasefire declared by one side only does not count.",
+     "A partial ceasefire (energy, maritime, a single region) or a pause of under 7 days does not count.",
+     "An agreement that is signed and takes effect counts even if it is violated or collapses later."
+    ],
+    "search_terms": ["Russia Ukraine ceasefire", "Ukraine peace talks", "armistice"]
+   }
+  },
+  {
+   "id": "nm3-boj-january",
+   "mode": "no_market",
+   "spec": {
+    "text": "Will the Bank of Japan raise its short-term policy interest rate at a Monetary Policy Meeting that ends between 19 December 2026 and 31 January 2027?",
+    "resolution_criteria": "Resolves YES if the Bank of Japan's official Statement on Monetary Policy, released at the end of any Monetary Policy Meeting that ends between 2026-12-19 and 2027-01-31 (Japan time), raises the guideline for the uncollateralized overnight call rate (its short-term policy rate). Resolves NO if the rate is held or cut at every such meeting, or if no meeting ends in the window. Source: boj.or.jp.",
+    "deadline": "2027-01-31",
+    "category": "economics",
+    "edge_cases": [
+     "A change only to bond purchases or other balance-sheet tools, with the policy rate unchanged, does not count.",
+     "An emergency rate rise announced outside a Monetary Policy Meeting in the window counts."
+    ],
+    "search_terms": ["Bank of Japan rate hike", "BOJ policy meeting", "Ueda interest rate"]
+   }
+  },
+  {
+   "id": "nm4-au-unemployment",
+   "mode": "no_market",
+   "spec": {
+    "text": "Will Australia's seasonally adjusted unemployment rate for December 2026, as first published by the ABS, be 4.5% or higher?",
+    "resolution_criteria": "Resolves YES if the Australian Bureau of Statistics' first published estimate of the seasonally adjusted unemployment rate for December 2026 (Labour Force, Australia), rounded to one decimal place as published, is 4.5% or higher. Resolves NO if it is 4.4% or lower. If the ABS has not published the December 2026 figure by 2027-02-15, resolves NO. Source: abs.gov.au.",
+    "deadline": "2027-02-15",
+    "category": "economics",
+    "edge_cases": [
+     "Only the first published figure counts; later revisions are ignored.",
+     "The trend or original (not seasonally adjusted) series does not count."
+    ],
+    "search_terms": ["Australia unemployment rate", "ABS labour force", "Australian jobs data"]
+   }
+  },
+  {
+   "id": "nm5-china-q4-gdp",
+   "mode": "no_market",
+   "spec": {
+    "text": "Will China's National Bureau of Statistics report year-on-year real GDP growth of 4.5% or more for the fourth quarter of 2026?",
+    "resolution_criteria": "Resolves YES if the first official National Bureau of Statistics of China release of fourth-quarter 2026 GDP (year-on-year growth at constant prices), published by 2027-02-15, shows 4.5% or more as published. Resolves NO if it shows less than 4.5%, or if no such figure is published by 2027-02-15. Source: stats.gov.cn, or major news agencies quoting the release.",
+    "deadline": "2027-02-15",
+    "category": "economics",
+    "edge_cases": [
+     "Full-year 2026 growth does not count; only the fourth-quarter year-on-year figure does.",
+     "Quarter-on-quarter (seasonally adjusted) growth does not count."
+    ],
+    "search_terms": ["China fourth quarter GDP", "China GDP growth", "National Bureau of Statistics"]
+   }
+  }
+ ]
+}

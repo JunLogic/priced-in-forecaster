@@ -1,0 +1,68 @@
+
+The status column means: \emph{implemented} = in the package with unit tests; \emph{proposed} =
+specified here, not yet built. Real-data experiments (E1--E3 on ingested markets) need a few
+thousand resolved markets and are Phases~1--3. Everything below was run on this release.
+
+\subsection{Validation against known answers}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}Y Y Y@{}}
+\toprule
+\textbf{Check} & \textbf{Known answer} & \textbf{Result}\\
+\midrule
+LP bounds for $A\wedge B$, $A\vee B$ on 25 random price pairs & Fréchet bounds & agree to $10^{-7}$\\
+Exact recipe for $W\wedge\neg P$ with $P\to W$ & $(+1)\Prob(W)+(-1)\Prob(P)$ & recovered exactly\\
+Incoherent partition (sum 1.2) & minimum violation 0.2 & 0.2\\
+Maximum entropy, two free atoms & independence, $0.6\times0.7$ & $0.42\pm10^{-5}$\\
+FedWatch, September 2022 & CME: 2.335\%, 10\%/90\%; tree 8.1/75.2/16.7\% & exact to $10^{-4}$\\
+Breeden--Litzenberger, flat smile & lognormal $\Phi(-d_2)$ & within $2\times10^{-4}$\\
+Logit recalibration, 20{,}000 simulated contracts & $a=-0.2$, $b=1.4$ & both within 0.08\\
+Structural central value, no uncertainty & law of total probability & within $10^{-4}$\\
+As-of store & future markets, prices and outcomes invisible & enforced (unit-tested)\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The package has 76 tests (\code{pytest}, about 30 seconds), all passing.
+
+\subsection{Harness validation on synthetic universes (E5)}
+Universes of 150 and 300 markets driven by 10 latent factors (Section~\ref{sec:eval}, E5).
+Each factor has two disjoint synonym vocabularies, and a quarter of titles contain a misleading
+word. Every market serves as a target; selectors pick $k=10$ inputs from text alone, except the
+oracle, which sees the true loadings. The ``semantic'' selector knows the synonym-to-factor map, a
+stand-in for an LLM's semantic knowledge. It is \emph{simulated}, not a real LLM.
+
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{150 markets} & \multicolumn{2}{c}{300 markets}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Selector & median $R^2$ & vs random (95\% CI) & median $R^2$ & vs random (95\% CI)\\
+\midrule
+Oracle (true loadings) & 0.299 & $+0.216\ [+0.150,+0.319]$ & 0.273 & $+0.198\ [+0.159,+0.246]$\\
+Semantic (simulated LLM) & 0.252 & $+0.186\ [+0.119,+0.266]$ & 0.258 & $+0.192\ [+0.158,+0.239]$\\
+Lexical TF-IDF & 0.247 & $+0.159\ [+0.117,+0.219]$ & 0.250 & $+0.192\ [+0.156,+0.224]$\\
+Random & 0.000 & --- & 0.000 & ---\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_e1.pdf}
+\caption{Per-target out-of-sample $R^2$ by selector, 300-market universe. Boxes show quartiles,
+whiskers the 5--95\% range.}
+\label{fig:e1}
+\end{figure}
+
+\textbf{What this shows.} The harness has the power to separate informative input selection from
+random selection by a wide margin, with tight confidence intervals, and it ranks the oracle first.
+
+\textbf{What it does not show.} The semantic-versus-lexical gap is small. The mean paired
+difference is $+0.004$, with 95\% CI $[-0.018,+0.026]$ at 150 targets and $[-0.014,+0.022]$ at
+300, so it is not resolved. If the real LLM advantage over embedding search is of this size,
+Phase~2 needs on the order of a thousand or more post-cutoff targets, or a more sensitive statistic
+(for example, restricting to targets whose lexical neighbours are scarce). This is the most
+important design input for the real-data study, and it was only visible because the harness was
+tested on data with a known answer.

@@ -1,0 +1,44 @@
+{
+ "_source": "events?limit=200&min_close_ts=1748736000&series_ticker=KXAAAGASCDAZ",
+ "events": [
+  {
+   "category": "Economics",
+   "collateral_return_type": "MECNET",
+   "event_ticker": "KXAAAGASCDAZ-26DEC03",
+   "exchange_index": 0,
+   "last_updated_ts": "2026-12-02T11:04:09.381846Z",
+   "mutually_exclusive": true,
+   "series_ticker": "KXAAAGASCDAZ",
+   "settlement_sources": [
+    {
+     "name": "AAA",
+     "url": "https://gasprices.aaa.com/?state=AZ"
+    }
+   ],
+   "strike_date": "2026-12-03T04:59:00Z",
+   "strike_period": "",
+   "sub_title": "On Dec 3, 2026",
+   "title": "Arizona gas price on Dec 3, 2026"
+  },
+  {
+   "category": "Economics",
+   "collateral_return_type": "MECNET",
+   "event_ticker": "KXAAAGASCDAZ-26DEC02",
+   "exchange_index": 0,
+   "last_updated_ts": "2026-12-02T05:02:38.481868Z",
+   "mutually_exclusive": true,
+   "series_ticker": "KXAAAGASCDAZ",
+   "settlement_sources": [
+    {
+     "name": "AAA",
+     "url": "https://gasprices.aaa.com/?state=AZ"
+    }
+   ],
+   "strike_date": "2026-12-02T04:59:00Z",
+   "strike_period": "",
+   "sub_title": "On Dec 2, 2026",
+   "title": "Arizona gas price today"
+  }
+ ],
+ "cursor": ""
+}

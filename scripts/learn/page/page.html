@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>How a model learns, from nothing</title>
+<link rel="icon" href="data:,">
+<style>
+{{css}}
+</style>
+</head>
+<body>
+<main>
+
+<header class="top">
+<p class="dateline"><span>How a model learns</span><span>A student project. Made on 23 and 24 December 2026 from our own runs, on one home PC</span></p>
+<h1>How a model learns, from nothing</h1>
+<div class="ladder" id="ladder" aria-label="Seven titles written by the same network at seven moments of its training">
+{{ladder}}
+</div>
+<div class="lead">
+<p>Those seven lines were written by the same network, with the same throws of the dice, at seven moments of its life. Nobody gave it a dictionary or a rule of grammar. It read question titles from a prediction market (a site where people trade on questions like “Will the Fed cut rates?”), guessed every next letter, and was told how wrong it was.</p>
+<p>This page shows how that works, one idea at a time. You need derivatives and a little probability, and no programming. Nothing here is a mock-up. The network is made of {{n:main.weights|int}} numbers and learned for {{n:main.seconds|minutes}} on the graphics card of one home PC, and copies of it are running inside this page. At the end we turn to the big model that this project has been training: what it learned, and what it didn't.</p>
+</div>
+</header>
+
+<section id="guess">
+<h2>First, do its job yourself</h2>
+<div class="row">
+<aside><p>The network gets the same job with {{n:main.symbols|int}} symbols to choose from. You only get eight, so you have an advantage.</p></aside>
+<div class="body">
+<p>Here is the beginning of a real title. Which letter comes next? Pick one, and say how sure you are.</p>
+<div id="game" class="panel"></div>
+</div>
+</div>
+</section>
+
+<section id="cost">
+<h2>What a guess costs</h2>
+<div class="row">
+<aside><p><b>Loss</b> is the average cost of a guess. It is the only thing the network is ever told about how it is doing.</p></aside>
+<div class="body">
+<p>To improve, the network needs one number that says how bad a guess was. Suppose you gave the letter that really came the probability <i>p</i>. We want three things:</p>
+<ul class="plain">
+<li>if you were certain and right, the cost is zero;</li>
+<li>the less you believed in the truth, the more you pay;</li>
+<li>costs add up. Two surprises in a row have probability <i>p</i> times <i>q</i>, and should cost the first plus the second.</li>
+</ul>
+<p>Only the logarithm turns a product into a sum like that. So the cost is</p>
+{{m:cost}}
+<div class="panel" id="costpanel">
+<label class="slide"><span>You gave the true letter a probability of <output id="pout">25%</output></span><input type="range" id="pin" min="1" max="100" value="25"></label>
+<div class="chart" id="costchart"></div>
+<p class="say" id="costsay" aria-live="polite"></p>
+</div>
+<p>Average that over many letters and you have the loss:</p>
+{{m:loss}}
+<p>There is a reason to like this formula beyond the adding. It makes honesty the cheapest answer. Try it on something real. Among the {{n:measured.honest.of|int}} titles the network learned from that start with “Will T”, the next letter was “r”, usually on the way to “Trump”, in {{n:measured.honest.share|pct1}} of cases. If you had to name one probability for “r”, every time, what should you say?</p>
+<div class="panel">
+<label class="slide"><span>You always say <output id="hout">90%</output></span><input type="range" id="hin" min="1" max="99" value="90"></label>
+<div class="chart" id="honestchart"></div>
+<p class="say" id="honestsay" aria-live="polite"></p>
+</div>
+<p>You can prove it in one line. With the true share <i>f</i>, the average cost is lowest where its derivative is zero:</p>
+{{m:honest}}
+<p>Exaggerating costs you, and so does playing it safe. The same formula grades a forecaster who says “70% yes”, and it will come back when we get to our own model.</p>
+</div>
+</div>
+</section>
+
+<section id="machine">
+<h2>A machine made of numbers</h2>
+<div class="row">
+<aside><p><b>A weight</b> is one number in the machine that training may change. This network has {{n:main.weights|int}}. The big model has {{n:qwen.c1_weights.all_numbers|billion}} billion.</p></aside>
+<div class="body">
+<p>How do you calculate with letters? You look each one up in a table. Here is everything that happens between “Wil” and a guess.</p>
+<ol class="flow">
+<li><b>Letters become numbers.</b> Every symbol has its own list of {{n:main.width|int}} numbers, and so does every position. “W” in first place is the sum of two such lists.</li>
+<li><b>Look around, then work.</b> Three times over, in three <b>layers</b>, every letter collects something from the letters before it, and then the numbers are multiplied, added, and set to zero where they are negative. That last bend matters: multiplying by 3 and then by 5 is only multiplying by 15, so without a bend in between, three layers could do no more than one.</li>
+<li><b>Numbers become scores.</b> The last {{n:main.width|int}} numbers are multiplied by one more table and give one score per symbol, {{n:main.symbols|int}} in all.</li>
+<li><b>Scores become probabilities.</b> Raise <i>e</i> to each score <i>s</i>, so that nothing is negative, and divide by the total, so that everything adds up to 1:</li>
+</ol>
+{{m:softmax}}
+<p>The tables are the weights. At the start, each one is a small random number. So the machine works perfectly well from the first second, and has no idea about anything. Let it write:</p>
+<div class="panel">
+<button type="button" id="babble">Write with the untrained network</button>
+<p class="written" id="babbleout" aria-live="polite">&nbsp;</p>
+<p class="dim small">Every press throws new dice. This is the real network from step 0, calculated in your browser now.</p>
+</div>
+<p>Its loss on titles kept aside is {{n:main.first.h|2}}. Giving all {{n:main.symbols|int}} symbols the same probability would cost ln {{n:main.symbols|int}} = {{n:measured.even|2}}. It is a little worse than knowing nothing, because its small random preferences are preferences for nonsense.</p>
+</div>
+</div>
+</section>
+
+<section id="step">
+<h2>One weight, one slope, one step</h2>
+<div class="row">
+<aside><p>This is the heart of the page. Everything after it is the same step again, {{n:main.steps|int}} times, for every weight.</p></aside>
+<div class="body">
+<h3>Move one weight by hand</h3>
+<p>Take one of the {{n:main.weights|int}} weights: the one in the last table that links inner number {{n:hand.inner_number|int}} to the score of the letter “l”. At the start it happens to be {{n:hand.weight|4}}. Leave all the others alone, move this one, and watch the loss on the first {{n:hand.titles|int}} titles it was given ({{n:hand.lessons|int}} guesses). Where is it lowest?</p>
+<div class="panel">
+<label class="slide"><span>The weight is <output id="wout"></output>, and the loss is <output id="lout"></output></span><input type="range" id="win" min="150" max="450" value="300"></label>
+<div class="chart" id="weightchart"></div>
+<div class="buttons"><button type="button" id="showall">Show the whole valley</button></div>
+</div>
+<h3>Let the slope tell you</h3>
+<p>You found the valley by trying. That is hopeless with {{n:main.weights|int}} weights at once. But you know a better way: the derivative says which way is down, from a single place. Measure it by moving the weight by a hair, 0.01, and comparing.</p>
+<table class="sums" id="slopetable"></table>
+<p>Then step against the slope. If the slope is negative, the loss falls to the right, so go right. How far? The slope times a number that you choose, called the learning rate <i>η</i>:</p>
+{{m:step}}
+<div class="panel">
+<fieldset class="chips" id="etas"><legend>Learning rate <i>η</i></legend></fieldset>
+<div class="buttons"><button type="button" id="dostep">Take a step</button><button type="button" id="restart" class="quiet">Start again</button></div>
+<div class="chart" id="stepchart"></div>
+<ol class="steplog" id="steplog" aria-live="polite"></ol>
+</div>
+<h3>Where the slope comes from</h3>
+<p>Even the second measurement isn't needed. The chain rule gives the slope exactly, and for this weight you can check it on a calculator. Take one single guess. The network has read “Wil”, the truth is “l”, and it gave “l” only {{n:hand.one_lesson.p|pct2}}. The cost is −ln <i>p</i>, the score <i>s</i> of “l” is a sum that contains our weight times the number <i>x</i> that flows into it, and here <i>x</i> = {{n:hand.one_lesson.input|3}}. Two short derivatives, multiplied:</p>
+{{m:chain}}
+<p>With the real numbers:</p>
+{{m:chainnumbers}}
+<p>Read it from left to right. The first part is <b>how wrong the guess was</b>: what the network said minus the truth, which is 1 for the letter that came and 0 for the others. The second part is <b>how much this weight had to do with it</b>. A weight that carried nothing (<i>x</i> = 0) gets no blame.</p>
+<p>Now average that product over all {{n:hand.lessons|int}} guesses, right and wrong ones together. It gives {{n:hand.slope_calculated|4}}. Your measured slope was {{n:hand.slope_measured|4}}. The small gap is there because 0.01 isn't infinitely small.</p>
+<details><summary>And the weights deeper inside?</summary>
+<p>They work through other weights, so the chain rule has more links: from the loss back to the last table, from there into the third layer, and so on to the very first one. Each layer hands its slopes to the one before it. This is called backpropagation, and it is the chain rule with good bookkeeping. We checked one weight in the first layer (row {{n:hand.deep.row|int}}, column {{n:hand.deep.column|int}} of a table called “query”). The chain rule says {{n:hand.deep.slope_pytorch|8}}. Measuring by hand says {{n:hand.deep.slope_measured|8}}.</p></details>
+<h3>Now all of them at once</h3>
+<p>Do this for every weight and you have a list of {{n:main.weights|int}} slopes: the <b>gradient</b>, written ∇<i>L</i>. One step moves every weight against its own slope at the same time. How big should the step be? This is the untrained network after one such step, for {{n:measured.walk_points|int}} different sizes.</p>
+<div class="panel">
+<label class="slide"><span>Learning rate <output id="eout"></output>: the loss goes from {{n:hand.loss|2}} to <output id="aout"></output></span><input type="range" id="ein" min="0" max="48" value="6"></label>
+<div class="chart" id="walkchart"></div>
+<p class="say" id="walksay" aria-live="polite"></p>
+</div>
+<p>A slope is only true close by. Go too far and you land on the other side of the valley, or somewhere much worse. That's why training takes many small steps, each with {{n:hand.titles|int}} other titles. Our run also uses a common refinement called Adam, which gives every weight its own step size, based on its recent slopes. The idea stays what you just did by hand.</p>
+</div>
+</div>
+</section>
+
+<section id="film">
+<h2>{{n:main.steps|int}} steps, and what they do</h2>
+<div class="row">
+<aside><p>We looked in at {{n:main.moment_count|int}} moments, many of them early, because that is when most things change.</p>
+<p>The dashed lines are plain tables of counts: “how often did each letter follow these letters?” They show how good you can get by counting.</p></aside>
+<div class="body wide">
+<div class="panel filmpanel">
+<div class="filmhead">
+<p class="big"><span class="dim">Step</span> <span id="fstep">0</span></p>
+<p class="big"><span class="dim">Loss</span> <span id="floss">0</span></p>
+</div>
+<div class="chart" id="filmchart"></div>
+<div class="scrub"><input type="range" id="fin" min="0" max="25" value="0" aria-label="Moment of training"></div>
+<div class="buttons"><button type="button" id="play">Play</button></div>
+<p class="say" id="fsay" aria-live="polite"></p>
+<h4>It writes</h4>
+<div id="fwritten" class="lines"></div>
+<h4>A title it has never seen. The red bars are what each letter cost</h4>
+<div id="fcost" class="strip"></div>
+<h4>After <span class="mono" id="fbegin"></span> it expects</h4>
+<fieldset class="chips" id="begins"><legend class="vh">Beginning of the title</legend></fieldset>
+<div id="fbars" class="bars"></div>
+</div>
+<p>Watch the order. First it learns that spaces and “e” are common. Then which letters go together. Then words, then the shapes of whole questions: “Will … be the Republican nominee for …”. Nobody planned these stages. Each was simply the quickest way left to lower the loss.</p>
+<p>We say that the network “knows more” with every step. What really happens is modest: {{n:main.weights|int}} numbers move a little, and the letters that really came get a bit more probability.</p>
+
+<h3>It found out what a letter is</h3>
+<p>Remember that every symbol has its own list of {{n:main.width|int}} numbers. At the start the lists are random, so “a” is no closer to “A” than to “7”. Pick a symbol and move through the training. These are its closest neighbours at that moment:</p>
+<div class="panel">
+<fieldset class="chips mono" id="symbols"><legend class="vh">Symbol</legend></fieldset>
+<input type="range" id="fin2" min="0" max="25" value="0" aria-label="Moment of training">
+<div class="near" id="near" aria-live="polite"></div>
+<p class="say" id="nearsay"></p>
+</div>
+
+<h3>Talk to it</h3>
+<p>Type a beginning, choose the network's age, and let it go on. The bar under each letter shows how surprised the network was by its own dice.</p>
+<div class="panel" id="talk">
+<fieldset class="chips" id="ages"><legend>Its age, in steps</legend></fieldset>
+<label class="field"><span>Your beginning</span><input type="text" id="tbegin" class="mono" maxlength="60" value="Will the " autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+<label class="slide"><span>Courage <output id="tout">0.8</output></span><input type="range" id="tin" min="2" max="15" value="8"></label>
+<div class="buttons"><button type="button" id="go">Write three titles</button></div>
+<div id="tresult" class="strips" aria-live="polite"></div>
+<h4>What it expects after your beginning</h4>
+<div id="tbars" class="bars"></div>
+<p class="dim small">Courage is the temperature: every score is divided by it before the dice are thrown. Low means it nearly always takes its favourite. The bars show temperature 1.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="attention">
+<h2>What it looks at</h2>
+<div class="row">
+<aside><p><b>Attention</b> is the part of the machine that made today's language models possible (2017). It lets the network decide for itself which earlier letters matter now.</p></aside>
+<div class="body">
+<p>To guess the next letter, the last one alone is of little use. So each position sends out a question, a short list of numbers <i>q</i>. Every earlier position holds up a label <i>k</i> and a message <i>v</i>. Where question and label point the same way, their product is large, and more of that message comes through:</p>
+{{m:attention}}
+<p>Here <i>d</i> is the length of those lists, {{n:measured.head_size|int}} numbers. A longer list makes larger products, and dividing by its square root keeps them in a sensible range. Questions, labels and messages all come from tables of weights, so what to look for is learned as well. Each layer does this four times in parallel, and each time is called a head.</p>
+<p>Tap a letter. The blue behind the earlier letters shows where the network looked when it had just read that letter.</p>
+<div class="panel">
+<label class="field"><span>A title (change it if you like)</span><input type="text" id="aintext" class="mono" maxlength="70" value="{{n:main.watched|text}}" autocomplete="off" spellcheck="false"></label>
+<div id="atext" class="look mono" role="group" aria-label="Letters of the title"></div>
+<fieldset class="chips" id="aage"><legend>Age</legend></fieldset>
+<fieldset class="heads" id="heads"><legend>Layer and head</legend></fieldset>
+<p class="say" id="asay" aria-live="polite"></p>
+</div>
+<p>On {{n:measured.looks_titles|int}} held-out titles, the heads of the first layer spend {{n:measured.looks.0.last_four|pct0}} of their attention on the last four symbols: they spell. In the third layer that is only {{n:measured.looks.2.last_four|pct0}}, and the rest goes further back. It has to. Whether “2027” is followed by a question mark depends on how the title began:</p>
+<table class="sums">
+<tr><td class="mono">Will the Fed cut rates before March 2027</td><td class="nw">“?” gets</td><td class="num">{{n:measured.endings.0|pct1}}</td></tr>
+<tr><td class="mono">Fed rate in March 2027</td><td class="nw">“?” gets</td><td class="num">{{n:measured.endings.1|pct1}}</td></tr>
+</table>
+<p>Both end in “March 2027”. Only something that looks further back can tell the two apart.</p>
+<p class="dim">Don't read too much into a single head. Some have a clear habit, many don't, and what a head looks at isn't always what decides the guess.</p>
+</div>
+</div>
+</section>
+
+<section id="memory">
+<h2>Has it learned, or does it only remember?</h2>
+<div class="row">
+<aside><p><b>Held-out</b> titles are set aside before training. The network is tested on them and never learns from them. We set aside whole families of questions: {{n:main.titles_held_out|int}} titles.</p></aside>
+<div class="body">
+<p>There is a cheap way to a low loss: learn the titles by heart. To see the difference, we trained a twin. Same network, same number of steps, but only {{n:memorise.titles_learned|int}} titles instead of {{n:main.titles_learned|int}}.</p>
+<div class="panel">
+<fieldset class="chips" id="twins"><legend class="vh">Which network</legend></fieldset>
+<div class="chart" id="twinchart"></div>
+<p class="say" id="twinsay" aria-live="polite"></p>
+<div id="twinlines" class="lines"></div>
+</div>
+<p>The twin's loss on its own titles falls to {{n:memorise.last.l|2}}, far below the main network's {{n:main.last.l|2}}, and a careless person would call it the better network. On titles it has never seen it gets worse and worse: after step {{n:memorise.best_step|int}} every improvement at home is a loss outside. At the end, {{n:memorise.last.copies|int}} of the {{n:memorise.last.written_count|int}} titles it writes are exact copies. The main network copies {{n:main.last.copies|int}} of {{n:main.last.written_count|int}}, mostly short ones like “{{n:measured.copy_example|text}}”.</p>
+<p>So a falling loss proves nothing by itself. <b>Always ask: on which questions?</b></p>
+<h3>Real or made up?</h3>
+<p>Four of these are real titles that the network never saw. Four were written by it, and exist nowhere in its data.</p>
+<div class="panel" id="quiz"></div>
+</div>
+</div>
+</section>
+
+<section id="qwen">
+<h2>Now the big one</h2>
+<div class="row">
+<aside><p><b>Fine-tuning</b> means going on with the training of a finished model, with your own examples and small steps.</p>
+<p>Model: Qwen3-1.7B, made by Alibaba and free to use.</p></aside>
+<div class="body">
+<p>Our Qwen model is the same kind of machine: tables of weights, layers, attention, a guess for the next piece of text. It has {{n:measured.times_bigger|int}} times as many weights as the network above, and its makers had already trained it on a huge amount of text. It wrote good English before we touched it. We wanted something else from it: a good number.</p>
+<p>So the lesson changes. On a prediction market, a contract pays 1 dollar if the answer is yes and nothing if it is no. A price of 30 cents therefore works like a crowd's forecast of about 30%. We wanted our model to give such a number for a question whose price it can't see. We made three attempts that have a result.</p>
+
+<h3>Attempt 1, November: copy a formula</h3>
+<p>We showed it {{n:qwen.sft_rows|int}} worked examples, written out as text. Each one showed how a simple rule estimates the price of one question from the prices of related ones. The loss is the one you know: the cost of guessing the next piece of that text.</p>
+<div class="pair"><div class="chart" id="sftchart"></div><p>The loss fell from {{n:qwen.imitation.first|2}} to {{n:qwen.imitation.last|2}}. A beautiful curve. Then came {{n:qwen.imitation.vs_formula.n|int}} new questions from {{n:qwen.imitation.vs_formula.clusters|int}} events, and it was <b>worse</b> than the rule it had copied.</p></div>
+<p class="lesson"><b>What it taught us.</b> The loss measures how well the model does what you show it. If you show it a formula, the best it can become is that formula, and it makes its own mistakes on the way.</p>
+
+<h3>Attempt 2, November: practise for a reward</h3>
+<p>Then we let it write its own answers and rewarded it when they came close to the real price: {{n:qwen.practice.steps|int}} steps, eight tries for each question.</p>
+<div class="pair"><div class="chart" id="grpochart"></div><p>In practice the average reward rose from {{n:qwen.practice.reward_first|signed2}} to {{n:qwen.practice.reward_last|signed2}}. On the same new questions it got worse still. It had found a shortcut: just repeat the price of another market. It did that in {{n:qwen.imitation.copy_share|pct0}} of answers before the practice and in {{n:qwen.practice.copy_share|pct0}} after.</p></div>
+<p class="lesson"><b>What it taught us.</b> You get what you reward. Bold answers sometimes failed badly, copying never did, and our choice of practice questions was full of cases where boldness could fail.</p>
+
+<h3>Attempt 3, December: learn from prices</h3>
+<p>This one read a question, the prices of related markets, and a rough starting number for questions of its kind. It had to say where the price would be seven days later. You try it. These are three of its real training questions, and “our model” is a copy that had not learned from that question.</p>
+<div class="panel" id="forecast"></div>
+<p>It got {{n:qwen.c1.rows|int}} such questions, twice each. {{n:qwen.c1.steps|int}} steps took {{n:qwen.c1.seconds|minutes}}. Only thin extra tables were trained ({{n:qwen.c1_weights.trained_numbers|million}} million numbers) beside Qwen's own tables, which stayed as they were. In use, the thin tables are added on top.</p>
+<div class="chart" id="c1chart"></div>
+<p class="dim small">Extra cost per question: how much more it paid than a forecaster who knew the later price. Dots are single steps of 16 questions, the line is the average of 25 steps.</p>
+<p>That looks like learning. From step 26 to the end of the first pass (one trip through all the questions), it paid {{n:qwen.c1.first_pass|3}} on average. In the last 50 steps, with questions it had met once before, it paid {{n:qwen.c1.last_50|3}}. After the twin above, you know what to ask.</p>
+<h4>What did it do on questions it had not learned from?</h4>
+<p>We had also trained three copies, each without one third of the events, so every question has a forecast from a copy that never saw it. Each dot is one question. To the right: how far the price really was from the starting number. Up: how far the model moved away from it.</p>
+<div class="chart" id="movechart"></div>
+<p>A perfect forecaster would put every dot on the diagonal. Ours are on a flat line. The price was {{n:qwen.c1_moves.average_needed|points}} points away from the starting number on average, and the model moved {{n:qwen.c1_moves.average_move|points1}} points. Its moves went the right way {{n:qwen.c1_moves.right_direction|pct0}} of the time (between {{n:qwen.c1_moves.right_direction_95.0|pct0}} and {{n:qwen.c1_moves.right_direction_95.1|pct0}} if you allow for luck), so a coin would have done as well. Its extra cost was {{n:qwen.c1_moves.kl_model|4}}, against {{n:qwen.c1_moves.kl_reference|4}} for the starting number alone. It had learned to stay where it was put.</p>
+
+<h4>The result on later questions</h4>
+<p>On {{n:qwen.c1_result.n|int}} later questions from {{n:qwen.c1_result.events|int}} events, looked at once, it was better than the starting number by {{n:qwen.c1_result.vs_reference.mean|signed4}}, with a 95% interval from {{n:qwen.c1_result.vs_reference.lo|signed4}} to {{n:qwen.c1_result.vs_reference.hi|signed4}}. Read the interval like this: with other questions of the same kind, the average would have come out a little different, and this is the range of true gains that fit what we saw. Zero is inside, so there is <b>no clear gain</b>. All three attempts, in the same unit as the loss:</p>
+<div class="chart" id="resultchart"></div>
+<p class="dim small">The first two are compared with the simple rule on 800 questions, the third with its starting number on 604 others, so compare each with zero and not with one another. In the third, the model's moves were first shrunk to {{n:qwen.c1_result.shrink|pct0}}, a factor fitted on training questions; without that it is {{n:qwen.c1_result.raw_vs_reference.mean|signed4}} ({{n:qwen.c1_result.raw_vs_reference.lo|signed4}} to {{n:qwen.c1_result.raw_vs_reference.hi|signed4}}). These questions were kept for choosing between models. A final test would need a second pile that nobody has used for anything.</p>
+
+<h4>What moved inside</h4>
+<p>Qwen's tables stayed as they were, but in use the thin new tables are added to them, and the sum is what does the work. So we compared each table alone with the table plus its addition. Each square is one table of Qwen, and a stronger blue means a larger addition, measured against the table's own size.</p>
+<div class="chart" id="weightsmap"></div>
+<p>Nothing changed much: between {{n:qwen.c1_weights.smallest|pct1}} and {{n:qwen.c1_weights.largest|pct1}}. The changes are largest in the last layers, close to the answer. The Qwen that writes good English is still almost all there. Fine-tuning turned a few knobs near the exit.</p>
+
+<h4>Four more models, marked once</h4>
+<p>C2 to C5 are variations of attempt 3: an answer written as text, more questions, a bigger model. Each curve goes down. On 23 December we looked at each result once, by rules written down beforehand. All four came out a little better than the starting number, and for every one of them the interval contains zero. The best, C4, gained {{n:outcome.older.C4.mean|signed4}} [{{n:outcome.older.C4.lo|signed4}}, {{n:outcome.older.C4.hi|signed4}}]. So learning from prices never gave a gain that we can tell from luck, and we stopped.</p>
+<div class="four" id="unscored"></div>
+</div>
+</div>
+</section>
+
+<section id="why">
+<h2>Why a good writer can be a bad forecaster</h2>
+<div class="row">
+<aside><p>The tiny network and the big one fail at this in the same way, and the tiny one lets you see why.</p></aside>
+<div class="body">
+<p><b>Its training asked a different question.</b> Not “will this happen?” but “what comes next in the text?”. Here is what three titles cost our tiny network, all letters together:</p>
+<table class="sums" id="sentences">{{sentences}}</table>
+<p>It finds the Democratic sentence more likely than the Republican one. That says nothing about Texas. Of the titles it learned from, {{n:measured.will_the.Democratic|int}} start with “Will the Democratic” and {{n:measured.will_the.Republican|int}} with “Will the Republican”. It has learned how often people <i>ask</i>, and never once saw an answer.</p>
+<p><b>Good English is no evidence of judgement.</b> We gave the untouched Qwen {{n:qwen.untouched_probe.items|int}} questions that were settled after its training, with nothing but the title and the deadline, and took every pair of one that came true and one that didn't. How often does the one that came true get the higher chance? A coin manages half of the pairs, 0.50. A perfect forecaster manages all of them, which scores 1. Qwen scored {{n:qwen.untouched_probe.auc|2}} (95% interval {{n:qwen.untouched_probe.lo|2}} to {{n:qwen.untouched_probe.hi|2}}). It is a small test, and it may not bring out everything the model knows.</p>
+<p><b>The world gives far fewer lessons than text.</b> One pass through our titles is {{n:measured.guesses_per_pass|int}} guesses, each marked at once, and most of them follow habits that repeat all the time. Attempt 3 had {{n:qwen.c1.rows|int}} prices from {{n:qwen.c1_moves.events|int}} events. One event is one lesson, however many words we write about it.</p>
+<p><b>Much of the answer isn't in the question.</b> After “Republica” comes “n”. After a headline, several things can happen, and even a perfect forecaster keeps paying. When the lessons are that noisy, the cheapest thing to learn is caution, and that is what our model learned.</p>
+<p>None of this means that it can't work. It means that the loss on text, the training curve and the good English are all the wrong evidence. The right evidence is a set of questions kept aside, looked at once, with an interval.</p>
+</div>
+</div>
+</section>
+
+<section id="next">
+<h2>What comes next</h2>
+<div class="row">
+<aside><p>The first part was written before the final test. The test itself was opened once, on 24 December 2026.</p></aside>
+<div class="body">
+<div id="outcome-runs">
+<h3>Attempt 4: learn from what really happened</h3>
+<p>So far, the target was a formula or a price. Now it is the answer itself: yes or no. The model writes a few sentences and a probability, four times for the same question. Then code looks up what happened and gives each answer a reward. A bold right answer earns the most, and a bold wrong one the least. The weights move a little towards the answers that earned more than the other three. This is called reinforcement learning, and it is practice in the plain sense of the word.</p>
+<div class="pair"><div class="chart" id="rewardchart"></div><p>The bigger model practised on {{n:outcome.practised_on|int}} settled questions, for {{n:outcome.seconds|minutes}}. Its average reward went from {{n:outcome.reward_first|2}} to {{n:outcome.reward_last|2}}, where {{n:outcome.best_reward|1}} is perfect. You have seen a curve like this before.</p></div>
+<p>Then {{n:outcome.questions|int}} later questions, none of which it had practised on. The mark is the square of the miss: say 70% and it happens, and you are 0.3 off, which costs 0.09. Lower is better. Always saying 50% costs 0.25.</p>
+<div class="chart" id="outcomechart"></div>
+<p><b>The small model got better.</b> It started out worse than always saying 50%, and practice changed its error by {{n:outcome.g1_vs_untrained.diff|signed3}} [{{n:outcome.g1_vs_untrained.lo|signed3}}, {{n:outcome.g1_vs_untrained.hi|signed3}}]. <b>The bigger one didn't move.</b> Its difference is {{n:outcome.g2_vs_untrained.diff|signed3}} [{{n:outcome.g2_vs_untrained.lo|signed3}}, {{n:outcome.g2_vs_untrained.hi|signed3}}], which is as close to nothing as we can measure. And on these questions <b>neither beats counting</b>: look up how often such questions ended in yes, and say that number.</p>
+<dl>
+<div><dt>Better than the same model untrained?</dt><dd>The small one, yes, in one run. The bigger one, no.</dd></div>
+<div><dt>Better than a simple formula?</dt><dd>No. None of the models we trained was.</dd></div>
+<div><dt>How sure is this?</dt><dd>These {{n:outcome.questions|int}} questions are the ones we use to choose between versions, so this is not the final test. That one comes next. The bigger model is shown with {{n:outcome.how_many_seeds|text}}. With so few questions, a small difference can be luck. The intervals say how large that luck can be.</dd></div>
+</dl>
+</div>
+<p>The plan was fixed before any training: questions sorted by date, a locked pile that is opened once, and the two questions above as the tests, the first one first. Its author guessed a chance of about 60% for the first and 15 to 20% for the second. Those are guesses, written down so that we can't pretend later that we always knew.</p>
+<div id="final-test">
+<h3>The final test: we opened the locked pile</h3>
+<p>{{n:final.rows|int}} questions from September to November, in {{n:final.clusters|int}} groups of related ones. We had never looked at their answers. The model, its opponents and the scoring were all fixed first, and another reader checked them. Then we looked, once.</p>
+<div class="chart" id="finalchart"></div>
+<p><b>Did training help? We could not show it.</b> The opponent was the same model without training, its numbers corrected by a simple rule with two settings. Against it, our trained model's error changed by {{n:final.p1.diff|signed3}} [{{n:final.p1.lo|signed3}}, {{n:final.p1.hi|signed3}}]. Lower would have been better. All three runs came out on the wrong side of zero, and the interval still contains it. Against its plain untrained self the change is {{n:final.u3.diff|signed3}} [{{n:final.u3.lo|signed3}}, {{n:final.u3.hi|signed3}}]: the practice left it where it was. This test could only have shown an improvement of about {{n:final.detectable|3}} or more, so a smaller gain may have been missed. It is also only one period of time, and the model never saw a market's price.</p>
+<p><b>The curve went up, and the forecasts did not get better.</b> The reward you saw climbing was earned on the questions it practised on. That is why a locked pile is worth the trouble.</p>
+<p><b>The surprise was our counting rule.</b> On the earlier questions it was the best simple method, with {{n:outcome.brier.B1|3}}. Here it scored {{n:final.scores.B1|3}}, behind somebody who always says 28%, though not clearly. We had picked it because it was the best of several, and the best of several is often a little lucky. The same trap waits for anyone who tries ten models and reports the best one.</p>
+<p>A small formula that was fitted on the training questions did best among our own methods. We had not chosen it before the test, so that is an idea to test on new questions, and not a result. And where a market has a price, the price is far ahead: {{n:final.market|3}}, against {{n:final.candidate_there|3}} for our model on the same {{n:final.market_rows|int}} questions.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="recap">
+<h2>The whole page in six lines</h2>
+<ol class="recap">
+<li>A model turns the text so far into a probability for everything that could come next.</li>
+<li>A guess costs −ln of the probability it gave to the truth. The average is the loss.</li>
+<li>The slope of the loss says, for each weight, which way is worse. Step the other way.</li>
+<li>Repeat, and the model gets better at what it is marked on, and at nothing else on purpose.</li>
+<li>Only questions it never saw can tell you whether it learned or remembered.</li>
+<li>The tiny one has learned to write. The big one could always write. We trained it to forecast, tested it once on a locked pile, and it had not got better.</li>
+</ol>
+</section>
+
+<section id="sources" class="sources">
+<h2>Where every number comes from</h2>
+<dl>
+<div><dt>The tiny network</dt><dd>Trained for this page on 23 December 2026 ({{n:main.device|text}}, {{n:main.seconds|int}} seconds including the filming). Code: <span class="mono">scripts/learn/tiny_transformer.py</span>, one file with comments, made to be read beside this page. The twin with {{n:memorise.titles_learned|int}} titles: the same code, on the {{n:memorise.device|text}}.</dd></div>
+<div><dt>The titles</dt><dd>{{n:measured.counts.titles_kept|int}} titles from our copy of Kalshi, a prediction market; {{n:main.titles_learned|int}} to learn from and {{n:main.titles_held_out|int}} held out. The few that are missing from this sum were dropped, because they were near copies of titles it had learned from. Only titles: no price, no result. Repeated patterns count at most twice. All events kept for our tests are left out, and so is everything that opened on or after 1 December 2026.</dd></div>
+<div><dt>Live in your browser</dt><dd>The babble, “Talk to it” and “What it looks at” are calculated here, by copies of the network at {{n:measured.live_copies|int}} ages. To keep the page small, their weights are rounded to 255 steps. That changes the final loss on held-out titles from {{n:measured.rounded_final.0|4}} to {{n:measured.rounded_final.1|4}}.</dd></div>
+<div><dt>By hand</dt><dd>One weight, its curve and the single big step: calculated once with the untrained network on its first {{n:hand.titles|int}} titles, and stored.</dd></div>
+<div><dt>Attempts 1 and 2</dt><dd>Stored training logs of 29 and 30 November, and the two reports <span class="mono">train-v1-G1-dev</span> and <span class="mono">train-v1-G2-dev</span>. Tested on held-out questions, 95% intervals grouped by event.</dd></div>
+<div><dt>Attempt 3</dt><dd>Training log of 7 December (model C1) and its single look of 11 December. The dots and the squares were calculated for this page from stored files. The dots are questions from the training period, each forecast by a copy that had not learned from that event. They describe, and don't prove.</dd></div>
+<div><dt>C2 to C5</dt><dd>Training logs, and the one registered look at each on 23 December 2026 (<span class="mono">eval/qwen_select/RESULT.md</span>): {{n:outcome.older.C4.n|int}} questions from {{n:outcome.older.C4.clusters|int}} events, 95% intervals grouped by event.</dd></div>
+<div><dt>Attempt 4</dt><dd>Two sizes of Qwen3, 1.7 and 4 billion weights. Stored results on {{n:outcome.questions|int}} questions of July and August 2026, in {{n:outcome.clusters|int}} groups of related questions (<span class="mono">docs/model/RUNG_RESULTS.md</span>). The final test: the questions of September to November, opened once on 24 December 2026 (<span class="mono">docs/model/TEST_RESULT.json</span>).</dd></div>
+</dl>
+</section>
+</main>
+
+<script type="application/json" id="data">{{data}}</script>
+{{weights}}
+<script>
+{{engine}}
+</script>
+<script>
+{{js}}
+</script>
+</body>
+</html>

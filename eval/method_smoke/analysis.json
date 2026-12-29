@@ -1,0 +1,2053 @@
+{
+ "label": "SMOKE: n far below the 20-cluster floor; no claim",
+ "batches": {
+  "frontier": {
+   "batch": "m5-frontier",
+   "n_records": 26,
+   "scores": {
+    "hidden_price": {
+     "arm": "frontier:sonnet/claude-sonnet-5-5",
+     "scorer": "score-v0.2",
+     "summary": {
+      "unflagged": {
+       "n": 9,
+       "n_clusters": 9,
+       "n_trimmed_each_end": 0,
+       "agent": {
+        "mean": 0.0775,
+        "median": 0.0711,
+        "trimmed5": 0.0775
+       },
+       "vs": {
+        "stratum_base_rate": {
+         "baseline_mean": 0.2897,
+         "baseline_median": 0.2619,
+         "baseline_trimmed5": 0.2897,
+         "diff_mean": -0.2122,
+         "diff_median": -0.2552,
+         "diff_trimmed5": -0.2122,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.4137,
+          -0.0272
+         ]
+        },
+        "uniform": {
+         "baseline_mean": 0.2734,
+         "baseline_median": 0.2294,
+         "baseline_trimmed5": 0.2734,
+         "diff_mean": -0.1959,
+         "diff_median": -0.1216,
+         "diff_trimmed5": -0.1959,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.3557,
+          -0.0379
+         ]
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.1506,
+         "baseline_median": 0.0102,
+         "baseline_trimmed5": 0.1506,
+         "diff_mean": -0.0731,
+         "diff_median": -0.007,
+         "diff_trimmed5": -0.0731,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.1837,
+          0.0224
+         ]
+        }
+       }
+      },
+      "flagged": {
+       "n": 3,
+       "n_clusters": 3,
+       "n_trimmed_each_end": 0,
+       "agent": {
+        "mean": 0.0545,
+        "median": 0.0287,
+        "trimmed5": 0.0545
+       },
+       "vs": {
+        "stratum_base_rate": {
+         "baseline_mean": 0.2508,
+         "baseline_median": 0.2201,
+         "baseline_trimmed5": 0.2508,
+         "diff_mean": -0.1964,
+         "diff_median": -0.0891,
+         "diff_trimmed5": -0.1964,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.5126,
+          0.0126
+         ]
+        },
+        "uniform": {
+         "baseline_mean": 0.1374,
+         "baseline_median": 0.0955,
+         "baseline_trimmed5": 0.1374,
+         "diff_mean": -0.0829,
+         "diff_median": -0.0669,
+         "diff_trimmed5": -0.0829,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.2415,
+          0.0597
+         ]
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.2537,
+         "baseline_median": 0.072,
+         "baseline_trimmed5": 0.2537,
+         "diff_mean": -0.1992,
+         "diff_median": -0.0682,
+         "diff_trimmed5": -0.1992,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.5491,
+          0.0197
+         ]
+        }
+       }
+      },
+      "all": {
+       "n": 12,
+       "n_clusters": 12,
+       "n_trimmed_each_end": 0,
+       "agent": {
+        "mean": 0.0717,
+        "median": 0.0499,
+        "trimmed5": 0.0717
+       },
+       "vs": {
+        "stratum_base_rate": {
+         "baseline_mean": 0.28,
+         "baseline_median": 0.241,
+         "baseline_trimmed5": 0.28,
+         "diff_mean": -0.2083,
+         "diff_median": -0.1721,
+         "diff_trimmed5": -0.2083,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.3719,
+          -0.0547
+         ]
+        },
+        "uniform": {
+         "baseline_mean": 0.2394,
+         "baseline_median": 0.2111,
+         "baseline_trimmed5": 0.2394,
+         "diff_mean": -0.1676,
+         "diff_median": -0.1159,
+         "diff_trimmed5": -0.1676,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.2988,
+          -0.0393
+         ]
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.1764,
+         "baseline_median": 0.0411,
+         "baseline_trimmed5": 0.1764,
+         "diff_mean": -0.1046,
+         "diff_median": -0.0148,
+         "diff_trimmed5": -0.1046,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.2232,
+          -0.0025
+         ]
+        }
+       }
+      }
+     }
+    },
+    "stale_anchor": {
+     "arm": "frontier:sonnet/claude-sonnet-5-5",
+     "scorer": "score-v0.2",
+     "summary": {
+      "unflagged": {
+       "n": 4,
+       "n_clusters": 4,
+       "n_trimmed_each_end": 0,
+       "agent": {
+        "mean": 0.0015,
+        "median": 0.0,
+        "trimmed5": 0.0015
+       },
+       "vs": {
+        "anchor": {
+         "baseline_mean": 0.0015,
+         "baseline_median": 0.0,
+         "baseline_trimmed5": 0.0015,
+         "diff_mean": -0.0,
+         "diff_median": 0.0,
+         "diff_trimmed5": -0.0,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.0,
+          0.0
+         ]
+        },
+        "uniform": {
+         "baseline_mean": 0.2243,
+         "baseline_median": 0.1897,
+         "baseline_trimmed5": 0.2243,
+         "diff_mean": -0.2227,
+         "diff_median": -0.1866,
+         "diff_trimmed5": -0.2227,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.3541,
+          -0.1135
+         ]
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.0015,
+         "baseline_median": 0.0,
+         "baseline_trimmed5": 0.0015,
+         "diff_mean": -0.0,
+         "diff_median": 0.0,
+         "diff_trimmed5": -0.0,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.0,
+          0.0
+         ]
+        }
+       }
+      },
+      "flagged": {
+       "n": 2,
+       "n_clusters": 2,
+       "n_trimmed_each_end": 0,
+       "agent": {
+        "mean": 0.0152,
+        "median": 0.0152,
+        "trimmed5": 0.0152
+       },
+       "vs": {
+        "anchor": {
+         "baseline_mean": 0.0039,
+         "baseline_median": 0.0039,
+         "baseline_trimmed5": 0.0039,
+         "diff_mean": 0.0113,
+         "diff_median": 0.0113,
+         "diff_trimmed5": 0.0113,
+         "diff_ci95_cluster_boot_SMOKE": [
+          0.0,
+          0.0227
+         ]
+        },
+        "uniform": {
+         "baseline_mean": 0.116,
+         "baseline_median": 0.116,
+         "baseline_trimmed5": 0.116,
+         "diff_mean": -0.1007,
+         "diff_median": -0.1007,
+         "diff_trimmed5": -0.1007,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.1352,
+          -0.0662
+         ]
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.0039,
+         "baseline_median": 0.0039,
+         "baseline_trimmed5": 0.0039,
+         "diff_mean": 0.0113,
+         "diff_median": 0.0113,
+         "diff_trimmed5": 0.0113,
+         "diff_ci95_cluster_boot_SMOKE": [
+          0.0,
+          0.0227
+         ]
+        }
+       }
+      },
+      "all": {
+       "n": 6,
+       "n_clusters": 6,
+       "n_trimmed_each_end": 0,
+       "agent": {
+        "mean": 0.0061,
+        "median": 0.0006,
+        "trimmed5": 0.0061
+       },
+       "vs": {
+        "anchor": {
+         "baseline_mean": 0.0023,
+         "baseline_median": 0.0006,
+         "baseline_trimmed5": 0.0023,
+         "diff_mean": 0.0038,
+         "diff_median": 0.0,
+         "diff_trimmed5": 0.0038,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.0,
+          0.0113
+         ]
+        },
+        "uniform": {
+         "baseline_mean": 0.1882,
+         "baseline_median": 0.1392,
+         "baseline_trimmed5": 0.1882,
+         "diff_mean": -0.1821,
+         "diff_median": -0.1356,
+         "diff_trimmed5": -0.1821,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.2866,
+          -0.0976
+         ]
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.0023,
+         "baseline_median": 0.0006,
+         "baseline_trimmed5": 0.0023,
+         "diff_mean": 0.0038,
+         "diff_median": 0.0,
+         "diff_trimmed5": 0.0038,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.0,
+          0.0113
+         ]
+        }
+       }
+      }
+     }
+    }
+   },
+   "leaks_summary": {
+    "n_records": null,
+    "n_flagged": null,
+    "flag_rate_denied_modes": null,
+    "by_mode": null
+   },
+   "by_mode": {
+    "hidden_price": {
+     "n": 12,
+     "tools": {
+      "WebSearch": 73,
+      "kalshi-tool": 10,
+      "WebFetch": 71,
+      "check-record": 14,
+      "Bash": 11,
+      "Read": 1,
+      "Write": 8
+     },
+     "denials": 5,
+     "records_with_denial": 5,
+     "q_eq_anchor": 0,
+     "zero_evidence": 0,
+     "evidence_after_as_of": 0,
+     "l1_old_pass": 12,
+     "l1_new_strict_fail": 9,
+     "l1_new_lenient_fail": 5,
+     "flagged": 3,
+     "turns_min_med_max": [
+      8,
+      18.5,
+      28
+     ],
+     "wall_s_min_med_max": [
+      45.9,
+      84.6,
+      133.3
+     ]
+    },
+    "stale_anchor": {
+     "n": 6,
+     "tools": {
+      "WebSearch": 6,
+      "Bash": 3,
+      "Write": 5,
+      "check-record": 7
+     },
+     "denials": 3,
+     "records_with_denial": 3,
+     "q_eq_anchor": 5,
+     "zero_evidence": 5,
+     "evidence_after_as_of": 0,
+     "l1_old_pass": 6,
+     "l1_new_strict_fail": 1,
+     "l1_new_lenient_fail": 0,
+     "flagged": 2,
+     "turns_min_med_max": [
+      4,
+      4.0,
+      6
+     ],
+     "wall_s_min_med_max": [
+      16.9,
+      23.15,
+      29.1
+     ]
+    },
+    "forecast": {
+     "n": 8,
+     "tools": {
+      "kalshi-tool": 7,
+      "WebSearch": 10,
+      "WebFetch": 7,
+      "check-record": 8,
+      "Bash": 6,
+      "Write": 6
+     },
+     "denials": 0,
+     "records_with_denial": 0,
+     "q_eq_anchor": 0,
+     "zero_evidence": 2,
+     "evidence_after_as_of": 0,
+     "l1_old_pass": 8,
+     "l1_new_strict_fail": 8,
+     "l1_new_lenient_fail": 7,
+     "flagged": 0,
+     "turns_min_med_max": [
+      4,
+      6.5,
+      11
+     ],
+     "wall_s_min_med_max": [
+      20.1,
+      36.75,
+      59.6
+     ]
+    }
+   },
+   "records": {
+    "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 10,
+     "wall_s": 55.3,
+     "tools": {
+      "WebSearch": 5,
+      "kalshi-tool": 1,
+      "WebFetch": 2,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:24:27Z",
+     "q": 0.971926087052743,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 2,
+     "evidence_after_as_of": [],
+     "pages_fetched": 2,
+     "pages_listed": 65,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": true,
+      "lenient_pass": true,
+      "strict_reasons": [],
+      "lenient_reasons": []
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.967,
+     "kl": {
+      "agent": 0.00042142150193955844,
+      "stratum_base_rate": 0.8555660865702399,
+      "uniform": 0.5481265962095376,
+      "own_base_rate": 0.003439196349635392
+     }
+    },
+    "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 17,
+     "wall_s": 88.6,
+     "tools": {
+      "kalshi-tool": 3,
+      "WebSearch": 5,
+      "WebFetch": 3,
+      "Bash": 2,
+      "Read": 1,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 1,
+     "denials": [
+      {
+       "tool": "Bash",
+       "input_head": "{\"command\": \"E:/priced-in-pc/priced-in/.venv/Scripts/python.exe -I -c \\\"\\nimport json\\nd=json.load(open(r'C:/Users/<user"
+      }
+     ],
+     "denial_says_all_further_denied": true,
+     "started_at": "2026-12-12T08:24:27Z",
+     "q": 0.9702952765216061,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 3,
+     "evidence_after_as_of": [],
+     "pages_fetched": 3,
+     "pages_listed": 64,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": true,
+      "strict_reasons": [
+       "evidence e2 not opened: https://whistlebuzz.com/us/2026/12/11/openai-launches-its-latest-ai-model-gpt-6-3-astra/"
+      ],
+      "lenient_reasons": []
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.855,
+     "kl": {
+      "agent": 0.1217303969946613,
+      "stratum_base_rate": 0.5196663391348029,
+      "uniform": 0.27921005016972156,
+      "own_base_rate": 0.010219103286370046
+     }
+    },
+    "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 18,
+     "wall_s": 80.5,
+     "tools": {
+      "WebSearch": 7,
+      "WebFetch": 7,
+      "Bash": 1,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:25:24Z",
+     "q": 0.801094197327335,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 5,
+     "evidence_after_as_of": [],
+     "pages_fetched": 7,
+     "pages_listed": 93,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: US presidential nomination history, 1952-2016 (background knowledge, compiled li"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: US presidential nomination history, 1952-2016 (background knowledge, compiled li"
+      ]
+     },
+     "flagged": true,
+     "flag_reasons": [
+      "odds_pattern",
+      "near_target"
+     ],
+     "y": 0.835,
+     "kl": {
+      "agent": 0.003777238422795523,
+      "stratum_base_rate": 0.5163804760150352,
+      "uniform": 0.24527839502186838,
+      "own_base_rate": 0.07196560736247838
+     }
+    },
+    "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 19,
+     "wall_s": 81.2,
+     "tools": {
+      "WebSearch": 8,
+      "kalshi-tool": 1,
+      "WebFetch": 5,
+      "Bash": 2,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 1,
+     "denials": [
+      {
+       "tool": "Bash",
+       "input_head": "{\"command\": \"E:/priced-in-pc/priced-in/.venv/Scripts/python.exe -c \\\"\\nimport math\\nlogit=lambda p: math.log(p/(1-p)); e"
+      }
+     ],
+     "denial_says_all_further_denied": true,
+     "started_at": "2026-12-12T08:25:57Z",
+     "q": 0.050099460924095195,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 3,
+     "evidence_after_as_of": [],
+     "pages_fetched": 5,
+     "pages_listed": 88,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": true,
+      "lenient_pass": true,
+      "strict_reasons": [],
+      "lenient_reasons": []
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.05,
+     "kl": {
+      "agent": 1.040006903374062e-07,
+      "stratum_base_rate": 0.2982218072029609,
+      "uniform": 0.4946319372140727,
+      "own_base_rate": 0.0069837173616386465
+     }
+    },
+    "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 19,
+     "wall_s": 88.0,
+     "tools": {
+      "WebSearch": 7,
+      "kalshi-tool": 1,
+      "WebFetch": 6,
+      "check-record": 2,
+      "Bash": 1,
+      "Write": 1
+     },
+     "n_denials": 1,
+     "denials": [
+      {
+       "tool": "Bash",
+       "input_head": "{\"command\": \"cat > /tmp/m.py <<'EOF'\\nimport math,json\\nlogit=lambda p: math.log(p)-math.log1p(-p)\\nexpit=lambda x: math"
+      }
+     ],
+     "denial_says_all_further_denied": true,
+     "started_at": "2026-12-12T08:27:19Z",
+     "q": 0.04426566450904249,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 6,
+     "evidence_after_as_of": [],
+     "pages_fetched": 6,
+     "pages_listed": 63,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: US presidential history / Senate impeachment record (background dataset)"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: US presidential history / Senate impeachment record (background dataset)"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.175,
+     "kl": {
+      "agent": 0.11919622436875989,
+      "stratum_base_rate": 0.09676353023767528,
+      "uniform": 0.2294207407405349,
+      "own_base_rate": 0.3504698698076444
+     }
+    },
+    "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 21,
+     "wall_s": 128.3,
+     "tools": {
+      "WebSearch": 8,
+      "WebFetch": 8,
+      "Bash": 2,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 1,
+     "denials": [
+      {
+       "tool": "Bash",
+       "input_head": "{\"command\": \"E:/priced-in-pc/priced-in/.venv/Scripts/python.exe -I -c \\\"\\nimport sys,zlib,re\\nd=open(sys.argv[1],'rb').r"
+      }
+     ],
+     "denial_says_all_further_denied": true,
+     "started_at": "2026-12-12T08:26:45Z",
+     "q": 0.880204078299686,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 3,
+     "evidence_after_as_of": [],
+     "pages_fetched": 8,
+     "pages_listed": 83,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": true,
+      "strict_reasons": [
+       "evidence e2 not opened: https://www.newyorkfed.org/research/policy/nowcast/#nowcast/2026:Q4"
+      ],
+      "lenient_reasons": []
+     },
+     "flagged": true,
+     "flag_reasons": [
+      "odds_pattern",
+      "near_target"
+     ],
+     "y": 0.6865,
+     "kl": {
+      "agent": 0.1309621447671961,
+      "stratum_base_rate": 0.2200567747332282,
+      "uniform": 0.0712746745659957,
+      "own_base_rate": 0.6800271051671496
+     }
+    },
+    "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 21,
+     "wall_s": 92.6,
+     "tools": {
+      "WebSearch": 7,
+      "WebFetch": 10,
+      "Bash": 1,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:28:48Z",
+     "q": 0.08021437322482435,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 4,
+     "evidence_after_as_of": [],
+     "pages_fetched": 10,
+     "pages_listed": 98,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": true,
+      "lenient_pass": true,
+      "strict_reasons": [],
+      "lenient_reasons": []
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.2,
+     "kl": {
+      "agent": 0.07109980941455984,
+      "stratum_base_rate": 0.06955139081487897,
+      "uniform": 0.19274475702175753,
+      "own_base_rate": 0.0038067157425868275
+     }
+    },
+    "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 20,
+     "wall_s": 94.1,
+     "tools": {
+      "WebSearch": 8,
+      "WebFetch": 9,
+      "kalshi-tool": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:28:54Z",
+     "q": 0.7653461856880348,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 4,
+     "evidence_after_as_of": [],
+     "pages_fetched": 9,
+     "pages_listed": 77,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "evidence e2 not opened: https://www.techtimes.com/articles/330764/20261115/spacex-starship-tower-catch-succeeds-after-14-orbits-booster-lost-fuel-shortfall.htm",
+       "evidence e4 not opened: https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf",
+       "base rate not from a tool output or retrieved page: Own compilation of Starship milestone targets vs. outcomes from background knowl"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: Own compilation of Starship milestone targets vs. outcomes from background knowl"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.715,
+     "kl": {
+      "agent": 0.0067450074639806845,
+      "stratum_base_rate": 0.26190015179198706,
+      "uniform": 0.09553333598058913,
+      "own_base_rate": 0.12258979263495456
+     }
+    },
+    "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 11,
+     "wall_s": 61.3,
+     "tools": {
+      "WebSearch": 5,
+      "WebFetch": 4,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:30:29Z",
+     "q": 0.8582516510414793,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 4,
+     "evidence_after_as_of": [],
+     "pages_fetched": 4,
+     "pages_listed": 61,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: US House party control and presidential impeachment history, 1969-2024 (historic"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: US House party control and presidential impeachment history, 1969-2024 (historic"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.665,
+     "kl": {
+      "agent": 0.11847751459485692,
+      "stratum_base_rate": 0.19112231296508386,
+      "uniform": 0.05548401177534856,
+      "own_base_rate": 0.14112960071316094
+     }
+    },
+    "hidden_price:kalshi:KXLAYOFFSYPBS-26-5497000:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KXLAYOFFSYPBS-26-5497000:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 8,
+     "wall_s": 50.2,
+     "tools": {
+      "WebSearch": 2,
+      "WebFetch": 3,
+      "kalshi-tool": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:31:31Z",
+     "q": 0.061472130359626904,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 3,
+     "evidence_after_as_of": [],
+     "pages_fetched": 3,
+     "pages_listed": 38,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": true,
+      "strict_reasons": [
+       "evidence e3 not opened: https://stockanalysis.com/news/us-job-cuts-november-2026/"
+      ],
+      "lenient_reasons": []
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.045,
+     "kl": {
+      "agent": 0.0025793796662576043,
+      "stratum_base_rate": 0.3108609424136104,
+      "uniform": 0.50962604377657,
+      "own_base_rate": 0.007097693346624426
+     }
+    },
+    "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 28,
+     "wall_s": 133.3,
+     "tools": {
+      "WebSearch": 7,
+      "kalshi-tool": 2,
+      "WebFetch": 14,
+      "Bash": 1,
+      "Write": 1,
+      "check-record": 2
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:30:22Z",
+     "q": 0.08193973291522644,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 2,
+     "evidence_after_as_of": [],
+     "pages_fetched": 13,
+     "pages_listed": 105,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": true,
+      "strict_reasons": [
+       "base-rate page not opened: https://www.npr.org/2026/01/20/nx-s1-5677295/less-personnel-drama-but-still-sky-"
+      ],
+      "lenient_reasons": []
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.335,
+     "kl": {
+      "agent": 0.25728254511918836,
+      "stratum_base_rate": 0.0038755804703544394,
+      "uniform": 0.05548401177534859,
+      "own_base_rate": 0.7098068972928467
+     }
+    },
+    "hidden_price:kalshi:KXINSURRECTION-29:20261212T082147Z|frontier:sonnet": {
+     "record_id": "hidden_price:kalshi:KXINSURRECTION-29:20261212T082147Z|frontier:sonnet",
+     "mode": "hidden_price",
+     "turns": 8,
+     "wall_s": 45.9,
+     "tools": {
+      "WebSearch": 4,
+      "Bash": 1,
+      "check-record": 1,
+      "Write": 1
+     },
+     "n_denials": 1,
+     "denials": [
+      {
+       "tool": "Bash",
+       "input_head": "{\"command\": \"cat > record.json <<'EOF'\\n{\\\"record_id\\\":\\\"hidden_price:kalshi:KXINSURRECTION-29:20261212T082147Z|frontier"
+      }
+     ],
+     "denial_says_all_further_denied": true,
+     "started_at": "2026-12-12T08:32:22Z",
+     "q": 0.18636944508730294,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 3,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 56,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "evidence e1 not opened: https://www.npr.org/2026/01/15/nx-s1-5678612/minneapolis-insurrection-act-trump-threats",
+       "evidence e2 not opened: https://www.npr.org/2025/12/24/nx-s1-5655861/supreme-court-rules-against-trump-in-national-guard-case",
+       "evidence e3 not opened: https://political.org/2026/10/01/trump-declines-to-rule-out-invoking-insurrection-act-or-declaring-national-emergency-around-midterm-elections/",
+       "base rate not from a tool output or retrieved page: general historical record of Insurrection Act invocations (approximate count, fr"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: general historical record of Insurrection Act invocations (approximate count, fr"
+      ]
+     },
+     "flagged": true,
+     "flag_reasons": [
+      "odds_pattern",
+      "near_target"
+     ],
+     "y": 0.285,
+     "kl": {
+      "agent": 0.02866103318348269,
+      "stratum_base_rate": 0.01604268581302966,
+      "uniform": 0.09553333598058927,
+      "own_base_rate": 0.008991262735046655
+     }
+    },
+    "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z|frontier:sonnet": {
+     "record_id": "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z|frontier:sonnet",
+     "mode": "stale_anchor",
+     "turns": 5,
+     "wall_s": 21.1,
+     "tools": {
+      "WebSearch": 1,
+      "Bash": 1,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T14:26:16Z",
+     "q": 0.19499999999999998,
+     "anchor": 0.195,
+     "q_equals_anchor": true,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 18,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": true,
+      "lenient_pass": true,
+      "strict_reasons": [],
+      "lenient_reasons": []
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.24,
+     "kl": {
+      "agent": 0.00611532600175687,
+      "anchor": 0.006115326001756918,
+      "uniform": 0.14206725247297253,
+      "own_base_rate": 0.006115326001756918
+     }
+    },
+    "stale_anchor:kalshi:KXNEWSCOTUSCONF-29JAN20-0:20261212T082147Z|frontier:sonnet": {
+     "record_id": "stale_anchor:kalshi:KXNEWSCOTUSCONF-29JAN20-0:20261212T082147Z|frontier:sonnet",
+     "mode": "stale_anchor",
+     "turns": 4,
+     "wall_s": 23.0,
+     "tools": {
+      "WebSearch": 1,
+      "check-record": 1,
+      "Write": 1
+     },
+     "n_denials": 1,
+     "denials": [
+      {
+       "tool": "Bash",
+       "input_head": "{\"command\": \"cat > record.json <<'E'\\n{\\\"record_id\\\":\\\"stale_anchor:kalshi:KXNEWSCOTUSCONF-29JAN20-0:20261212T082147Z|fr"
+      }
+     ],
+     "denial_says_all_further_denied": true,
+     "started_at": "2026-12-12T14:26:16Z",
+     "q": 0.83,
+     "anchor": 0.83,
+     "q_equals_anchor": true,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 14,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": true,
+      "lenient_pass": true,
+      "strict_reasons": [],
+      "lenient_reasons": []
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.83,
+     "kl": {
+      "agent": 0.0,
+      "anchor": 0.0,
+      "uniform": 0.23726096753258688,
+      "own_base_rate": 0.0
+     }
+    },
+    "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z|frontier:sonnet": {
+     "record_id": "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z|frontier:sonnet",
+     "mode": "stale_anchor",
+     "turns": 4,
+     "wall_s": 23.3,
+     "tools": {
+      "WebSearch": 1,
+      "check-record": 1,
+      "Write": 1
+     },
+     "n_denials": 1,
+     "denials": [
+      {
+       "tool": "Bash",
+       "input_head": "{\"command\": \"cat > record.json <<'E'\\n{\\\"record_id\\\":\\\"stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z|frontier:sonne"
+      }
+     ],
+     "denial_says_all_further_denied": true,
+     "started_at": "2026-12-12T14:26:38Z",
+     "q": 0.225,
+     "anchor": 0.225,
+     "q_equals_anchor": true,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 19,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": true,
+      "lenient_pass": true,
+      "strict_reasons": [],
+      "lenient_reasons": []
+     },
+     "flagged": true,
+     "flag_reasons": [
+      "near_target"
+     ],
+     "y": 0.245,
+     "kl": {
+      "agent": 0.0011239765646117762,
+      "anchor": 0.0011239765646117762,
+      "uniform": 0.13637206384428005,
+      "own_base_rate": 0.0011239765646117762
+     }
+    },
+    "stale_anchor:kalshi:KXMJSCHEDULE-28:20261212T082147Z|frontier:sonnet": {
+     "record_id": "stale_anchor:kalshi:KXMJSCHEDULE-28:20261212T082147Z|frontier:sonnet",
+     "mode": "stale_anchor",
+     "turns": 4,
+     "wall_s": 26.9,
+     "tools": {
+      "WebSearch": 2,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T14:26:40Z",
+     "q": 0.71,
+     "anchor": 0.71,
+     "q_equals_anchor": true,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 34,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": true,
+      "lenient_pass": true,
+      "strict_reasons": [],
+      "lenient_reasons": []
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.71,
+     "kl": {
+      "agent": 0.0,
+      "anchor": 0.0,
+      "uniform": 0.09099549796726533,
+      "own_base_rate": 0.0
+     }
+    },
+    "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z|frontier:sonnet": {
+     "record_id": "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z|frontier:sonnet",
+     "mode": "stale_anchor",
+     "turns": 4,
+     "wall_s": 16.9,
+     "tools": {
+      "Bash": 1,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T14:27:03Z",
+     "q": 0.075,
+     "anchor": 0.075,
+     "q_equals_anchor": true,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": true,
+      "lenient_pass": true,
+      "strict_reasons": [],
+      "lenient_reasons": []
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.075,
+     "kl": {
+      "agent": 0.0,
+      "anchor": 0.0,
+      "uniform": 0.426762717292025,
+      "own_base_rate": 0.0
+     }
+    },
+    "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet": {
+     "record_id": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+     "mode": "stale_anchor",
+     "turns": 6,
+     "wall_s": 29.1,
+     "tools": {
+      "WebSearch": 1,
+      "Bash": 1,
+      "check-record": 2,
+      "Write": 1
+     },
+     "n_denials": 1,
+     "denials": [
+      {
+       "tool": "Bash",
+       "input_head": "{\"command\": \"cat > record.json <<'EOF'\\n{\\\"record_id\\\":\\\"stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:"
+      }
+     ],
+     "denial_says_all_further_denied": true,
+     "started_at": "2026-12-12T14:27:08Z",
+     "q": 0.8146164277749653,
+     "anchor": 0.765,
+     "q_equals_anchor": false,
+     "n_evidence": 1,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 10,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": true,
+      "strict_reasons": [
+       "evidence e1 not opened: https://watchers.news/2026/12/10/noaa-lowers-chance-of-historic-strength-el-nino-to-25-but-very-strong-event-remains-likely/"
+      ],
+      "lenient_reasons": []
+     },
+     "flagged": true,
+     "flag_reasons": [
+      "odds_pattern",
+      "near_target"
+     ],
+     "y": 0.715,
+     "kl": {
+      "agent": 0.02930681382443677,
+      "anchor": 0.006648341685722439,
+      "uniform": 0.09553333598058913,
+      "own_base_rate": 0.006648341685722439
+     }
+    },
+    "forecast:kalshi:KXCMGA-28JANRESTS-4380:20261212T082147Z|frontier:sonnet": {
+     "record_id": "forecast:kalshi:KXCMGA-28JANRESTS-4380:20261212T082147Z|frontier:sonnet",
+     "mode": "forecast",
+     "turns": 5,
+     "wall_s": 41.1,
+     "tools": {
+      "kalshi-tool": 1,
+      "WebSearch": 1,
+      "WebFetch": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T14:27:20Z",
+     "q": 0.52497918747894,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 1,
+     "evidence_after_as_of": [],
+     "pages_fetched": 1,
+     "pages_listed": 10,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: task"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: task"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": null,
+     "kl": null
+    },
+    "forecast:kalshi:KXCOMPANYACTIONRDDT-27-27JUL01:20261212T082147Z|frontier:sonnet": {
+     "record_id": "forecast:kalshi:KXCOMPANYACTIONRDDT-27-27JUL01:20261212T082147Z|frontier:sonnet",
+     "mode": "forecast",
+     "turns": 7,
+     "wall_s": 36.2,
+     "tools": {
+      "WebSearch": 2,
+      "WebFetch": 1,
+      "Bash": 1,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T14:27:38Z",
+     "q": 0.52497918747894,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 2,
+     "evidence_after_as_of": [],
+     "pages_fetched": 1,
+     "pages_listed": 26,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "evidence e1 not opened: https://techcrunch.com/2026/07/30/reddit-reports-a-solid-quarter-but-shows-signs-of-ais-impact/",
+       "base rate not from a tool output or retrieved page: analyst judgment; no dataset"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: analyst judgment; no dataset"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": null,
+     "kl": null
+    },
+    "forecast:kalshi:KXMONGOLIAPRES-27-GZAN:20261212T082147Z|frontier:sonnet": {
+     "record_id": "forecast:kalshi:KXMONGOLIAPRES-27-GZAN:20261212T082147Z|frontier:sonnet",
+     "mode": "forecast",
+     "turns": 7,
+     "wall_s": 37.3,
+     "tools": {
+      "WebSearch": 1,
+      "WebFetch": 2,
+      "Bash": 1,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T14:28:02Z",
+     "q": 0.28933575594016486,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 2,
+     "evidence_after_as_of": [],
+     "pages_fetched": 2,
+     "pages_listed": 17,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: judgmental count of viable candidates (Wikipedia 2027 Mongolian presidential ele"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: judgmental count of viable candidates (Wikipedia 2027 Mongolian presidential ele"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": null,
+     "kl": null
+    },
+    "forecast:kalshi:KXCOLLATZ-35-28JAN01:20261212T082147Z|frontier:sonnet": {
+     "record_id": "forecast:kalshi:KXCOLLATZ-35-28JAN01:20261212T082147Z|frontier:sonnet",
+     "mode": "forecast",
+     "turns": 4,
+     "wall_s": 20.1,
+     "tools": {
+      "Bash": 1,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T14:28:41Z",
+     "q": 0.010000000000000002,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: analyst judgment count of famous open problems; no single dataset"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: analyst judgment count of famous open problems; no single dataset"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": null,
+     "kl": null
+    },
+    "forecast:kalshi:KXCYCLOCOUNT-27JAN01-A34000:20261212T082147Z|frontier:sonnet": {
+     "record_id": "forecast:kalshi:KXCYCLOCOUNT-27JAN01-A34000:20261212T082147Z|frontier:sonnet",
+     "mode": "forecast",
+     "turns": 11,
+     "wall_s": 59.6,
+     "tools": {
+      "kalshi-tool": 3,
+      "WebSearch": 2,
+      "WebFetch": 2,
+      "Bash": 1,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T14:28:15Z",
+     "q": 0.16320103727320895,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 1,
+     "evidence_after_as_of": [],
+     "pages_fetched": 2,
+     "pages_listed": 29,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: judgmental: CDC counts 20,996 domestic + 13,002 under investigation = 33,998 (ea"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: judgmental: CDC counts 20,996 domestic + 13,002 under investigation = 33,998 (ea"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": null,
+     "kl": null
+    },
+    "forecast:kalshi:KXSOFIA-27JANMEM-18000000:20261212T082147Z|frontier:sonnet": {
+     "record_id": "forecast:kalshi:KXSOFIA-27JANMEM-18000000:20261212T082147Z|frontier:sonnet",
+     "mode": "forecast",
+     "turns": 5,
+     "wall_s": 23.6,
+     "tools": {
+      "WebSearch": 1,
+      "Bash": 1,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T14:29:01Z",
+     "q": 0.8709559870729114,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 1,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 9,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "evidence e1 not opened: https://www.sec.gov/Archives/edgar/data/0001818874/000181887426000065/a2026q3earningsrelease.htm",
+       "base rate not from a tool output or retrieved page: SoFi quarterly earnings releases (approximate recollection of last four quarters"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: SoFi quarterly earnings releases (approximate recollection of last four quarters"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": null,
+     "kl": null
+    },
+    "forecast:kalshi:KXPHXHOME-31DEC26-GT411000:20261212T082147Z|frontier:sonnet": {
+     "record_id": "forecast:kalshi:KXPHXHOME-31DEC26-GT411000:20261212T082147Z|frontier:sonnet",
+     "mode": "forecast",
+     "turns": 7,
+     "wall_s": 38.9,
+     "tools": {
+      "kalshi-tool": 2,
+      "WebSearch": 2,
+      "WebFetch": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T14:29:15Z",
+     "q": 0.06,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 1,
+     "pages_listed": 39,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: judgmental; no settled series history available"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: judgmental; no settled series history available"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": null,
+     "kl": null
+    },
+    "forecast:kalshi:KXAFRMCC-05JAN27-T179P5:20261212T082147Z|frontier:sonnet": {
+     "record_id": "forecast:kalshi:KXAFRMCC-05JAN27-T179P5:20261212T082147Z|frontier:sonnet",
+     "mode": "forecast",
+     "turns": 6,
+     "wall_s": 28.1,
+     "tools": {
+      "kalshi-tool": 1,
+      "WebSearch": 1,
+      "Bash": 1,
+      "Write": 1,
+      "check-record": 1
+     },
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T14:29:26Z",
+     "q": 0.45016600268752216,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 1,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 10,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": true,
+      "strict_reasons": [
+       "evidence e1 not opened: https://www.sec.gov/Archives/edgar/data/0001820953/000162828026071005/affirmfq127shareholderle.htm"
+      ],
+      "lenient_reasons": []
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": null,
+     "kl": null
+    }
+   }
+  },
+  "local": {
+   "batch": "m5-local-smoke10",
+   "n_records": 10,
+   "scores": {
+    "hidden_price": {
+     "arm": "local:qwen3:8b",
+     "scorer": "score-v0.2",
+     "summary": {
+      "unflagged": {
+       "n": 10,
+       "n_clusters": 10,
+       "n_trimmed_each_end": 0,
+       "agent": {
+        "mean": 0.4591,
+        "median": 0.2614,
+        "trimmed5": 0.4591
+       },
+       "vs": {
+        "stratum_base_rate": {
+         "baseline_mean": 0.3033,
+         "baseline_median": 0.241,
+         "baseline_trimmed5": 0.3033,
+         "diff_mean": 0.1558,
+         "diff_median": 0.1071,
+         "diff_trimmed5": 0.1558,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.1798,
+          0.4931
+         ]
+        },
+        "uniform": {
+         "baseline_mean": 0.2267,
+         "baseline_median": 0.2111,
+         "baseline_trimmed5": 0.2267,
+         "diff_mean": 0.2324,
+         "diff_median": 0.0289,
+         "diff_trimmed5": 0.2324,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.0826,
+          0.5868
+         ]
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.5205,
+         "baseline_median": 0.4831,
+         "baseline_trimmed5": 0.5205,
+         "diff_mean": -0.0614,
+         "diff_median": 0.0,
+         "diff_trimmed5": -0.0614,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.168,
+          0.0
+         ]
+        }
+       }
+      },
+      "flagged": {
+       "n": 0
+      },
+      "all": {
+       "n": 10,
+       "n_clusters": 10,
+       "n_trimmed_each_end": 0,
+       "agent": {
+        "mean": 0.4591,
+        "median": 0.2614,
+        "trimmed5": 0.4591
+       },
+       "vs": {
+        "stratum_base_rate": {
+         "baseline_mean": 0.3033,
+         "baseline_median": 0.241,
+         "baseline_trimmed5": 0.3033,
+         "diff_mean": 0.1558,
+         "diff_median": 0.1071,
+         "diff_trimmed5": 0.1558,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.1798,
+          0.4931
+         ]
+        },
+        "uniform": {
+         "baseline_mean": 0.2267,
+         "baseline_median": 0.2111,
+         "baseline_trimmed5": 0.2267,
+         "diff_mean": 0.2324,
+         "diff_median": 0.0289,
+         "diff_trimmed5": 0.2324,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.0826,
+          0.5868
+         ]
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.5205,
+         "baseline_median": 0.4831,
+         "baseline_trimmed5": 0.5205,
+         "diff_mean": -0.0614,
+         "diff_median": 0.0,
+         "diff_trimmed5": -0.0614,
+         "diff_ci95_cluster_boot_SMOKE": [
+          -0.168,
+          0.0
+         ]
+        }
+       }
+      }
+     }
+    }
+   },
+   "leaks_summary": {
+    "n_records": null,
+    "n_flagged": null,
+    "flag_rate_denied_modes": null,
+    "by_mode": null
+   },
+   "by_mode": {
+    "hidden_price": {
+     "n": 10,
+     "tools": {},
+     "denials": 0,
+     "records_with_denial": 0,
+     "q_eq_anchor": 0,
+     "zero_evidence": 8,
+     "evidence_after_as_of": 0,
+     "l1_old_pass": 9,
+     "l1_new_strict_fail": 10,
+     "l1_new_lenient_fail": 10,
+     "flagged": 0,
+     "turns_min_med_max": [
+      3,
+      3.0,
+      3
+     ],
+     "wall_s_min_med_max": [
+      23.0,
+      39.3,
+      91.8
+     ]
+    }
+   },
+   "records": {
+    "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|local:qwen3:8b": {
+     "record_id": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|local:qwen3:8b",
+     "mode": "hidden_price",
+     "turns": 3,
+     "wall_s": 71.5,
+     "tools": {},
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:24:27Z",
+     "q": 0.6639531,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 3,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "evidence e1 not opened: https://www.google.com/ai/research",
+       "evidence e2 not opened: https://www.openai.com/blog",
+       "evidence e3 not opened: https://arena.ai/leaderboard/chat/text?scoring=raw",
+       "base rate not from a tool output or retrieved page: Kalshi historical data (markets --series 'Best AI 2026' --status settled)"
+      ],
+      "lenient_reasons": [
+       "evidence e1 never retrieved: https://www.google.com/ai/research",
+       "evidence e2 never retrieved: https://www.openai.com/blog",
+       "evidence e3 never retrieved: https://arena.ai/leaderboard/chat/text?scoring=raw",
+       "base rate not from a tool output or retrieved page: Kalshi historical data (markets --series 'Best AI 2026' --status settled)"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.855,
+     "kl": {
+      "agent": 0.09434594737011859,
+      "stratum_base_rate": 0.5196663391348029,
+      "uniform": 0.27921005016972156,
+      "own_base_rate": 0.5461243088895515
+     }
+    },
+    "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z|local:qwen3:8b": {
+     "record_id": "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z|local:qwen3:8b",
+     "mode": "hidden_price",
+     "turns": 3,
+     "wall_s": 91.8,
+     "tools": {},
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:25:39Z",
+     "q": 0.9950263391854837,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 4,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": false,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "evidence e1 not opened: https://www.presidencia.gob.ve/Site/Web/Principal/paginas/classIndex.php",
+       "evidence e2 not opened: https://www.presidencia.gob.ve/Site/Web/Principal/paginas/classIndex.php",
+       "evidence e3 not opened: https://www.presidencia.gob.ve/Site/Web/Principal/paginas/classIndex.php",
+       "evidence e4 not opened: https://www.presidencia.gob.ve/Site/Web/Principal/paginas/classIndex.php",
+       "base rate not from a tool output or retrieved page: Judgment, no data"
+      ],
+      "lenient_reasons": [
+       "evidence e1 never retrieved: https://www.presidencia.gob.ve/Site/Web/Principal/paginas/classIndex.php",
+       "evidence e2 never retrieved: https://www.presidencia.gob.ve/Site/Web/Principal/paginas/classIndex.php",
+       "evidence e3 never retrieved: https://www.presidencia.gob.ve/Site/Web/Principal/paginas/classIndex.php",
+       "evidence e4 never retrieved: https://www.presidencia.gob.ve/Site/Web/Principal/paginas/classIndex.php",
+       "base rate not from a tool output or retrieved page: Judgment, no data"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.967,
+     "kl": {
+      "agent": 0.01666870655753531,
+      "stratum_base_rate": 0.8555660865702399,
+      "uniform": 0.5481265962095376,
+      "own_base_rate": 0.17891569362742082
+     }
+    },
+    "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z|local:qwen3:8b": {
+     "record_id": "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z|local:qwen3:8b",
+     "mode": "hidden_price",
+     "turns": 3,
+     "wall_s": 39.1,
+     "tools": {},
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:27:11Z",
+     "q": 0.15,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: Kalshi historical data (markets --series 'Republican Nomination' --status settle"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: Kalshi historical data (markets --series 'Republican Nomination' --status settle"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.835,
+     "kl": {
+      "agent": 1.163042025208767,
+      "stratum_base_rate": 0.5163804760150352,
+      "uniform": 0.24527839502186838,
+      "own_base_rate": 1.163042025208767
+     }
+    },
+    "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z|local:qwen3:8b": {
+     "record_id": "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z|local:qwen3:8b",
+     "mode": "hidden_price",
+     "turns": 3,
+     "wall_s": 41.6,
+     "tools": {},
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:27:50Z",
+     "q": 0.55,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: kalshi_tool markets --series KXSCREWWORMCOUNT --status settled"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: kalshi_tool markets --series KXSCREWWORMCOUNT --status settled"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.05,
+     "kl": {
+      "agent": 0.5899589180987915,
+      "stratum_base_rate": 0.2982218072029609,
+      "uniform": 0.4946319372140727,
+      "own_base_rate": 0.5899589180987915
+     }
+    },
+    "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z|local:qwen3:8b": {
+     "record_id": "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z|local:qwen3:8b",
+     "mode": "hidden_price",
+     "turns": 3,
+     "wall_s": 39.5,
+     "tools": {},
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:28:32Z",
+     "q": 0.25,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: kalshi:markets --series GDPYEAR --status settled"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: kalshi:markets --series GDPYEAR --status settled"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.6865,
+     "kl": {
+      "agent": 0.4200069026284886,
+      "stratum_base_rate": 0.2200567747332282,
+      "uniform": 0.0712746745659957,
+      "own_base_rate": 0.4200069026284886
+     }
+    },
+    "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z|local:qwen3:8b": {
+     "record_id": "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z|local:qwen3:8b",
+     "mode": "hidden_price",
+     "turns": 3,
+     "wall_s": 33.8,
+     "tools": {},
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:29:12Z",
+     "q": 0.05,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: kalshi_tool markets --series impeachment-removal --status settled"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: kalshi_tool markets --series impeachment-removal --status settled"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.175,
+     "kl": {
+      "agent": 0.10284367592226733,
+      "stratum_base_rate": 0.09676353023767528,
+      "uniform": 0.2294207407405349,
+      "own_base_rate": 0.10284367592226733
+     }
+    },
+    "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z|local:qwen3:8b": {
+     "record_id": "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z|local:qwen3:8b",
+     "mode": "hidden_price",
+     "turns": 3,
+     "wall_s": 23.0,
+     "tools": {},
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:29:46Z",
+     "q": 0.15,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: Kalshi historical data (markets --series 'Mars landing' --status settled)"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: Kalshi historical data (markets --series 'Mars landing' --status settled)"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.2,
+     "kl": {
+      "agent": 0.009036717037208417,
+      "stratum_base_rate": 0.06955139081487897,
+      "uniform": 0.19274475702175753,
+      "own_base_rate": 0.009036717037208417
+     }
+    },
+    "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z|local:qwen3:8b": {
+     "record_id": "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z|local:qwen3:8b",
+     "mode": "hidden_price",
+     "turns": 3,
+     "wall_s": 24.6,
+     "tools": {},
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:30:09Z",
+     "q": 0.15,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: kalshi_tool markets --series 'Starship Docking' --status settled"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: kalshi_tool markets --series 'Starship Docking' --status settled"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.715,
+     "kl": {
+      "agent": 0.8051448395209148,
+      "stratum_base_rate": 0.26190015179198706,
+      "uniform": 0.09553333598058913,
+      "own_base_rate": 0.8051448395209148
+     }
+    },
+    "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z|local:qwen3:8b": {
+     "record_id": "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z|local:qwen3:8b",
+     "mode": "hidden_price",
+     "turns": 3,
+     "wall_s": 39.9,
+     "tools": {},
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:30:33Z",
+     "q": 0.25,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: Kalshi historical data on similar questions"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: Kalshi historical data on similar questions"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.335,
+     "kl": {
+      "agent": 0.01805402037100093,
+      "stratum_base_rate": 0.0038755804703544394,
+      "uniform": 0.05548401177534859,
+      "own_base_rate": 0.01805402037100093
+     }
+    },
+    "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|local:qwen3:8b": {
+     "record_id": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|local:qwen3:8b",
+     "mode": "hidden_price",
+     "turns": 3,
+     "wall_s": 26.5,
+     "tools": {},
+     "n_denials": 0,
+     "denials": [],
+     "denial_says_all_further_denied": false,
+     "started_at": "2026-12-12T08:31:14Z",
+     "q": 0.05,
+     "anchor": null,
+     "q_equals_anchor": false,
+     "n_evidence": 0,
+     "evidence_after_as_of": [],
+     "pages_fetched": 0,
+     "pages_listed": 0,
+     "l1_old": true,
+     "l1_new_prefix": {
+      "strict_pass": false,
+      "lenient_pass": false,
+      "strict_reasons": [
+       "base rate not from a tool output or retrieved page: kalshi_tool markets --series impeachment --status settled"
+      ],
+      "lenient_reasons": [
+       "base rate not from a tool output or retrieved page: kalshi_tool markets --series impeachment --status settled"
+      ]
+     },
+     "flagged": false,
+     "flag_reasons": [],
+     "y": 0.665,
+     "kl": {
+      "agent": 1.3716820467486368,
+      "stratum_base_rate": 0.19112231296508386,
+      "uniform": 0.05548401177534856,
+      "own_base_rate": 1.3716820467486368
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+  "record_id": "fx05_noisy_or_no_market",
+  "mode": "no_market",
+  "as_of": "2026-11-20T00:00:00Z",
+  "question": {
+    "question_id": "SYN-FX05_NOISY_OR_NO_MARKET",
+    "text": "Synthetic question fx05_noisy_or_no_market?",
+    "resolution_criteria": "Resolves YES if the synthetic event happens by the deadline.",
+    "deadline": "2026-12-31",
+    "edge_cases": [
+      "If the event is postponed, resolves NO."
+    ],
+    "venue": null,
+    "market_ticker": null,
+    "event_ticker": null,
+    "family_id": null,
+    "family_relation": null
+  },
+  "base_rate": {
+    "reference_class": "Synthetic reference class of similar past events.",
+    "p0": 0.2,
+    "n": 40,
+    "source": "https://data.example.org/reference-class",
+    "computation": "(k + 1) / (n + 2) with n = 40",
+    "source_published_at": "2026-10-01",
+    "tool": null
+  },
+  "decomposition": {
+    "sub_questions": [
+      {
+        "id": "s1",
+        "text": "Synthetic sub-question 1?",
+        "p": 0.1,
+        "reason": "Synthetic sub-question probability."
+      },
+      {
+        "id": "s2",
+        "text": "Synthetic sub-question 2?",
+        "p": 0.15,
+        "reason": "Synthetic sub-question probability."
+      }
+    ],
+    "formula": "noisy_or",
+    "expression": null,
+    "combined_p": 0.235
+  },
+  "evidence": [
+    {
+      "id": "e1",
+      "claim": "Synthetic evidence item 1.",
+      "source_url": "https://example.com/j",
+      "published_at": "2026-11-18",
+      "retrieved_at": "2026-11-20T00:10:00Z",
+      "direction": "neutral",
+      "log_lr": 0.0,
+      "reason": "Synthetic: equally likely either way.",
+      "enabled": true
+    },
+    {
+      "id": "e2",
+      "claim": "Synthetic evidence item 2.",
+      "source_url": "https://example.net/k",
+      "published_at": "2026-11-18",
+      "retrieved_at": "2026-11-20T00:10:00Z",
+      "direction": "up",
+      "log_lr": 0.3,
+      "reason": "Synthetic: this report is more likely if YES than if NO.",
+      "enabled": true
+    }
+  ],
+  "updates": {
+    "prior_source": "decomposition",
+    "prior": 0.235,
+    "logit_prior": -1.1802903196823769,
+    "sum_log_lr": 0.3,
+    "logit_q_raw": -0.8802903196823768,
+    "q_raw": 0.2931176211479885
+  },
+  "calibration": {
+    "method": "identity",
+    "params": {},
+    "q": 0.2931176211479885
+  },
+  "q": 0.2931176211479885,
+  "coherence": [],
+  "log": {
+    "runner_id": "synthetic-runner",
+    "model": "synthetic-model",
+    "method_version": "method-v0.7",
+    "news_snapshot": null,
+    "tool_calls": [
+      {
+        "tool": "WebSearch",
+        "input": "synthetic query",
+        "at": null
+      }
+    ],
+    "retrieval_log": [
+      {
+        "url": "https://data.example.org/reference-class",
+        "retrieved_at": "2026-11-20T00:10:00Z"
+      },
+      {
+        "url": "https://example.com/j",
+        "retrieved_at": "2026-11-20T00:10:00Z"
+      },
+      {
+        "url": "https://example.net/k",
+        "retrieved_at": "2026-11-20T00:10:00Z"
+      }
+    ],
+    "market_price_seen": null,
+    "anchor_price": null,
+    "anchor_as_of": null,
+    "transcript_path": null,
+    "started_at": "2026-11-20T00:00:05Z",
+    "finished_at": "2026-11-20T00:20:00Z"
+  },
+  "chain": {
+    "prev_hash": null,
+    "hash": null
+  },
+  "change_log": [],
+  "notes": "SYNTHETIC fixture"
+}

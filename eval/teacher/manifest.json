@@ -1,0 +1,60 @@
+{
+ "batch_seed": 20261207,
+ "contexts_sha256": "3CC79329CDA648529CDC9113AF15836A14BF02D7EB9E2B40087BF187E111F475",
+ "counts": {
+  "HP": {
+   "by_split": {
+    "train": 3621,
+    "tune": 604
+   },
+   "fallback": 0,
+   "reask": 0,
+   "tasks": 4225
+  },
+  "HP0": {
+   "by_split": {
+    "train": 3621,
+    "tune": 604
+   },
+   "fallback": 0,
+   "reask": 0,
+   "tasks": 4225
+  }
+ },
+ "done_markers": {
+  "HP": "1C533810FD5E67EB6E5E8747F2A25DC90945B0274221D1E7DE2579F50F72CEC5",
+  "HP0": "AA438AC1F068A4CB6C08854B2FA4343B4A4C5397A0000FEEC2A84F7AF8F4DE9E"
+ },
+ "effort": "high",
+ "files": {
+  "runs/teacher/attempts_HP.jsonl": {
+   "bytes": 1531980,
+   "sha256": "96509696E55234D6549060FB5291F2D72995017679837884E23ED5FCF31FF705"
+  },
+  "runs/teacher/attempts_HP0.jsonl": {
+   "bytes": 1536582,
+   "sha256": "C9FAC50EF2EEED432CB6F350C4B78074EC7D4CAE4C3F67BF81C6FD628DE94F17"
+  },
+  "runs/teacher/forecasts_HP.json": {
+   "bytes": 3737251,
+   "sha256": "B1028B885BF394F918D760F8F9D95C99F64CA0B4C27AF88A0015BF98BE5E1093"
+  },
+  "runs/teacher/forecasts_HP0.json": {
+   "bytes": 3745283,
+   "sha256": "4B6192497EB7C06F375B02BD730EAF8AF6B38CB5D4E24287A2CDD3ABF1E9B85C"
+  },
+  "runs/teacher/predictions_HP.json": {
+   "bytes": 683967,
+   "sha256": "353E2BE7BE4E09FF4AB8CF443368A0917A6ED80E08ECA8940241A6BB6C134887"
+  },
+  "runs/teacher/predictions_HP0.json": {
+   "bytes": 683835,
+   "sha256": "242364A3A0233CA687265FEA5AD5144CE6CA735919D858F7936DB2425F500FB4"
+  }
+ },
+ "memory_contaminated_possible": true,
+ "model": "claude-haiku-5-5",
+ "prompt": "22",
+ "prompt_version": "signal-forecast-v3-commit",
+ "why": "D-69: Kalshi confirmation 'confounded: possible memory'; post-cutoff probe AUC 0.80"
+}

@@ -1,0 +1,876 @@
+{
+ "candidate_files": [
+  "pilot_pull_1_20261212T192911Z.json",
+  "pilot_pull_2_20261213T010830Z.json"
+ ],
+ "counts": {
+  "candidates_checked": 143,
+  "dropped_by_file": {
+   "pilot_pull_1_20261212T192911Z.json": 38,
+   "pilot_pull_2_20261213T010830Z.json": 4
+  },
+  "dropped_clusters": 34,
+  "dropped_confirm_clusters": 10,
+  "dropped_questions": 42
+ },
+ "decision": "D-90.1",
+ "drop_version": "pilot-drop-v1",
+ "dropped": [
+  {
+   "cluster_id": "cluster:KXVENEZUELALEADER-26DEC31",
+   "event_ticker": "KXVENEZUELALEADER-26DEC31",
+   "overlap": [
+    "ev:KXVENEZUELALEADER-26DEC31",
+    "tk:KXVENEZUELALEADER-26DEC31-NMAD"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T192911Z",
+   "ticker": "KXVENEZUELALEADER-26DEC31-NMAD"
+  },
+  {
+   "cluster_id": "cluster:KXSPACEXMARS-30",
+   "event_ticker": "KXSPACEXMARS-30",
+   "overlap": [
+    "ev:KXSPACEXMARS-30",
+    "tk:KXSPACEXMARS-30"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXSPACEXMARS-30:20261212T192911Z",
+   "ticker": "KXSPACEXMARS-30"
+  },
+  {
+   "cluster_id": "cluster:KXSTARSHIPDOCK-28",
+   "event_ticker": "KXSTARSHIPDOCK-28",
+   "overlap": [
+    "ev:KXSTARSHIPDOCK-28",
+    "tk:KXSTARSHIPDOCK-28"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXSTARSHIPDOCK-28:20261212T192911Z",
+   "ticker": "KXSTARSHIPDOCK-28"
+  },
+  {
+   "cluster_id": "cluster:KXLAYOFFSYPBS-26",
+   "event_ticker": "KXLAYOFFSYPBS-26",
+   "overlap": [
+    "ev:KXLAYOFFSYPBS-26",
+    "tk:KXLAYOFFSYPBS-26-5497000"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXLAYOFFSYPBS-26-5497000:20261212T192911Z",
+   "ticker": "KXLAYOFFSYPBS-26-5497000"
+  },
+  {
+   "cluster_id": "cluster:KXLEADERSOUT-27JAN01",
+   "event_ticker": "KXLEADERSOUT-27JAN01",
+   "overlap": [
+    "ev:KXLEADERSOUT-27JAN01",
+    "tk:KXLEADERSOUT-27JAN01-PSANPM"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXLEADERSOUT-27JAN01-PSANPM:20261212T192911Z",
+   "ticker": "KXLEADERSOUT-27JAN01-PSANPM"
+  },
+  {
+   "cluster_id": "cluster:KXSCOTUSRESIGN-29",
+   "event_ticker": "KXSCOTUSRESIGN-29",
+   "overlap": [
+    "ev:KXSCOTUSRESIGN-29",
+    "tk:KXSCOTUSRESIGN-29-CT"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXSCOTUSRESIGN-29-CT:20261212T192911Z",
+   "ticker": "KXSCOTUSRESIGN-29-CT"
+  },
+  {
+   "cluster_id": "cluster:KXCMGA-28JANRESTS",
+   "event_ticker": "KXCMGA-28JANRESTS",
+   "overlap": [
+    "ev:KXCMGA-28JANRESTS",
+    "tk:KXCMGA-28JANRESTS-4380",
+    "tk:KXCMGA-28JANRESTS-4410"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXCMGA-28JANRESTS-4380:20261212T192911Z",
+   "ticker": "KXCMGA-28JANRESTS-4380"
+  },
+  {
+   "cluster_id": "cluster:KXCMGA-28JANRESTS",
+   "event_ticker": "KXCMGA-28JANRESTS",
+   "overlap": [
+    "ev:KXCMGA-28JANRESTS",
+    "tk:KXCMGA-28JANRESTS-4380",
+    "tk:KXCMGA-28JANRESTS-4410"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXCMGA-28JANRESTS-4410:20261212T192911Z",
+   "ticker": "KXCMGA-28JANRESTS-4410"
+  },
+  {
+   "cluster_id": "cluster:KXCYCLOCOUNT-27JAN01",
+   "event_ticker": "KXCYCLOCOUNT-27JAN01",
+   "overlap": [
+    "ev:KXCYCLOCOUNT-27JAN01",
+    "tk:KXCYCLOCOUNT-27JAN01-A34000",
+    "tk:KXCYCLOCOUNT-27JAN01-A36000"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXCYCLOCOUNT-27JAN01-A34000:20261212T192911Z",
+   "ticker": "KXCYCLOCOUNT-27JAN01-A34000"
+  },
+  {
+   "cluster_id": "cluster:KXCYCLOCOUNT-27JAN01",
+   "event_ticker": "KXCYCLOCOUNT-27JAN01",
+   "overlap": [
+    "ev:KXCYCLOCOUNT-27JAN01",
+    "tk:KXCYCLOCOUNT-27JAN01-A34000",
+    "tk:KXCYCLOCOUNT-27JAN01-A36000"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXCYCLOCOUNT-27JAN01-A36000:20261212T192911Z",
+   "ticker": "KXCYCLOCOUNT-27JAN01-A36000"
+  },
+  {
+   "cluster_id": "cluster:KXCOLLATZ-35",
+   "event_ticker": "KXCOLLATZ-35",
+   "overlap": [
+    "ev:KXCOLLATZ-35",
+    "tk:KXCOLLATZ-35-28JAN01"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXCOLLATZ-35-28JAN01:20261212T192911Z",
+   "ticker": "KXCOLLATZ-35-28JAN01"
+  },
+  {
+   "cluster_id": "cluster:KXCOLLATZ-35",
+   "event_ticker": "KXCOLLATZ-35",
+   "overlap": [
+    "ev:KXCOLLATZ-35",
+    "tk:KXCOLLATZ-35-28JAN01"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXCOLLATZ-35-27JAN01:20261212T192911Z",
+   "ticker": "KXCOLLATZ-35-27JAN01"
+  },
+  {
+   "cluster_id": "cluster:KXAFRMCC-05JAN27",
+   "event_ticker": "KXAFRMCC-05JAN27",
+   "overlap": [
+    "ev:KXAFRMCC-05JAN27",
+    "tk:KXAFRMCC-05JAN27-T179P5"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXAFRMCC-05JAN27-T179P5:20261212T192911Z",
+   "ticker": "KXAFRMCC-05JAN27-T179P5"
+  },
+  {
+   "cluster_id": "cluster:KXAFRMCC-05JAN27",
+   "event_ticker": "KXAFRMCC-05JAN27",
+   "overlap": [
+    "ev:KXAFRMCC-05JAN27",
+    "tk:KXAFRMCC-05JAN27-T179P5"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXAFRMCC-05JAN27-T200:20261212T192911Z",
+   "ticker": "KXAFRMCC-05JAN27-T200"
+  },
+  {
+   "cluster_id": "cluster:KXARGENTINAPERONISTNOM-27AUG08",
+   "event_ticker": "KXARGENTINAPERONISTNOM-27AUG08",
+   "overlap": [
+    "ev:KXARGENTINAPERONISTNOM-27AUG08",
+    "tk:KXARGENTINAPERONISTNOM-27AUG08-MKIR",
+    "tk:KXARGENTINAPERONISTNOM-27AUG08-SMAS"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXARGENTINAPERONISTNOM-27AUG08-SMAS:20261212T192911Z",
+   "ticker": "KXARGENTINAPERONISTNOM-27AUG08-SMAS"
+  },
+  {
+   "cluster_id": "cluster:KXARGENTINAPERONISTNOM-27AUG08",
+   "event_ticker": "KXARGENTINAPERONISTNOM-27AUG08",
+   "overlap": [
+    "ev:KXARGENTINAPERONISTNOM-27AUG08",
+    "tk:KXARGENTINAPERONISTNOM-27AUG08-MKIR",
+    "tk:KXARGENTINAPERONISTNOM-27AUG08-SMAS"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXARGENTINAPERONISTNOM-27AUG08-MKIR:20261212T192911Z",
+   "ticker": "KXARGENTINAPERONISTNOM-27AUG08-MKIR"
+  },
+  {
+   "cluster_id": "cluster:KXRSIANNOUNCE-29",
+   "event_ticker": "KXRSIANNOUNCE-29",
+   "overlap": [
+    "ev:KXRSIANNOUNCE-29",
+    "tk:KXRSIANNOUNCE-29-28JAN01",
+    "tk:KXRSIANNOUNCE-29-29JAN01"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXRSIANNOUNCE-29-28JAN01:20261212T192911Z",
+   "ticker": "KXRSIANNOUNCE-29-28JAN01"
+  },
+  {
+   "cluster_id": "cluster:KXRSIANNOUNCE-29",
+   "event_ticker": "KXRSIANNOUNCE-29",
+   "overlap": [
+    "ev:KXRSIANNOUNCE-29",
+    "tk:KXRSIANNOUNCE-29-28JAN01",
+    "tk:KXRSIANNOUNCE-29-29JAN01"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXRSIANNOUNCE-29-29JAN01:20261212T192911Z",
+   "ticker": "KXRSIANNOUNCE-29-29JAN01"
+  },
+  {
+   "cluster_id": "cluster:KXPOPCHANGENYC-28JUN01",
+   "event_ticker": "KXPOPCHANGENYC-28JUN01",
+   "overlap": [
+    "ev:KXPOPCHANGENYC-28JUN01",
+    "tk:KXPOPCHANGENYC-28JUN01-NYC-0.01-0.99"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXPOPCHANGENYC-28JUN01-NYC-0.99-0N:20261212T192911Z",
+   "ticker": "KXPOPCHANGENYC-28JUN01-NYC-0.99-0N"
+  },
+  {
+   "cluster_id": "cluster:KXPOPCHANGENYC-28JUN01",
+   "event_ticker": "KXPOPCHANGENYC-28JUN01",
+   "overlap": [
+    "ev:KXPOPCHANGENYC-28JUN01",
+    "tk:KXPOPCHANGENYC-28JUN01-NYC-0.01-0.99"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXPOPCHANGENYC-28JUN01-NYC-0.01-0.99:20261212T192911Z",
+   "ticker": "KXPOPCHANGENYC-28JUN01-NYC-0.01-0.99"
+  },
+  {
+   "cluster_id": "cluster:KXLLM1-26DEC31",
+   "event_ticker": "KXLLM1-26DEC31",
+   "overlap": [
+    "ev:KXLLM1-26DEC31",
+    "tk:KXLLM1-26DEC31-A",
+    "tk:KXLLM1-26DEC31-GOOG"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXLLM1-26DEC31-GOOG:20261212T192911Z",
+   "ticker": "KXLLM1-26DEC31-GOOG"
+  },
+  {
+   "cluster_id": "cluster:KXLLM1-26DEC31",
+   "event_ticker": "KXLLM1-26DEC31",
+   "overlap": [
+    "ev:KXLLM1-26DEC31",
+    "tk:KXLLM1-26DEC31-A",
+    "tk:KXLLM1-26DEC31-GOOG"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXLLM1-26DEC31-A:20261212T192911Z",
+   "ticker": "KXLLM1-26DEC31-A"
+  },
+  {
+   "cluster_id": "cluster:KXCHIHOME-31DEC26",
+   "event_ticker": "KXCHIHOME-31DEC26",
+   "overlap": [
+    "ev:KXCHIHOME-31DEC26"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXCHIHOME-31DEC26-GT327000:20261212T192911Z",
+   "ticker": "KXCHIHOME-31DEC26-GT327000"
+  },
+  {
+   "cluster_id": "cluster:KXCOMPANYACTIONRDDT-27",
+   "event_ticker": "KXCOMPANYACTIONRDDT-27",
+   "overlap": [
+    "ev:KXCOMPANYACTIONRDDT-27",
+    "tk:KXCOMPANYACTIONRDDT-27-27JUL01"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXCOMPANYACTIONRDDT-27-27JUL01:20261212T192911Z",
+   "ticker": "KXCOMPANYACTIONRDDT-27-27JUL01"
+  },
+  {
+   "cluster_id": "cluster:KXMONGOLIAPRES-27",
+   "event_ticker": "KXMONGOLIAPRES-27",
+   "overlap": [
+    "ev:KXMONGOLIAPRES-27",
+    "tk:KXMONGOLIAPRES-27-GZAN"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXMONGOLIAPRES-27-GZAN:20261212T192911Z",
+   "ticker": "KXMONGOLIAPRES-27-GZAN"
+  },
+  {
+   "cluster_id": "cluster:KXSOFIA-27JANMEM",
+   "event_ticker": "KXSOFIA-27JANMEM",
+   "overlap": [
+    "ev:KXSOFIA-27JANMEM",
+    "tk:KXSOFIA-27JANMEM-18000000"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXSOFIA-27JANMEM-18000000:20261212T192911Z",
+   "ticker": "KXSOFIA-27JANMEM-18000000"
+  },
+  {
+   "cluster_id": "cluster:KXPHXHOME-31DEC26",
+   "event_ticker": "KXPHXHOME-31DEC26",
+   "overlap": [
+    "ev:KXPHXHOME-31DEC26",
+    "tk:KXPHXHOME-31DEC26-GT411000"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXPHXHOME-31DEC26-GT411000:20261212T192911Z",
+   "ticker": "KXPHXHOME-31DEC26-GT411000"
+  },
+  {
+   "cluster_id": "cluster:KXLEAVETISCH-27JAN01",
+   "event_ticker": "KXLEAVETISCH-27JAN01",
+   "overlap": [
+    "ev:KXLEAVETISCH-27JAN01",
+    "tk:KXLEAVETISCH-27JAN01-27JUL01"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXLEAVETISCH-27JAN01-27JUL01:20261212T192911Z",
+   "ticker": "KXLEAVETISCH-27JAN01-27JUL01"
+  },
+  {
+   "cluster_id": "cluster:KXWTILOWM-31DEC26",
+   "event_ticker": "KXWTILOWM-31DEC26",
+   "overlap": [
+    "ev:KXWTILOWM-31DEC26",
+    "tk:KXWTILOWM-31DEC26-T74"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXWTILOWM-31DEC26-T74:20261212T192911Z",
+   "ticker": "KXWTILOWM-31DEC26-T74"
+  },
+  {
+   "cluster_id": "cluster:KXBCE-27MAYNETADDS",
+   "event_ticker": "KXBCE-27MAYNETADDS",
+   "overlap": [
+    "ev:KXBCE-27MAYNETADDS",
+    "tk:KXBCE-27MAYNETADDS-N30000.0"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXBCE-27MAYNETADDS-N30000.0:20261212T192911Z",
+   "ticker": "KXBCE-27MAYNETADDS-N30000.0"
+  },
+  {
+   "cluster_id": "cluster:KXHOUSERACE-LA05-28",
+   "event_ticker": "KXHOUSERACE-LA05-28",
+   "overlap": [
+    "ev:KXHOUSERACE-LA02-28",
+    "ev:KXHOUSERACE-LA05-28",
+    "tk:KXHOUSERACE-LA05-28-R"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "confirm",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXHOUSERACE-LA05-28-R:20261212T192911Z",
+   "ticker": "KXHOUSERACE-LA05-28-R"
+  },
+  {
+   "cluster_id": "cluster:KXJUSTICEGOV-28",
+   "event_ticker": "KXJUSTICEGOV-28",
+   "overlap": [
+    "ev:KXJUSTICEGOV-28",
+    "tk:KXJUSTICEGOV-28-28JAN29"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXJUSTICEGOV-28-28JAN29:20261212T192911Z",
+   "ticker": "KXJUSTICEGOV-28-28JAN29"
+  },
+  {
+   "cluster_id": "cluster:KXPHLHOME-31DEC26",
+   "event_ticker": "KXPHLHOME-31DEC26",
+   "overlap": [
+    "ev:KXPHLHOME-31DEC26",
+    "tk:KXPHLHOME-31DEC26-GT220000"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXPHLHOME-31DEC26-GT220000:20261212T192911Z",
+   "ticker": "KXPHLHOME-31DEC26-GT220000"
+  },
+  {
+   "cluster_id": "cluster:KXTPSUKR-27",
+   "event_ticker": "KXTPSUKR-27",
+   "overlap": [
+    "ev:KXTPSUKR-27",
+    "tk:KXTPSUKR-27"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXTPSUKR-27:20261212T192911Z",
+   "ticker": "KXTPSUKR-27"
+  },
+  {
+   "cluster_id": "cluster:KXUSMDLFRDM-27",
+   "event_ticker": "KXUSMDLFRDM-27",
+   "overlap": [
+    "ev:KXUSMDLFRDM-27",
+    "tk:KXUSMDLFRDM-27-RWIS"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXUSMDLFRDM-27-RWIS:20261212T192911Z",
+   "ticker": "KXUSMDLFRDM-27-RWIS"
+  },
+  {
+   "cluster_id": "cluster:KXTXURI-28DEC31",
+   "event_ticker": "KXTXURI-28DEC31",
+   "overlap": [
+    "ev:KXTXURI-28DEC31",
+    "tk:KXTXURI-28DEC31-27JAN01"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXTXURI-28DEC31-27JAN01:20261212T192911Z",
+   "ticker": "KXTXURI-28DEC31-27JAN01"
+  },
+  {
+   "cluster_id": "cluster:KXSCOTUSCASE-JOUALA28",
+   "event_ticker": "KXSCOTUSCASE-JOUALA28",
+   "overlap": [
+    "ev:KXSCOTUSCASE-JOUALA28",
+    "tk:KXSCOTUSCASE-JOUALA28"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXSCOTUSCASE-JOUALA28:20261212T192911Z",
+   "ticker": "KXSCOTUSCASE-JOUALA28"
+  },
+  {
+   "cluster_id": "cluster:KXISRGOVJOIN-27FEB13",
+   "event_ticker": "KXISRGOVJOIN-27FEB13",
+   "overlap": [
+    "ev:KXISRGOVJOIN-27FEB13",
+    "tk:KXISRGOVJOIN-27FEB13-RAAM"
+   ],
+   "pull_file": "pilot_pull_1_20261212T192911Z.json",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXISRGOVJOIN-27FEB13-RAAM:20261212T192911Z",
+   "ticker": "KXISRGOVJOIN-27FEB13-RAAM"
+  },
+  {
+   "cluster_id": "cluster:KXCITRINI-28JUL01",
+   "event_ticker": "KXCITRINI-28JUL01",
+   "overlap": [
+    "ev:KXCITRINI-28JUL01",
+    "tk:KXCITRINI-28JUL01"
+   ],
+   "pull_file": "pilot_pull_2_20261213T010830Z.json",
+   "split": "explore",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXCITRINI-28JUL01:20261213T010830Z",
+   "ticker": "KXCITRINI-28JUL01"
+  },
+  {
+   "cluster_id": "cluster:KXCONGRESSTESTIFY-27JAN",
+   "event_ticker": "KXCONGRESSTESTIFY-27JAN",
+   "overlap": [
+    "ev:KXCONGRESSTESTIFY-27JAN",
+    "tk:KXCONGRESSTESTIFY-27JAN-HLUT"
+   ],
+   "pull_file": "pilot_pull_2_20261213T010830Z.json",
+   "split": "explore",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXCONGRESSTESTIFY-27JAN-HLUT:20261213T010830Z",
+   "ticker": "KXCONGRESSTESTIFY-27JAN-HLUT"
+  },
+  {
+   "cluster_id": "cluster:KXTRUMPADMINLEAVE-26DEC31",
+   "event_ticker": "KXTRUMPADMINLEAVE-26DEC31",
+   "overlap": [
+    "ev:KXTRUMPADMINLEAVE-26DEC31"
+   ],
+   "pull_file": "pilot_pull_2_20261213T010830Z.json",
+   "split": "explore",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXTRUMPADMINLEAVE-26DEC31-JGRE:20261213T010830Z",
+   "ticker": "KXTRUMPADMINLEAVE-26DEC31-JGRE"
+  },
+  {
+   "cluster_id": "cluster:KXBLUESPACEX-30",
+   "event_ticker": "KXBLUESPACEX-30",
+   "overlap": [
+    "ev:KXBLUESPACEX-30",
+    "tk:KXBLUESPACEX-30"
+   ],
+   "pull_file": "pilot_pull_2_20261213T010830Z.json",
+   "split": "explore",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXBLUESPACEX-30:20261213T010830Z",
+   "ticker": "KXBLUESPACEX-30"
+  }
+ ],
+ "m5": {
+  "events": [
+   "KX2028RRUN-28",
+   "KXAFRMCC-05JAN27",
+   "KXAISPIKE-27",
+   "KXARGENTINAPERONISTNOM-27AUG08",
+   "KXARREST-27JAN",
+   "KXBCE-27MAYNETADDS",
+   "KXBLUESPACEX-30",
+   "KXCAHSR-26AUG",
+   "KXCHICAGOMAYOR-27",
+   "KXCHIHOME-31DEC26",
+   "KXCITRINI-28JUL01",
+   "KXCLAUDE-MYTH",
+   "KXCMGA-28JANRESTS",
+   "KXCODINGMODEL-26DEC",
+   "KXCOLLATZ-35",
+   "KXCOMPANYACTIONRDDT-27",
+   "KXCONGRESSTESTIFY-27JAN",
+   "KXCYCLOCOUNT-27JAN01",
+   "KXDSENATESEATS-29",
+   "KXFTAPRC-29",
+   "KXGDPYEAR-26",
+   "KXGREENLAND-29",
+   "KXHORMUZAVG-27JAN01",
+   "KXHORMUZNORM-26MAR17",
+   "KXHOUSERACE-LA02-28",
+   "KXHOUSERACE-LA05-28",
+   "KXIMPEACH-29",
+   "KXINSURRECTION-29",
+   "KXINTC-27JULHEAD",
+   "KXISRGOVJOIN-27FEB13",
+   "KXJUSTICEGOV-28",
+   "KXLAYOFFSYPBS-26",
+   "KXLEADERSOUT-27JAN01",
+   "KXLEAVETISCH-27JAN01",
+   "KXLLM1-26DEC31",
+   "KXLUTNICKOUT-26SEP",
+   "KXMEASLES-26",
+   "KXMETAA-27JANIMPR",
+   "KXMJSCHEDULE",
+   "KXMONGOLIAPRES-27",
+   "KXNEWSCOTUSCONF-29JAN20",
+   "KXPHLHOME-31DEC26",
+   "KXPHXHOME-31DEC26",
+   "KXPIRROOUT-26AUG",
+   "KXPOPCHANGENYC-28JUN01",
+   "KXPRIMEENGCONSUMPTION-30",
+   "KXRONI-27AUG",
+   "KXRSA2048-RSAB",
+   "KXRSIANNOUNCE-29",
+   "KXSCOTUSCASE-JOUALA28",
+   "KXSCOTUSRESIGN-29",
+   "KXSCREWWORMCOUNT-27JAN01",
+   "KXSDHOME-31DEC26",
+   "KXSENATESEATSD-29",
+   "KXSOFIA-27JANMEM",
+   "KXSPACEXMARS-30",
+   "KXSTARSHIPDOCK-28",
+   "KXSTATE-29",
+   "KXSTZ-27MARBEER",
+   "KXTAIWANLVL4",
+   "KXTPSUKR-27",
+   "KXTRDBAN-25DEC31",
+   "KXTRUMPADMINLEAVE-26DEC31",
+   "KXTRUMPREMOVE",
+   "KXTRUMPRESIGN",
+   "KXTXURI-28DEC31",
+   "KXUKPARTY-29",
+   "KXUSMDLFRDM-27",
+   "KXVENEZUELALEADER-26DEC31",
+   "KXWALLSTBONUS-27MAR31",
+   "KXWATECHEMP-27FEB28",
+   "KXWAYMOCITY-26DEC",
+   "KXWTILOWM-31DEC26",
+   "OAIAGI",
+   "POPVOTEMOV-28NOV07",
+   "POWER-28"
+  ],
+  "task_ids": [
+   "forecast:kalshi:KXAFRMCC-05JAN27-T179P5:20261212T082147Z",
+   "forecast:kalshi:KXARGENTINAPERONISTNOM-27AUG08-MKIR:20261212T082147Z",
+   "forecast:kalshi:KXARGENTINAPERONISTNOM-27AUG08-SMAS:20261212T082147Z",
+   "forecast:kalshi:KXBCE-27MAYNETADDS-N30000.0:20261212T082147Z",
+   "forecast:kalshi:KXCHIHOME-31DEC26-GT329000:20261212T082147Z",
+   "forecast:kalshi:KXCHIHOME-31DEC26-GT332000:20261212T082147Z",
+   "forecast:kalshi:KXCLAUDE-MYTH-27JUL01:20261212T082147Z",
+   "forecast:kalshi:KXCMGA-28JANRESTS-4380:20261212T082147Z",
+   "forecast:kalshi:KXCMGA-28JANRESTS-4410:20261212T082147Z",
+   "forecast:kalshi:KXCOLLATZ-35-28JAN01:20261212T082147Z",
+   "forecast:kalshi:KXCOMPANYACTIONRDDT-27-27JUL01:20261212T082147Z",
+   "forecast:kalshi:KXCYCLOCOUNT-27JAN01-A34000:20261212T082147Z",
+   "forecast:kalshi:KXCYCLOCOUNT-27JAN01-A36000:20261212T082147Z",
+   "forecast:kalshi:KXHOUSERACE-LA02-28-D:20261212T082147Z",
+   "forecast:kalshi:KXHOUSERACE-LA05-28-R:20261212T082147Z",
+   "forecast:kalshi:KXINTC-27JULHEAD-78000:20261212T082147Z",
+   "forecast:kalshi:KXINTC-27JULHEAD-81000:20261212T082147Z",
+   "forecast:kalshi:KXISRGOVJOIN-27FEB13-RAAM:20261212T082147Z",
+   "forecast:kalshi:KXJUSTICEGOV-28-28JAN29:20261212T082147Z",
+   "forecast:kalshi:KXLEAVETISCH-27JAN01-27JUL01:20261212T082147Z",
+   "forecast:kalshi:KXMETAA-27JANIMPR-14:20261212T082147Z",
+   "forecast:kalshi:KXMETAA-27JANIMPR-16:20261212T082147Z",
+   "forecast:kalshi:KXMONGOLIAPRES-27-GZAN:20261212T082147Z",
+   "forecast:kalshi:KXPHLHOME-31DEC26-GT220000:20261212T082147Z",
+   "forecast:kalshi:KXPHXHOME-31DEC26-GT411000:20261212T082147Z",
+   "forecast:kalshi:KXPOPCHANGENYC-28JUN01-NYC-0.01-0.99:20261212T082147Z",
+   "forecast:kalshi:KXPOPCHANGENYC-28JUN01-NYC-1-1.99:20261212T082147Z",
+   "forecast:kalshi:KXRSIANNOUNCE-29-28JAN01:20261212T082147Z",
+   "forecast:kalshi:KXRSIANNOUNCE-29-29JAN01:20261212T082147Z",
+   "forecast:kalshi:KXSCOTUSCASE-JOUALA28:20261212T082147Z",
+   "forecast:kalshi:KXSDHOME-31DEC26-GT1110000:20261212T082147Z",
+   "forecast:kalshi:KXSDHOME-31DEC26-GT1120000:20261212T082147Z",
+   "forecast:kalshi:KXSOFIA-27JANMEM-18000000:20261212T082147Z",
+   "forecast:kalshi:KXSTZ-27MARBEER-100000000:20261212T082147Z",
+   "forecast:kalshi:KXSTZ-27MARBEER-96000000:20261212T082147Z",
+   "forecast:kalshi:KXTPSUKR-27:20261212T082147Z",
+   "forecast:kalshi:KXTXURI-28DEC31-27JAN01:20261212T082147Z",
+   "forecast:kalshi:KXUSMDLFRDM-27-EMUS:20261212T082147Z",
+   "forecast:kalshi:KXUSMDLFRDM-27-RWIS:20261212T082147Z",
+   "forecast:kalshi:KXWTILOWM-31DEC26-T74:20261212T082147Z",
+   "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z",
+   "hidden_price:kalshi:KX2028RRUN-28-RDES:20261212T082147Z",
+   "hidden_price:kalshi:KXCITRINI-28JUL01:20261212T082147Z",
+   "hidden_price:kalshi:KXCODINGMODEL-26DEC-ANTH:20261212T082147Z",
+   "hidden_price:kalshi:KXCODINGMODEL-26DEC-GOOG:20261212T082147Z",
+   "hidden_price:kalshi:KXCONGRESSTESTIFY-27JAN-HLUT:20261212T082147Z",
+   "hidden_price:kalshi:KXDSENATESEATS-29-E54:20261212T082147Z",
+   "hidden_price:kalshi:KXFTAPRC-29:20261212T082147Z",
+   "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z",
+   "hidden_price:kalshi:KXGREENLAND-29:20261212T082147Z",
+   "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z",
+   "hidden_price:kalshi:KXINSURRECTION-29:20261212T082147Z",
+   "hidden_price:kalshi:KXLAYOFFSYPBS-26-5497000:20261212T082147Z",
+   "hidden_price:kalshi:KXLEADERSOUT-27JAN01-PSANPM:20261212T082147Z",
+   "hidden_price:kalshi:KXLLM1-26DEC31-A:20261212T082147Z",
+   "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z",
+   "hidden_price:kalshi:KXMEASLES-26-10000:20261212T082147Z",
+   "hidden_price:kalshi:KXPIRROOUT-26AUG-27JAN01:20261212T082147Z",
+   "hidden_price:kalshi:KXPRIMEENGCONSUMPTION-30-OIL:20261212T082147Z",
+   "hidden_price:kalshi:KXSCOTUSRESIGN-29-CT:20261212T082147Z",
+   "hidden_price:kalshi:KXSCOTUSRESIGN-29-SA:20261212T082147Z",
+   "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z",
+   "hidden_price:kalshi:KXSENATESEATSD-29-55:20261212T082147Z",
+   "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z",
+   "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z",
+   "hidden_price:kalshi:KXSTATE-29:20261212T082147Z",
+   "hidden_price:kalshi:KXTAIWANLVL4-28JAN01:20261212T082147Z",
+   "hidden_price:kalshi:KXTRUMPADMINLEAVE-26DEC31-KHAS:20261212T082147Z",
+   "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z",
+   "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z",
+   "hidden_price:kalshi:KXTRUMPREMOVE:20261212T082147Z",
+   "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-DROD:20261212T082147Z",
+   "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z",
+   "hidden_price:kalshi:KXWALLSTBONUS-27MAR31-T225000:20261212T082147Z",
+   "hidden_price:kalshi:KXWALLSTBONUS-27MAR31-T275000:20261212T082147Z",
+   "hidden_price:kalshi:KXWATECHEMP-27FEB28-T260000:20261212T082147Z",
+   "hidden_price:kalshi:KXWATECHEMP-27FEB28-T265000:20261212T082147Z",
+   "hidden_price:kalshi:OAIAGI-27:20261212T082147Z",
+   "hidden_price:kalshi:POWER-28-DH-DS-DP:20261212T082147Z",
+   "hidden_price:kalshi:POWER-28-DH-RS-DP:20261212T082147Z",
+   "stale_anchor:kalshi:KXAISPIKE-27-1550:20261212T082147Z",
+   "stale_anchor:kalshi:KXARREST-27JAN-IOMA:20261212T082147Z",
+   "stale_anchor:kalshi:KXARREST-27JAN-JBRE:20261212T082147Z",
+   "stale_anchor:kalshi:KXBLUESPACEX-30:20261212T082147Z",
+   "stale_anchor:kalshi:KXCAHSR-26AUG-27JAN01:20261212T082147Z",
+   "stale_anchor:kalshi:KXCHICAGOMAYOR-27-AGIA:20261212T082147Z",
+   "stale_anchor:kalshi:KXCHICAGOMAYOR-27-BJOH:20261212T082147Z",
+   "stale_anchor:kalshi:KXHORMUZAVG-27JAN01-A40:20261212T082147Z",
+   "stale_anchor:kalshi:KXHORMUZNORM-26MAR17-B271101:20261212T082147Z",
+   "stale_anchor:kalshi:KXLUTNICKOUT-26SEP-27APR01:20261212T082147Z",
+   "stale_anchor:kalshi:KXLUTNICKOUT-26SEP-27MAR01:20261212T082147Z",
+   "stale_anchor:kalshi:KXMJSCHEDULE-28:20261212T082147Z",
+   "stale_anchor:kalshi:KXNEWSCOTUSCONF-29JAN20-0:20261212T082147Z",
+   "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z",
+   "stale_anchor:kalshi:KXRONI-27AUG-B25:20261212T082147Z",
+   "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z",
+   "stale_anchor:kalshi:KXTRDBAN-25DEC31-27:20261212T082147Z",
+   "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z",
+   "stale_anchor:kalshi:KXUKPARTY-29-R:20261212T082147Z",
+   "stale_anchor:kalshi:KXUKPARTY-29-REST:20261212T082147Z",
+   "stale_anchor:kalshi:KXWAYMOCITY-26DEC-DEN:20261212T082147Z",
+   "stale_anchor:kalshi:KXWAYMOCITY-26DEC-LAS:20261212T082147Z",
+   "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z",
+   "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM900T10000:20261212T082147Z"
+  ],
+  "tickers": [
+   "KX2028RRUN-28-JVAN",
+   "KX2028RRUN-28-RDES",
+   "KXAFRMCC-05JAN27-T179P5",
+   "KXAISPIKE-27-1550",
+   "KXARGENTINAPERONISTNOM-27AUG08-MKIR",
+   "KXARGENTINAPERONISTNOM-27AUG08-SMAS",
+   "KXARREST-27JAN-IOMA",
+   "KXARREST-27JAN-JBRE",
+   "KXBCE-27MAYNETADDS-N30000.0",
+   "KXBLUESPACEX-30",
+   "KXCAHSR-26AUG-27JAN01",
+   "KXCHICAGOMAYOR-27-AGIA",
+   "KXCHICAGOMAYOR-27-BJOH",
+   "KXCHIHOME-31DEC26-GT329000",
+   "KXCHIHOME-31DEC26-GT332000",
+   "KXCITRINI-28JUL01",
+   "KXCLAUDE-MYTH-27JUL01",
+   "KXCMGA-28JANRESTS-4380",
+   "KXCMGA-28JANRESTS-4410",
+   "KXCODINGMODEL-26DEC-ANTH",
+   "KXCODINGMODEL-26DEC-GOOG",
+   "KXCOLLATZ-35-28JAN01",
+   "KXCOMPANYACTIONRDDT-27-27JUL01",
+   "KXCONGRESSTESTIFY-27JAN-HLUT",
+   "KXCYCLOCOUNT-27JAN01-A34000",
+   "KXCYCLOCOUNT-27JAN01-A36000",
+   "KXDSENATESEATS-29-E54",
+   "KXFTAPRC-29",
+   "KXGDPYEAR-26-B2.3",
+   "KXGREENLAND-29",
+   "KXHORMUZAVG-27JAN01-A40",
+   "KXHORMUZNORM-26MAR17-B271101",
+   "KXHOUSERACE-LA02-28-D",
+   "KXHOUSERACE-LA05-28-R",
+   "KXIMPEACH-29-JAN20",
+   "KXINSURRECTION-29",
+   "KXINTC-27JULHEAD-78000",
+   "KXINTC-27JULHEAD-81000",
+   "KXISRGOVJOIN-27FEB13-RAAM",
+   "KXJUSTICEGOV-28-28JAN29",
+   "KXLAYOFFSYPBS-26-5497000",
+   "KXLEADERSOUT-27JAN01-PSANPM",
+   "KXLEAVETISCH-27JAN01-27JUL01",
+   "KXLLM1-26DEC31-A",
+   "KXLLM1-26DEC31-GOOG",
+   "KXLUTNICKOUT-26SEP-27APR01",
+   "KXLUTNICKOUT-26SEP-27MAR01",
+   "KXMEASLES-26-10000",
+   "KXMETAA-27JANIMPR-14",
+   "KXMETAA-27JANIMPR-16",
+   "KXMJSCHEDULE-28",
+   "KXMONGOLIAPRES-27-GZAN",
+   "KXNEWSCOTUSCONF-29JAN20-0",
+   "KXPHLHOME-31DEC26-GT220000",
+   "KXPHXHOME-31DEC26-GT411000",
+   "KXPIRROOUT-26AUG-27JAN01",
+   "KXPOPCHANGENYC-28JUN01-NYC-0.01-0.99",
+   "KXPOPCHANGENYC-28JUN01-NYC-1-1.99",
+   "KXPRIMEENGCONSUMPTION-30-OIL",
+   "KXRONI-27AUG-B20",
+   "KXRONI-27AUG-B25",
+   "KXRSA2048-RSAB-28JAN01",
+   "KXRSIANNOUNCE-29-28JAN01",
+   "KXRSIANNOUNCE-29-29JAN01",
+   "KXSCOTUSCASE-JOUALA28",
+   "KXSCOTUSRESIGN-29-CT",
+   "KXSCOTUSRESIGN-29-SA",
+   "KXSCREWWORMCOUNT-27JAN01-A0",
+   "KXSDHOME-31DEC26-GT1110000",
+   "KXSDHOME-31DEC26-GT1120000",
+   "KXSENATESEATSD-29-55",
+   "KXSOFIA-27JANMEM-18000000",
+   "KXSPACEXMARS-30",
+   "KXSTARSHIPDOCK-28",
+   "KXSTATE-29",
+   "KXSTZ-27MARBEER-100000000",
+   "KXSTZ-27MARBEER-96000000",
+   "KXTAIWANLVL4-28JAN01",
+   "KXTPSUKR-27",
+   "KXTRDBAN-25DEC31-27",
+   "KXTRUMPADMINLEAVE-26DEC31-KHAS",
+   "KXTRUMPADMINLEAVE-26JUN-SCHE",
+   "KXTRUMPREMOVE",
+   "KXTRUMPREMOVE-28JAN01",
+   "KXTRUMPRESIGN",
+   "KXTXURI-28DEC31-27JAN01",
+   "KXUKPARTY-29-R",
+   "KXUKPARTY-29-REST",
+   "KXUSMDLFRDM-27-EMUS",
+   "KXUSMDLFRDM-27-RWIS",
+   "KXVENEZUELALEADER-26DEC31-DROD",
+   "KXVENEZUELALEADER-26DEC31-NMAD",
+   "KXWALLSTBONUS-27MAR31-T225000",
+   "KXWALLSTBONUS-27MAR31-T275000",
+   "KXWATECHEMP-27FEB28-T260000",
+   "KXWATECHEMP-27FEB28-T265000",
+   "KXWAYMOCITY-26DEC-DEN",
+   "KXWAYMOCITY-26DEC-LAS",
+   "KXWTILOWM-31DEC26-T74",
+   "OAIAGI-27",
+   "POPVOTEMOV-28NOV07-DEM600T699",
+   "POPVOTEMOV-28NOV07-DEM900T10000",
+   "POWER-28-DH-DS-DP",
+   "POWER-28-DH-RS-DP"
+  ]
+ },
+ "name": "m5",
+ "reason": "legacy M5 smoke bank overlap: M5 stays a smoke set; the pilot drops every candidate cluster whose market, event or cluster touches an M5 task",
+ "source_bank": {
+  "bank_ids": [
+   "20261212T082147Z"
+  ],
+  "identities_sha256": "a63172aac01d4a68e47d60ac50147ff9367fe89a0230357e3db6636d694436a7",
+  "n_tasks": 104
+ }
+}

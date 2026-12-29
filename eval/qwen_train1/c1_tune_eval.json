@@ -1,0 +1,142 @@
+{
+ "input_hashes": {
+  "contexts_sha256": "6ecdc4c4f31f5dc5625befa7e02defa192578f566ade083d1142ccab6bb3fd08",
+  "data_sha256": "35dbc72bf46a2f6e35552f8191ec02d1dd78ca9173effdc81ade992935f8b0f1",
+  "freeze_sha256": "3856dd75c0519cf86db3e30d6866202081a3ed078b69379c798424df513f2fa5",
+  "oof_sha256": [
+   "8394e720ad821ad1c080d74cd96c0960b4dfad7124eae9b00ca41f70be39969d",
+   "953728c765e7b14be464694e84a54d54feabb009a558a9e6a46d604d1a97476a",
+   "b050ec3eb66b4ddd3a791e24b453d04f24df21ab9699d6c179ee67e9bb3be118"
+  ],
+  "truth_record_sha256": "76f8a474b7f1315baf06ef4632888199f53f34c35f5072c28f5b9f4a8651c12f",
+  "truth_sha256": "ace99bacf61be926ca5be5749691cee5c0f413696bdd751dbbb32fd91279f2dd",
+  "tune_data_sha256": "35dbc72bf46a2f6e35552f8191ec02d1dd78ca9173effdc81ade992935f8b0f1",
+  "tune_pred_sha256": "b44c98defc038ccd709bde7ee42c2e79393a8d40b254981b9f12116eb83c653e"
+ },
+ "inputs_freeze": {
+  "oof_sha256": [
+   "8394e720ad821ad1c080d74cd96c0960b4dfad7124eae9b00ca41f70be39969d",
+   "953728c765e7b14be464694e84a54d54feabb009a558a9e6a46d604d1a97476a",
+   "b050ec3eb66b4ddd3a791e24b453d04f24df21ab9699d6c179ee67e9bb3be118"
+  ],
+  "tune_fallback_rate": 0.0,
+  "tune_pred_sha256": "b44c98defc038ccd709bde7ee42c2e79393a8d40b254981b9f12116eb83c653e"
+ },
+ "label": "TUNE, model selection, not a test",
+ "lambda_fit": {
+  "lam": 0.6,
+  "mean_kl": 0.24521823301977355,
+  "mean_kl_b": 0.24549523822678715,
+  "mean_kl_raw": 0.24534388299712448,
+  "n": 3621
+ },
+ "sensitivity (D-74)": {
+  "excluded_by": {
+   "count": 4,
+   "fed": 10
+  },
+  "excluded_events": 6,
+  "excluded_task_ids": [
+   "masked:kalshi:KXFEDCOMBO-26DEC-0-T0:2026-11-13:h7",
+   "masked:kalshi:KXFEDCOMBO-26DEC-25H-T0:2026-11-20:h7",
+   "masked:kalshi:KXFEDHIKE-2-26DEC31:2026-10-04:h7",
+   "masked:kalshi:KXFEDHIKE-2-26DEC31:2026-10-29:h7",
+   "masked:kalshi:KXFEDHIKE-2-27JUN30:2026-10-21:h7",
+   "masked:kalshi:KXFEDHIKE-2-27JUN30:2026-11-05:h7",
+   "masked:kalshi:KXHOUSESEATSD-29-235:2026-11-15:h7",
+   "masked:kalshi:KXHOUSESEATSD-29-235:2026-11-23:h7",
+   "masked:kalshi:KXMEGATSUNAMICOMBO-27FEB-240H54S:2026-11-04:h7",
+   "masked:kalshi:KXRATEHIKE-2026-1:2026-10-07:h7",
+   "masked:kalshi:KXRATEHIKE-2026-2:2026-11-08:h7",
+   "masked:kalshi:KXRATEHIKE-2026-2:2026-11-18:h7",
+   "masked:kalshi:KXRATEHIKE-2026-3:2026-10-24:h7",
+   "masked:kalshi:KXSENATESEATSR-29-55:2026-11-21:h7"
+  ],
+  "excluded_tasks": 14,
+  "pins": {
+   "applied_to": "shown clues (data.shown_clue_order, as cap_context)",
+   "contexts_tune_sha256": "6ecdc4c4f31f5dc5625befa7e02defa192578f566ade083d1142ccab6bb3fd08",
+   "excluded_file_sha256_lf": "0ff9c32dc7382cc16aee4e7b3bd9ada4ef1a8e275dc15941bacac627dd8405d9",
+   "max_clues": 40,
+   "max_clues_in_tune": 30,
+   "rule_sha256": "79f048bfe9fd11bd83a877d27acdf7f8d9c1740416a165d72787d39b3185b721"
+  },
+  "result": {
+   "events": 198,
+   "lam": 0.6,
+   "mean_kl": {
+    "B": 0.2517063397250035,
+    "q": 0.24351600327377942,
+    "raw": 0.2488026982592024,
+    "v1.2": 0.3699532142588263
+   },
+   "n": 590,
+   "raw_vs_B": {
+    "clusters": 198,
+    "hi": 0.02020074812499524,
+    "lo": -0.01590145213892623,
+    "mean": 0.002903641465801082,
+    "n": 590
+   },
+   "vs_B": {
+    "clusters": 198,
+    "hi": 0.0188105574697144,
+    "lo": -0.00299281027385373,
+    "mean": 0.008190336451224035,
+    "n": 590
+   },
+   "vs_v1.2": {
+    "clusters": 198,
+    "hi": 0.1687751939727426,
+    "lo": 0.08512356646661064,
+    "mean": 0.1264372109850469,
+    "n": 590
+   }
+  },
+  "rule": "frozen qwen_train1_notes/d74_rule.py (sha256 79f048bfe9fd11bd83a877d27acdf7f8d9c1740416a165d72787d39b3185b721) = implied.distill.d74_rule_frozen, on the shown clues"
+ },
+ "truth_record": {
+  "contexts_sha256": "6ecdc4c4f31f5dc5625befa7e02defa192578f566ade083d1142ccab6bb3fd08",
+  "freeze_sha256": "3856dd75c0519cf86db3e30d6866202081a3ed078b69379c798424df513f2fa5",
+  "kalshi_db_sha256": "552fbee6cb1f8400a6b0d66e5150abc504c5765191d9c835b0c832967ab65106",
+  "kalshi_db_sha256_after": "552fbee6cb1f8400a6b0d66e5150abc504c5765191d9c835b0c832967ab65106",
+  "kalshi_db_sha256_before": "552fbee6cb1f8400a6b0d66e5150abc504c5765191d9c835b0c832967ab65106",
+  "n": 604,
+  "read_at_utc": "2026-12-11T12:10:23Z",
+  "record_sha256": "76f8a474b7f1315baf06ef4632888199f53f34c35f5072c28f5b9f4a8651c12f",
+  "truth_sha256": "ace99bacf61be926ca5be5749691cee5c0f413696bdd751dbbb32fd91279f2dd",
+  "tune_data_sha256": "35dbc72bf46a2f6e35552f8191ec02d1dd78ca9173effdc81ade992935f8b0f1"
+ },
+ "tune": {
+  "events": 203,
+  "lam": 0.6,
+  "mean_kl": {
+   "B": 0.2560869626799469,
+   "q": 0.24804466093962146,
+   "raw": 0.25325024580256145,
+   "v1.2": 0.3838739866044649
+  },
+  "n": 604,
+  "raw_vs_B": {
+   "clusters": 203,
+   "hi": 0.019497699435455516,
+   "lo": -0.01455388751080708,
+   "mean": 0.0028367168773854477,
+   "n": 604
+  },
+  "vs_B": {
+   "clusters": 203,
+   "hi": 0.01815348105961965,
+   "lo": -0.0024811916014939503,
+   "mean": 0.008042301740325422,
+   "n": 604
+  },
+  "vs_v1.2": {
+   "clusters": 203,
+   "hi": 0.18216225374409134,
+   "lo": 0.09472999837638679,
+   "mean": 0.13582932566484346,
+   "n": 604
+  }
+ }
+}

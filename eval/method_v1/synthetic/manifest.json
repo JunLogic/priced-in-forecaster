@@ -1,0 +1,136 @@
+{
+ "version": "synthetic-v0.1",
+ "code_commit": "5f0259ff66ae61677cfa254888ab3916c056b9a7",
+ "sha256": "2E5136E6C67BA080980305C9804A14B31549C2D9DAE06D3072CFFF59E3C3F7B8",
+ "checks": {
+  "D54_D49_TUNE_confirm_dates": "passed",
+  "rows": 1691
+ },
+ "summary": {
+  "n": 1691,
+  "clusters": 1139,
+  "with_price_target": 1038,
+  "category": {
+   "climate and weather": {
+    "n": 15,
+    "yes_rate": 0.067
+   },
+   "commodities": {
+    "n": 65,
+    "yes_rate": 0.077
+   },
+   "companies": {
+    "n": 13,
+    "yes_rate": 0.077
+   },
+   "crypto": {
+    "n": 14,
+    "yes_rate": 0.071
+   },
+   "culture": {
+    "n": 2,
+    "yes_rate": 0.0
+   },
+   "economics": {
+    "n": 172,
+    "yes_rate": 0.244
+   },
+   "elections": {
+    "n": 631,
+    "yes_rate": 0.448
+   },
+   "financials": {
+    "n": 264,
+    "yes_rate": 0.208
+   },
+   "geopolitics": {
+    "n": 32,
+    "yes_rate": 0.0
+   },
+   "health": {
+    "n": 1,
+    "yes_rate": 0.0
+   },
+   "politics": {
+    "n": 421,
+    "yes_rate": 0.188
+   },
+   "science and technology": {
+    "n": 58,
+    "yes_rate": 0.155
+   },
+   "world": {
+    "n": 3,
+    "yes_rate": 0.333
+   }
+  },
+  "template": {
+   "between": {
+    "n": 542,
+    "yes_rate": 0.192
+   },
+   "both": {
+    "n": 575,
+    "yes_rate": 0.136
+   },
+   "either": {
+    "n": 574,
+    "yes_rate": 0.514
+   }
+  },
+  "venue": {
+   "kalshi": {
+    "n": 1596,
+    "yes_rate": 0.293
+   },
+   "polymarket": {
+    "n": 95,
+    "yes_rate": 0.095
+   }
+  }
+ },
+ "funnel": {
+  "kalshi": {
+   "markets": {
+    "considered": 58526,
+    "test_only_D54": 10756,
+    "pilot_candidate_event": 44,
+    "not_settled_yes_or_no_before_september": 177,
+    "sports": 250,
+    "kalshi_TUNE_split": 12,
+    "kept": 47287
+   },
+   "pairs": {
+    "same_strike": 15,
+    "pairs:between": 2456,
+    "value_in_text": 60,
+    "pairs:either": 2447,
+    "no_price_at_as_of": 465,
+    "no_common_open_day_in_the_TRAIN_window": 5478,
+    "prices_break_the_relation_no_price_target": 77,
+    "relative_date_in_title": 115,
+    "wording_speaks_of_a_settlement": 36,
+    "pairs:both": 2787
+   },
+   "questions": 1596
+  },
+  "polymarket": {
+   "markets": {
+    "considered": 10798,
+    "not_settled_yes_or_no_before_september": 1245,
+    "sports": 7511,
+    "test_only_D54": 686,
+    "kept": 1356
+   },
+   "pairs": {
+    "pairs:either": 32,
+    "prices_break_the_relation_no_price_target": 1,
+    "no_price_at_as_of": 16,
+    "pairs:between": 1,
+    "pairs:both": 90,
+    "no_common_open_day_in_the_TRAIN_window": 12
+   },
+   "questions": 95
+  }
+ }
+}

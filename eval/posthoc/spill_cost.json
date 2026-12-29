@@ -1,0 +1,178 @@
+{
+ "label": "DESCRIPTIVE, from existing 29 Nov smoke logs only (no new runs)",
+ "presets": {
+  "rtx3080-1.7b": {
+   "model": "Qwen3-1.7B bf16 LoRA",
+   "quantized_4bit": false,
+   "grpo": {
+    "seconds_per_step": [
+     89.9,
+     96.6,
+     85.2,
+     94.7,
+     96.0
+    ],
+    "mean_seconds_per_step": 92.5,
+    "median_seconds_per_step": 94.7,
+    "mean_completion_length": 60.9,
+    "end_to_end_generated_tokens_per_s": 21.14,
+    "wall_seconds": 470.8,
+    "peak_allocated_gib": 8.05,
+    "peak_reserved_gib": 9.23,
+    "peak_device_gib": 9.79
+   },
+   "sft": {
+    "mean_seconds_per_step": 4.59,
+    "peak_allocated_gib": 6.67,
+    "peak_reserved_gib": 9.21,
+    "peak_device_gib": 9.77
+   },
+   "probes": {
+    "probe-sft": {
+     "wall_seconds": 152.1,
+     "group_seconds_sum": 152.0,
+     "valid_specs": "52/128",
+     "peak_allocated_gib": 7.79,
+     "peak_reserved_gib": 8.93,
+     "peak_device_gib": 9.58
+    },
+    "probe-grpo": {
+     "wall_seconds": 138.4,
+     "group_seconds_sum": 138.3,
+     "valid_specs": "97/128",
+     "peak_allocated_gib": 7.79,
+     "peak_reserved_gib": 8.93,
+     "peak_device_gib": 9.76
+    },
+    "probe-sft-reprobe": {
+     "wall_seconds": 147.2,
+     "group_seconds_sum": 147.1,
+     "valid_specs": "52/128",
+     "peak_allocated_gib": 7.79,
+     "peak_reserved_gib": 8.93,
+     "peak_device_gib": 9.62,
+     "peak_shared_gib": 0.21,
+     "peak_dedicated_gib": 9.05,
+     "samples_over_sysmem_fallback": "0/154",
+     "sysmem_fallback": false,
+     "generated_tokens": 7197,
+     "mean_tokens_per_sample": 56.2,
+     "tokens_per_s": 48.9,
+     "padded_tokens_per_s": 80.1
+    },
+    "probe-grpo-reprobe": {
+     "wall_seconds": 140.2,
+     "group_seconds_sum": 140.0,
+     "valid_specs": "97/128",
+     "peak_allocated_gib": 7.79,
+     "peak_reserved_gib": 8.93,
+     "peak_device_gib": 9.62,
+     "peak_shared_gib": 0.21,
+     "peak_dedicated_gib": 9.05,
+     "samples_over_sysmem_fallback": "0/147",
+     "sysmem_fallback": false,
+     "generated_tokens": 6346,
+     "mean_tokens_per_sample": 49.6,
+     "tokens_per_s": 45.3,
+     "padded_tokens_per_s": 76.7
+    }
+   }
+  },
+  "rtx3080-safe": {
+   "model": "Qwen3-4B-Instruct-2507 4-bit QLoRA",
+   "quantized_4bit": true,
+   "grpo": {
+    "seconds_per_step": [
+     170.8,
+     213.5,
+     173.0,
+     150.8,
+     148.1
+    ],
+    "mean_seconds_per_step": 171.3,
+    "median_seconds_per_step": 170.8,
+    "mean_completion_length": 45.7,
+    "end_to_end_generated_tokens_per_s": 8.56,
+    "wall_seconds": 868.3,
+    "peak_allocated_gib": 9.19,
+    "peak_reserved_gib": 11.79,
+    "peak_device_gib": 9.79
+   },
+   "sft": {
+    "mean_seconds_per_step": 9.7,
+    "peak_allocated_gib": 6.85,
+    "peak_reserved_gib": 10.0,
+    "peak_device_gib": 9.76
+   },
+   "probes": {
+    "probe-sft": {
+     "wall_seconds": 213.4,
+     "group_seconds_sum": 213.3,
+     "valid_specs": "120/128",
+     "peak_allocated_gib": 10.21,
+     "peak_reserved_gib": 14.12,
+     "peak_device_gib": 9.7
+    },
+    "probe-grpo": {
+     "wall_seconds": 229.3,
+     "group_seconds_sum": 229.2,
+     "valid_specs": "120/128",
+     "peak_allocated_gib": 10.21,
+     "peak_reserved_gib": 14.12,
+     "peak_device_gib": 9.78
+    },
+    "probe-sft-reprobe": {
+     "wall_seconds": 227.6,
+     "group_seconds_sum": 227.5,
+     "valid_specs": "120/128",
+     "peak_allocated_gib": 10.21,
+     "peak_reserved_gib": 14.12,
+     "peak_device_gib": 9.7,
+     "peak_shared_gib": 5.29,
+     "peak_dedicated_gib": 9.16,
+     "samples_over_sysmem_fallback": "226/236",
+     "sysmem_fallback": true,
+     "generated_tokens": 6067,
+     "mean_tokens_per_sample": 47.4,
+     "tokens_per_s": 26.7,
+     "padded_tokens_per_s": 28.1
+    },
+    "probe-grpo-reprobe": {
+     "wall_seconds": 879.5,
+     "group_seconds_sum": 879.3,
+     "valid_specs": "120/128",
+     "peak_allocated_gib": 10.21,
+     "peak_reserved_gib": 14.12,
+     "peak_device_gib": 9.72,
+     "peak_shared_gib": 5.5,
+     "peak_dedicated_gib": 9.17,
+     "samples_over_sysmem_fallback": "871/884",
+     "sysmem_fallback": true,
+     "generated_tokens": 6158,
+     "mean_tokens_per_sample": 48.1,
+     "tokens_per_s": 7.0,
+     "padded_tokens_per_s": 7.3
+    }
+   }
+  }
+ },
+ "ratios_4b_over_1p7b": {
+  "grpo_seconds_per_step_mean": 1.85,
+  "grpo_seconds_per_step_median": 1.8,
+  "sft_seconds_per_step": 2.11,
+  "generation_tokens_per_s_slowdown(1.7B/4B)": {
+   "probe-sft-reprobe": 1.83,
+   "probe-grpo-reprobe": 6.47
+  },
+  "4b_same_probe_rerun_wall(reprobe/probe)": {
+   "grpo": 3.84,
+   "sft": 1.07
+  }
+ },
+ "confounds": [
+  "The 4B preset is also 4-bit QLoRA (dequantisation cost) and ~2.3x the parameters, so the ratio is not spill alone.",
+  "Completion lengths differ (probe means: 1.7B 50-56 tokens with more truncation at 160, 4B 47-48), so per-step token counts differ; tokens/s normalises for that only partly (a batched group costs its longest sample).",
+  "peak_device_gib is the board's dedicated memory (capped near 10 GB); reserved above that lives in Windows shared (system) memory: 4B probes reserved 14.12 GiB, 4B GRPO 11.79 GiB.",
+  "Only the reprobe runs logged process shared-memory counters; the first probe runs and GRPO runs did not."
+ ]
+}

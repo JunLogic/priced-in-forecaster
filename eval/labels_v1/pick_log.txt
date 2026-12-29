@@ -1,0 +1,8 @@
+[2026-12-04 00:42:23] PRE-REGISTERED PICK. Among the variants that ran to completion on the 125 bake-off targets, choose the cheapest
+in Claude tokens per pair (input including cached, plus output including thinking, over every attempt) among those
+with invalid or missing pairs after the one retry <= 2% of 500 AND answer keys leaked (labelled CLUE or
+UNRELATED) against FINAL truth <= 2 of 97. If none qualifies, use the anchor.
+Variants: anchor (10 targets per call, default effort, full format); h25-compact (25, high, compact);
+large-compact (the largest compact batch with an estimated prompt under 100,000 tokens, high). A variant whose
+thinking + labels would exceed 100,000 output tokens in one call is skipped.
+

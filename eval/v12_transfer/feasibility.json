@@ -1,0 +1,544 @@
+{
+ "crypto": {
+  "events": 1,
+  "market_days": 71,
+  "tune_events": 1,
+  "tune_tasks": 4
+ },
+ "events": {
+  "of_which_dropped_for_train": 38,
+  "of_which_no_truth_timestamp_or_other": 22,
+  "pool_not_in_tune": 60,
+  "pool_volume_stage": 263,
+  "tune": 203,
+  "tune_events_not_in_pool": 0,
+  "tune_tasks": 604
+ },
+ "g3_rule_h1_runs_if_N_ge_800_and_E_ge_100": {
+  "tune_as_drawn": [
+   604,
+   203,
+   false
+  ],
+  "tune_disjoint": [
+   1608,
+   38,
+   false
+  ],
+  "whole_pool": [
+   3200,
+   263,
+   true
+  ]
+ },
+ "g3_style_allocation_tune_disjoint": {
+  "E": 38,
+  "N": 1608,
+  "q": 402,
+  "stratum_supply": {
+   "hidden-event": 1150,
+   "isolated": 402,
+   "ladder": 1770,
+   "siblings": 1690
+  }
+ },
+ "g3_style_allocation_whole_pool": {
+  "E": 263,
+  "N": 3200,
+  "q": 800,
+  "stratum_supply": {
+   "hidden-event": 4095,
+   "isolated": 2160,
+   "ladder": 8799,
+   "siblings": 3795
+  }
+ },
+ "label": "FEASIBILITY ONLY: no truth, no outcome, no t+7 price was read; nothing is scored",
+ "min_n_for_1p13_mde_below_0p07": {
+  "dev": {
+   "100": 668,
+   "150": 480,
+   "200": 420,
+   "38": null,
+   "60": 3240
+  },
+  "train_oof": {
+   "100": 252,
+   "150": 240,
+   "200": 232,
+   "38": 364,
+   "60": 288
+  },
+  "val": {
+   "100": 692,
+   "150": 380,
+   "200": 312,
+   "38": null,
+   "60": null
+  }
+ },
+ "parse": {
+  "by_stratum": {
+   "hidden-event": {
+    "n": 111,
+    "v11_fallback": 0,
+    "v11_family": {
+     "copy": 111
+    },
+    "v12_fallback": 0
+   },
+   "isolated": {
+    "n": 153,
+    "v11_fallback": 0,
+    "v11_family": {
+     "copy": 153
+    },
+    "v12_fallback": 0
+   },
+   "ladder": {
+    "n": 224,
+    "v11_fallback": 0,
+    "v11_family": {
+     "copy": 143,
+     "ladder": 40,
+     "partition": 41
+    },
+    "v12_fallback": 0
+   },
+   "siblings": {
+    "n": 116,
+    "v11_fallback": 0,
+    "v11_family": {
+     "copy": 24,
+     "ladder": 5,
+     "partition": 87
+    },
+    "v12_fallback": 0
+   }
+  },
+  "by_structure_class": {
+   "BUCKET_PARTITION": {
+    "n": 12,
+    "v11_family": {
+     "copy": 3,
+     "ladder": 2,
+     "partition": 7
+    }
+   },
+   "CANDIDATE_PARTITION": {
+    "n": 107,
+    "v11_family": {
+     "copy": 29,
+     "partition": 78
+    }
+   },
+   "DATE_LADDER": {
+    "n": 113,
+    "v11_family": {
+     "copy": 72,
+     "ladder": 6,
+     "partition": 35
+    }
+   },
+   "NONE": {
+    "n": 178,
+    "v11_family": {
+     "copy": 173,
+     "ladder": 3,
+     "partition": 2
+    }
+   },
+   "THRESHOLD_LADDER": {
+    "n": 194,
+    "v11_family": {
+     "copy": 154,
+     "ladder": 34,
+     "partition": 6
+    }
+   }
+  },
+  "n": 604,
+  "stratum_x_structure_family": {
+   "hidden-event|BUCKET_PARTITION": {
+    "copy": 3
+   },
+   "hidden-event|CANDIDATE_PARTITION": {
+    "copy": 24
+   },
+   "hidden-event|DATE_LADDER": {
+    "copy": 27
+   },
+   "hidden-event|NONE": {
+    "copy": 8
+   },
+   "hidden-event|THRESHOLD_LADDER": {
+    "copy": 49
+   },
+   "isolated|CANDIDATE_PARTITION": {
+    "copy": 1
+   },
+   "isolated|DATE_LADDER": {
+    "copy": 7
+   },
+   "isolated|NONE": {
+    "copy": 145
+   },
+   "ladder|DATE_LADDER": {
+    "copy": 38,
+    "ladder": 6,
+    "partition": 35
+   },
+   "ladder|THRESHOLD_LADDER": {
+    "copy": 105,
+    "ladder": 34,
+    "partition": 6
+   },
+   "siblings|BUCKET_PARTITION": {
+    "ladder": 2,
+    "partition": 7
+   },
+   "siblings|CANDIDATE_PARTITION": {
+    "copy": 4,
+    "partition": 78
+   },
+   "siblings|NONE": {
+    "copy": 20,
+    "ladder": 3,
+    "partition": 2
+   }
+  },
+  "v11_fallback": 0,
+  "v11_family": {
+   "copy": 431,
+   "ladder": 45,
+   "partition": 128
+  },
+  "v12_fallback": 0,
+  "v12_family": {
+   "copy": 431,
+   "ladder": 45,
+   "partition": 128
+  }
+ },
+ "pool_by_final_stratum": {
+  "hidden-event": {
+   "events": 182,
+   "market_days": 4095
+  },
+  "isolated": {
+   "events": 71,
+   "market_days": 2160
+  },
+  "ladder": {
+   "events": 128,
+   "market_days": 8799
+  },
+  "siblings": {
+   "events": 71,
+   "market_days": 3795
+  }
+ },
+ "pool_by_prehiding_stratum": {
+  "hidden-event": {
+   "events": 0,
+   "market_days": 0
+  },
+  "isolated": {
+   "events": 71,
+   "market_days": 2160
+  },
+  "ladder": {
+   "events": 130,
+   "market_days": 11647
+  },
+  "siblings": {
+   "events": 73,
+   "market_days": 5042
+  }
+ },
+ "pool_stages": {
+  "events": {
+   "asof": 1436,
+   "deadline": 3005,
+   "volume": 263
+  },
+  "market_days_asof": 251722,
+  "market_days_volume": 18849,
+  "markets": {
+   "asof": 7288,
+   "deadline": 20160,
+   "volume": 588
+  }
+ },
+ "pool_vs_published_tune_volume_stage": {
+  "equal": true,
+  "mine": {
+   "events": 263,
+   "market_days": 18849,
+   "markets": 588
+  },
+  "published": {
+   "events": 263,
+   "market_days": 18849,
+   "markets": 588
+  }
+ },
+ "power_polymarket_dispersions": {
+  "G3-style draw on the whole TUNE-window pool": {
+   "E": 263,
+   "N": 3200,
+   "dev": {
+    "power": {
+     "0.026": 0.41389278237761323,
+     "0.05": 0.9178640106520103,
+     "0.079": 0.9995724536289852
+    },
+    "threshold": 0.041804590712871986
+   },
+   "m_eff": 15.4375,
+   "train_oof": {
+    "power": {
+     "0.026": 0.7866871021904421,
+     "0.05": 0.9995780858638995,
+     "0.079": 0.9999999999276323
+    },
+    "threshold": 0.02644019118062039
+   },
+   "val": {
+    "power": {
+     "0.026": 0.3691405977687494,
+     "0.05": 0.878321937061503,
+     "0.079": 0.9985590825430293
+    },
+    "threshold": 0.044802379728287274
+   }
+  },
+  "TUNE as drawn (<= 4 per event)": {
+   "E": 203,
+   "N": 604,
+   "dev": {
+    "power": {
+     "0.026": 0.21017584153847985,
+     "0.05": 0.6023985882813662,
+     "0.079": 0.9390544709383233
+    },
+    "threshold": 0.06311228512779339
+   },
+   "m_eff": 3.486754966887417,
+   "train_oof": {
+    "power": {
+     "0.026": 0.3483733876616327,
+     "0.05": 0.8553695120564236,
+     "0.079": 0.9975319534146398
+    },
+    "threshold": 0.046388343194891074
+   },
+   "val": {
+    "power": {
+     "0.026": 0.22926519344804136,
+     "0.05": 0.6493923000324513,
+     "0.079": 0.9593326701449392
+    },
+    "threshold": 0.059769846719307546
+   }
+  },
+  "TUNE-disjoint pool (the 38 events TRAIN took)": {
+   "E": 38,
+   "N": 1608,
+   "dev": {
+    "power": {
+     "0.026": 0.11346202985611298,
+     "0.05": 0.30345281091523235,
+     "0.079": 0.6269841400833913
+    },
+    "threshold": 0.09690924442492604
+   },
+   "m_eff": 51.09950248756219,
+   "train_oof": {
+    "power": {
+     "0.026": 0.2552288814322571,
+     "0.05": 0.7066321129972486,
+     "0.079": 0.9770125382060602
+    },
+    "threshold": 0.05595255701886044
+   },
+   "val": {
+    "power": {
+     "0.026": 0.09808904327715928,
+     "0.05": 0.24938938729409882,
+     "0.079": 0.527126025057915
+    },
+    "threshold": 0.10913412049301112
+   }
+  }
+ },
+ "power_sd_x1_5": {
+  "G3-style draw on the whole TUNE-window pool": {
+   "E": 263,
+   "N": 3200,
+   "dev": {
+    "power": {
+     "0.026": 0.21233379703073074,
+     "0.05": 0.6079229809103649,
+     "0.079": 0.9417408249711648
+    },
+    "threshold": 0.06270688606930797
+   },
+   "m_eff": 15.4375,
+   "train_oof": {
+    "power": {
+     "0.026": 0.45092074801116555,
+     "0.05": 0.9420263512017757,
+     "0.079": 0.999853017691707
+    },
+    "threshold": 0.03966028677093057
+   },
+   "val": {
+    "power": {
+     "0.026": 0.19049465906636287,
+     "0.05": 0.5495157979468457,
+     "0.079": 0.9087982898883469
+    },
+    "threshold": 0.06720356959243093
+   }
+  },
+  "TUNE as drawn (<= 4 per event)": {
+   "E": 203,
+   "N": 604,
+   "dev": {
+    "power": {
+     "0.026": 0.11691930149996665,
+     "0.05": 0.3155137958997465,
+     "0.079": 0.6472606036097703
+    },
+    "threshold": 0.09466842769169008
+   },
+   "m_eff": 3.486754966887417,
+   "train_oof": {
+    "power": {
+     "0.026": 0.180586612562408,
+     "0.05": 0.521203692510439,
+     "0.079": 0.8889182392627843
+    },
+    "threshold": 0.06958251479233661
+   },
+   "val": {
+    "power": {
+     "0.026": 0.12558738742406061,
+     "0.05": 0.3454866947112009,
+     "0.079": 0.6945098648569132
+    },
+    "threshold": 0.08965477007896136
+   }
+  },
+  "TUNE-disjoint pool (the 38 events TRAIN took)": {
+   "E": 38,
+   "N": 1608,
+   "dev": {
+    "power": {
+     "0.026": 0.07230068868876938,
+     "0.05": 0.15954775437039398,
+     "0.079": 0.3309092559488198
+    },
+    "threshold": 0.14536386663738907
+   },
+   "m_eff": 51.09950248756219,
+   "train_oof": {
+    "power": {
+     "0.026": 0.13740086399005053,
+     "0.05": 0.38554870173354117,
+     "0.079": 0.7508269418990301
+    },
+    "threshold": 0.08392883552829065
+   },
+   "val": {
+    "power": {
+     "0.026": 0.06488626859034896,
+     "0.05": 0.13473953317862886,
+     "0.079": 0.2716081840972179
+    },
+    "threshold": 0.16370118073951673
+   }
+  }
+ },
+ "prediction_spread": {
+  "mean_abs_v11_minus_v12": 0.1192,
+  "note": "predictions only, no comparison with anything; percentiles 0,10,..,100",
+  "v11": [
+   0.0001,
+   0.0462,
+   0.093,
+   0.1547,
+   0.245,
+   0.3775,
+   0.519,
+   0.6743,
+   0.815,
+   0.95,
+   0.99
+  ],
+  "v12": [
+   0.0003,
+   0.1309,
+   0.1551,
+   0.1853,
+   0.2176,
+   0.2547,
+   0.316,
+   0.4349,
+   0.5783,
+   0.8507,
+   0.9769
+  ]
+ },
+ "seconds": 27,
+ "seed": 20261208,
+ "tune_events_by_stratum": {
+  "hidden-event": 82,
+  "isolated": 55,
+  "ladder": 91,
+  "siblings": 48
+ },
+ "tune_tasks_by_stratum": {
+  "hidden-event": 111,
+  "isolated": 153,
+  "ladder": 224,
+  "siblings": 116
+ },
+ "v12_frozen_wrapper": {
+  "of_tasks_with_a_spec": 604,
+  "ok": 604
+ },
+ "window": [
+  "2026-09-01",
+  "2026-11-23"
+ ],
+ "world_report": {
+  "categories": [
+   "business",
+   "climate and weather",
+   "commodities",
+   "companies",
+   "economics",
+   "elections",
+   "financials",
+   "health",
+   "politics",
+   "science and technology",
+   "transportation",
+   "world"
+  ],
+  "dropped": {
+   "no_price_before_seal": 0,
+   "not_core_series": 0,
+   "not_found": 0,
+   "opened_after_seal": 0,
+   "other_category": 0,
+   "sports": 0
+  },
+  "events": 6132,
+  "markets": 45488,
+  "price_rows": 2132125,
+  "selector": "window"
+ }
+}

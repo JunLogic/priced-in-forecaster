@@ -1,0 +1,217 @@
+{
+ "label": "MC spike frozen configuration: chosen on train only (event-grouped 5-fold CV, seed 0)",
+ "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+ "panel": {
+  "W_max_days": 56,
+  "logit_clip": 0.005
+ },
+ "grids": {
+  "M3": [
+   "1|uniform|logit",
+   "1|uniform|prob",
+   "1|softmax|logit",
+   "1|softmax|prob",
+   "3|uniform|logit",
+   "3|uniform|prob",
+   "3|softmax|logit",
+   "3|softmax|prob",
+   "5|uniform|logit",
+   "5|uniform|prob",
+   "5|softmax|logit",
+   "5|softmax|prob",
+   "10|uniform|logit",
+   "10|uniform|prob",
+   "10|softmax|logit",
+   "10|softmax|prob",
+   "25|uniform|logit",
+   "25|uniform|prob",
+   "25|softmax|logit",
+   "25|softmax|prob",
+   "50|uniform|logit",
+   "50|uniform|prob",
+   "50|softmax|logit",
+   "50|softmax|prob"
+  ],
+  "M3_tau": 0.05,
+  "M4": [
+   "14|0.05|2|0.03",
+   "14|0.05|2|0.3",
+   "14|0.05|2|3.0",
+   "14|0.05|2|30.0",
+   "14|0.05|4|0.03",
+   "14|0.05|4|0.3",
+   "14|0.05|4|3.0",
+   "14|0.05|4|30.0",
+   "14|0.05|8|0.03",
+   "14|0.05|8|0.3",
+   "14|0.05|8|3.0",
+   "14|0.05|8|30.0",
+   "14|0.2|2|0.03",
+   "14|0.2|2|0.3",
+   "14|0.2|2|3.0",
+   "14|0.2|2|30.0",
+   "14|0.2|4|0.03",
+   "14|0.2|4|0.3",
+   "14|0.2|4|3.0",
+   "14|0.2|4|30.0",
+   "14|0.2|8|0.03",
+   "14|0.2|8|0.3",
+   "14|0.2|8|3.0",
+   "14|0.2|8|30.0",
+   "56|0.05|2|0.03",
+   "56|0.05|2|0.3",
+   "56|0.05|2|3.0",
+   "56|0.05|2|30.0",
+   "56|0.05|4|0.03",
+   "56|0.05|4|0.3",
+   "56|0.05|4|3.0",
+   "56|0.05|4|30.0",
+   "56|0.05|8|0.03",
+   "56|0.05|8|0.3",
+   "56|0.05|8|3.0",
+   "56|0.05|8|30.0",
+   "56|0.2|2|0.03",
+   "56|0.2|2|0.3",
+   "56|0.2|2|3.0",
+   "56|0.2|2|30.0",
+   "56|0.2|4|0.03",
+   "56|0.2|4|0.3",
+   "56|0.2|4|3.0",
+   "56|0.2|4|30.0",
+   "56|0.2|8|0.03",
+   "56|0.2|8|0.3",
+   "56|0.2|8|3.0",
+   "56|0.2|8|30.0"
+  ],
+  "lambda": [
+   0.0,
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.35,
+   0.4,
+   0.45,
+   0.5,
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95,
+   1.0
+  ]
+ },
+ "M2_v12": {
+  "lambda": {
+   "ladder": 0.85,
+   "siblings": 0.5,
+   "isolated": 0.15,
+   "hidden-event": 0.15
+  },
+  "base": {
+   "ladder": 0.255,
+   "siblings": 0.249,
+   "isolated": 0.163,
+   "hidden-event": 0.255
+  }
+ },
+ "M2c_base": {
+  "ladder": 0.255,
+  "siblings": 0.249,
+  "isolated": 0.163,
+  "hidden-event": 0.255
+ },
+ "methods": {
+  "M3": {
+   "config": "50|uniform|prob"
+  },
+  "M3s": {
+   "config": "3|softmax|prob",
+   "lambda": {
+    "ladder": 0.5,
+    "siblings": 0.1,
+    "isolated": 0.15,
+    "hidden-event": 0.15
+   }
+  },
+  "M4": {
+   "config": "14|0.2|8|0.3"
+  },
+  "M4s": {
+   "config": "14|0.05|8|0.03",
+   "lambda": {
+    "ladder": 0.65,
+    "siblings": 0.1,
+    "isolated": 0.1,
+    "hidden-event": 0.2
+   }
+  }
+ },
+ "uses_stratum_label": {
+  "M0": false,
+  "M1": false,
+  "M2": true,
+  "M2c": true,
+  "M3": false,
+  "M3s": true,
+  "M4": false,
+  "M4s": true
+ },
+ "kill_rule": {
+  "named_groups": [
+   "overall",
+   "siblings+hidden-event"
+  ],
+  "threshold_x1.13_event_balanced": {
+   "M3": {
+    "overall": 0.022923933702149495,
+    "siblings+hidden-event": 0.03306716395319705
+   },
+   "M3s": {
+    "overall": 0.013432477699155173,
+    "siblings+hidden-event": 0.017957072572644662
+   },
+   "M4": {
+    "overall": 0.032587360459981736,
+    "siblings+hidden-event": 0.050329988119733854
+   },
+   "M4s": {
+    "overall": 0.012593653215768958,
+    "siblings+hidden-event": 0.018839890971291986
+   }
+  },
+  "holm_family": [
+   "M3|overall",
+   "M3|siblings+hidden-event",
+   "M3|ladder",
+   "M3|siblings",
+   "M3|isolated",
+   "M3|hidden-event",
+   "M3s|overall",
+   "M3s|siblings+hidden-event",
+   "M3s|ladder",
+   "M3s|siblings",
+   "M3s|isolated",
+   "M3s|hidden-event",
+   "M4|overall",
+   "M4|siblings+hidden-event",
+   "M4|ladder",
+   "M4|siblings",
+   "M4|isolated",
+   "M4|hidden-event",
+   "M4s|overall",
+   "M4s|siblings+hidden-event",
+   "M4s|ladder",
+   "M4s|siblings",
+   "M4s|isolated",
+   "M4s|hidden-event"
+  ],
+  "alpha": 0.05
+ }
+}

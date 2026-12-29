@@ -1,0 +1,91 @@
+{
+ "label": "TRAIN DATES ONLY (as-of 2025-07-01..2026-08-24, truth through 2026-08-31). Non-sports by splits.is_sports.",
+ "non_sports_markets_in_db_with_prices": 3274,
+ "non_sports_markets_first_priced_in_train_window": 2676,
+ "listing_day_cases_strict_not_same_batch": {
+  "count": 738,
+  "events": 162,
+  "distinct_event_listing_days": 454,
+  "cases_target_priced_for_>=5_more_days_and_closes_>7d_later": 638,
+  "definition": "as listing_day_cases, but the earlier priced sibling must have been first priced >= 1 day BEFORE the new market (drops markets listed in the same batch as their siblings)"
+ },
+ "listing_day_cases": {
+  "count": 2113,
+  "events": 264,
+  "note": "LOOSE: includes same-batch listings (a sibling priced seconds earlier)",
+  "cases_with_>=2_priced_siblings_already": 1804,
+  "cases_target_priced_for_>=5_more_days": 2015,
+  "cases_target_closes_>7d_after_listing": 2008,
+  "cases_both_conditions": 1970,
+  "top_events": [
+   [
+    "us-strikes-iran-by",
+    24
+   ],
+   [
+    "cl-hit-jun-2026",
+    24
+   ],
+   [
+    "what-price-will-wti-hit-in-july-2026",
+    24
+   ],
+   [
+    "what-price-will-ethereum-hit-in-august-2026",
+    24
+   ],
+   [
+    "gc-hit-jun-2026",
+    24
+   ],
+   [
+    "elon-musk-of-tweets-may-2026",
+    24
+   ],
+   [
+    "next-french-presidential-election",
+    24
+   ],
+   [
+    "iran-leader-end-of-2026",
+    24
+   ]
+  ],
+  "definition": "a non-sports market first priced on a train as-of date in an event that already had >=1 other priced, open market"
+ },
+ "train_tasks_target_age_days_at_asof": {
+  "min": 0.9993287037037037,
+  "p1": 0.9997685185185186,
+  "p5": 1.9998836805555555,
+  "median": 45.99967592592593,
+  "tasks_age_lt_1d": 200,
+  "tasks_age_lt_3d": 493,
+  "tasks_age_lt_14d": 1626,
+  "tasks_age_lt_14d_share": 0.271
+ },
+ "resolved_non_sports": {
+  "count_outcome_present_resolve_or_close_in_window": 1431,
+  "with_price_history": 1420,
+  "with_price_history_>=7d": 1230,
+  "distinct_events_with_price_history": 202,
+  "by_month_of_resolve_or_close": {
+   "2025-07": 3,
+   "2025-08": 2,
+   "2025-09": 2,
+   "2025-10": 6,
+   "2025-11": 54,
+   "2025-12": 11,
+   "2026-01": 58,
+   "2026-02": 74,
+   "2026-03": 18,
+   "2026-04": 99,
+   "2026-05": 92,
+   "2026-06": 508,
+   "2026-07": 310,
+   "2026-08": 194
+  },
+  "note": "outcome PRESENCE only (id query); no outcome value was read"
+ },
+ "pm_db_sha256_before": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5",
+ "pm_db_sha256_after": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5"
+}

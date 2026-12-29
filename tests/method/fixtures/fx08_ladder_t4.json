@@ -1,0 +1,84 @@
+{
+  "record_id": "fx08_ladder_t4",
+  "mode": "forecast",
+  "as_of": "2026-11-20T00:00:00Z",
+  "question": {
+    "question_id": "SYN-FX08_LADDER_T4",
+    "text": "Synthetic question fx08_ladder_t4?",
+    "resolution_criteria": "Resolves YES if the synthetic event happens by the deadline.",
+    "deadline": "2026-12-31",
+    "edge_cases": [
+      "If the event is postponed, resolves NO."
+    ],
+    "venue": "synthetic",
+    "market_ticker": "SYN-FX08_LADDER_T4",
+    "event_ticker": "SYN-EVENT",
+    "family_id": "SYN-FAM-LADDER",
+    "family_relation": {
+      "ladder": {
+        "ladder_id": "default",
+        "order_key": 4.0,
+        "monotone": "nonincreasing"
+      },
+      "exclusive": null,
+      "implies": []
+    }
+  },
+  "base_rate": {
+    "reference_class": "Synthetic reference class of similar past events.",
+    "p0": 0.3,
+    "n": 40,
+    "source": "https://data.example.org/reference-class",
+    "computation": "(k + 1) / (n + 2) with n = 40",
+    "source_published_at": "2026-10-01",
+    "tool": null
+  },
+  "decomposition": null,
+  "evidence": [],
+  "updates": {
+    "prior_source": "base_rate",
+    "prior": 0.3,
+    "logit_prior": -0.8472978603872037,
+    "sum_log_lr": 0.0,
+    "logit_q_raw": -0.8472978603872037,
+    "q_raw": 0.3
+  },
+  "calibration": {
+    "method": "identity",
+    "params": {},
+    "q": 0.3
+  },
+  "q": 0.3,
+  "coherence": [],
+  "log": {
+    "runner_id": "synthetic-runner",
+    "model": "synthetic-model",
+    "method_version": "method-v0.7",
+    "news_snapshot": null,
+    "tool_calls": [
+      {
+        "tool": "WebSearch",
+        "input": "synthetic query",
+        "at": null
+      }
+    ],
+    "retrieval_log": [
+      {
+        "url": "https://data.example.org/reference-class",
+        "retrieved_at": "2026-11-20T00:10:00Z"
+      }
+    ],
+    "market_price_seen": 0.25,
+    "anchor_price": null,
+    "anchor_as_of": null,
+    "transcript_path": null,
+    "started_at": "2026-11-20T00:00:05Z",
+    "finished_at": "2026-11-20T00:20:00Z"
+  },
+  "chain": {
+    "prev_hash": null,
+    "hash": null
+  },
+  "change_log": [],
+  "notes": "SYNTHETIC fixture"
+}

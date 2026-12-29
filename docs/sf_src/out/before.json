@@ -1,0 +1,255 @@
+{
+ "summary": {
+  "n": 30,
+  "valid_rate": 0.03333333333333333,
+  "mean_reward": -1.0,
+  "mean_reward_valid": -1.0,
+  "families": {
+   "null": 29,
+   "ladder": 1
+  },
+  "seconds": 232
+ },
+ "rows": [
+  {
+   "task": "masked:syn:P5-1:2026-05-25:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    {\n      \"id\": \"syn:P5-0\",\n      \"inputs\": [\"Will Pellucid\", \"Will Rendell\"],\n      \"target\": \"2026-07-09\"\n    },\n    {\n      \"id\": \"syn:P5-2\",\n      \"",
+   "error": "inputs must be a list of market ids"
+  },
+  {
+   "task": "masked:syn:L11-3:2026-05-19:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"model_spec\": {\n    \"family\": \"ladder\",\n    \"inputs\": [\n      \"syn:L11-0\",\n      \"syn:L11-1\",\n      \"syn:L11-2\"\n    ],\n    \"dimension\": \"logit\"\n  }\n}\n```",
+   "error": "family must be one of ['blend', 'copy', 'ensemble', 'ladder', 'linear', 'logic', 'nochange', 'partition', 'prior', 'ridg"
+  },
+  {
+   "task": "masked:syn:P4-2:2026-05-22:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    \"syn:P6-3\",\n    \"syn:P6-4\"\n  ],\n  \"dimension\": \"logit\"\n}\n```",
+   "error": "ladder.dimension must be auto|date|threshold"
+  },
+  {
+   "task": "masked:syn:P0-1:2026-05-25:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    {\n      \"id\": \"syn:P0-0\",\n      \"inputs\": [\"Will Arcadia win the Alpha party leadership race?\", \"Will Calder win the Alpha party leadership race?\"]\n  ",
+   "error": "response contained no JSON object"
+  },
+  {
+   "task": "masked:syn:L13-3:2026-05-20:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"model_spec\": {\n    \"family\": \"ladder\",\n    \"inputs\": [\n      \"syn:L13-0\",\n      \"syn:L13-1\",\n      \"syn:L13-2\"\n    ],\n    \"dimension\": \"logit\"\n  }\n}\n```",
+   "error": "family must be one of ['blend', 'copy', 'ensemble', 'ladder', 'linear', 'logic', 'nochange', 'partition', 'prior', 'ridg"
+  },
+  {
+   "task": "masked:syn:T4-1:2026-06-07:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    {\n      \"id\": \"T4-0\",\n      \"inputs\": [\"Zephyr index Epsilon\", \"2026-07-19\"],\n      \"dimension\": \"log\"\n    },\n    {\n      \"id\": \"syn:T4-0\",\n      \"inp",
+   "error": "inputs must be a list of market ids"
+  },
+  {
+   "task": "masked:syn:L9-3:2026-06-16:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"model_spec\": {\n    \"family\": \"ladder\",\n    \"inputs\": [\n      \"syn:L9-0\",\n      \"syn:L9-1\",\n      \"syn:L9-2\"\n    ],\n    \"dimension\": \"logit\"\n  }\n}\n```",
+   "error": "family must be one of ['blend', 'copy', 'ensemble', 'ladder', 'linear', 'logic', 'nochange', 'partition', 'prior', 'ridg"
+  },
+  {
+   "task": "masked:syn:L1-3:2026-05-27:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"model_spec\": {\n    \"family\": \"ladder\",\n    \"inputs\": [\n      \"syn:L1-0\",\n      \"syn:L1-1\",\n      \"syn:L1-2\"\n    ],\n    \"dimension\": \"logit\"\n  }\n}\n```",
+   "error": "family must be one of ['blend', 'copy', 'ensemble', 'ladder', 'linear', 'logic', 'nochange', 'partition', 'prior', 'ridg"
+  },
+  {
+   "task": "masked:syn:L8-1:2026-06-14:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"model_spec\": {\n    \"family\": \"ladder\",\n    \"inputs\": [\n      \"syn:L8-0\",\n      \"syn:L8-2\",\n      \"syn:L8-3\"\n    ],\n    \"dimension\": \"logit\"\n  }\n}\n```",
+   "error": "family must be one of ['blend', 'copy', 'ensemble', 'ladder', 'linear', 'logic', 'nochange', 'partition', 'prior', 'ridg"
+  },
+  {
+   "task": "masked:syn:I15:2026-06-15:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    \"syn:I5\",\n    \"syn:I3\",\n    \"syn:I7\",\n    \"syn:I11\",\n    \"syn:I19\",\n    \"syn:I1\",\n    \"syn:I2\",\n    \"syn:I6\",\n    \"syn:I16\",\n    \"syn:I0\"\n  ],\n  \"dime",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L14-1:2026-05-31:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"model_spec\": {\n    \"family\": \"ladder\",\n    \"inputs\": [\n      \"syn:L14-0\",\n      \"syn:L14-2\",\n      \"syn:L14-3\"\n    ],\n    \"dimension\": \"logit\"\n  }\n}\n```",
+   "error": "family must be one of ['blend', 'copy', 'ensemble', 'ladder', 'linear', 'logic', 'nochange', 'partition', 'prior', 'ridg"
+  },
+  {
+   "task": "masked:syn:T9-1:2026-05-19:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"model_spec\": {\n    \"family\": \"ladder\",\n    \"inputs\": [\n      \"syn:T9-0\",\n      \"syn:T9-2\",\n      \"syn:T9-3\",\n      \"syn:T9-4\"\n    ],\n    \"dimension\": \"logit\"\n  }\n}\n```",
+   "error": "family must be one of ['blend', 'copy', 'ensemble', 'ladder', 'linear', 'logic', 'nochange', 'partition', 'prior', 'ridg"
+  },
+  {
+   "task": "masked:syn:L4-3:2026-06-14:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"model_spec\": {\n    \"family\": \"ladder\",\n    \"inputs\": [\n      \"syn:L4-0\",\n      \"syn:L4-1\",\n      \"syn:L4-2\"\n    ],\n    \"dimension\": \"logit\"\n  }\n}\n```",
+   "error": "family must be one of ['blend', 'copy', 'ensemble', 'ladder', 'linear', 'logic', 'nochange', 'partition', 'prior', 'ridg"
+  },
+  {
+   "task": "masked:syn:P6-0:2026-05-29:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"model_spec\": {\n    \"family\": \"ladder\",\n    \"inputs\": [\n      \"syn:P6-1\",\n      \"syn:P6-2\",\n      \"syn:P6-3\",\n      \"syn:P6-4\"\n    ],\n    \"dimension\": \"logit\"\n  }\n}\n```",
+   "error": "family must be one of ['blend', 'copy', 'ensemble', 'ladder', 'linear', 'logic', 'nochange', 'partition', 'prior', 'ridg"
+  },
+  {
+   "task": "masked:syn:P3-0:2026-06-13:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    {\n      \"id\": \"syn:P3-1\",\n      \"inputs\": [\"Will Kestrel win the Delta party leadership race?\", \"Will Lumen win the Delta party leadership race?\"]\n   ",
+   "error": "inputs must be a list of market ids"
+  },
+  {
+   "task": "masked:syn:L19-3:2026-06-12:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"model_spec\": {\n    \"family\": \"ladder\",\n    \"inputs\": [\n      \"syn:L19-0\",\n      \"syn:L19-1\",\n      \"syn:L19-2\"\n    ],\n    \"dimension\": \"logit\"\n  }\n}\n```",
+   "error": "family must be one of ['blend', 'copy', 'ensemble', 'ladder', 'linear', 'logic', 'nochange', 'partition', 'prior', 'ridg"
+  },
+  {
+   "task": "masked:syn:T6-1:2026-06-07:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    {\n      \"id\": \"T6-0\",\n      \"inputs\": [\"Synthetic Market\", \"Will the Basalt gold Eta close above 95 on July 19, 2026?\"],\n      \"target\": \"Target\"\n    ",
+   "error": "response contained no JSON object"
+  },
+  {
+   "task": "masked:syn:P2-1:2026-05-23:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    \"syn:P1-4\",\n    \"syn:P6-3\",\n    \"syn:P6-4\"\n  ],\n  \"dimension\": \"logit\"\n}\n```",
+   "error": "ladder.dimension must be auto|date|threshold"
+  },
+  {
+   "task": "masked:syn:T2-4:2026-05-17:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    \"2026-05-17\"\n  ],\n  \"dimension\": \"date\"\n}\n```",
+   "error": "inputs uses ids not in the market list: ['2026-05-17']"
+  },
+  {
+   "task": "masked:syn:T4-4:2026-06-14:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    {\n      \"id\": \"T4-0\",\n      \"inputs\": [\"Zephyr index Epsilon\", \"2026-07-19\"],\n      \"dimension\": \"log\"\n    },\n    {\n      \"id\": \"T4-1\",\n      \"inputs\"",
+   "error": "response contained no JSON object"
+  },
+  {
+   "task": "masked:syn:T0-2:2026-05-28:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    {\n      \"id\": \"T0-0\",\n      \"inputs\": [\"Zephyr index Alpha\", \"Will the Zephyr index Alpha close above 100 on July 19, 2026?\"],\n      \"target\": \"2026-0",
+   "error": "response contained no JSON object"
+  },
+  {
+   "task": "masked:syn:P3-0:2026-06-10:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    \"syn:P3-1\",\n    \"syn:P3-2\",\n    \"syn:P2-3\",\n    \"syn:P6-4\",\n    \"syn:P6-3\",\n    \"syn:P1-0\",\n    \"syn:P1-3\",\n    \"syn:P1-4\",\n    \"syn:P4-4\",\n    \"syn:P",
+   "error": "ladder.dimension must be auto|date|threshold"
+  },
+  {
+   "task": "masked:syn:I16:2026-05-21:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    \"syn:I6\",\n    \"syn:I0\",\n    \"syn:I4\",\n    \"syn:I12\",\n    \"syn:I8\",\n    \"syn:I1\",\n    \"syn:I2\",\n    \"syn:I3\",\n    \"syn:I7\",\n    \"syn:I15\"\n  ],\n  \"dimen",
+   "error": "ladder.dimension must be auto|date|threshold"
+  },
+  {
+   "task": "masked:syn:L7-3:2026-06-04:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    {\n      \"id\": \"syn:L3-3\",\n      \"inputs\": [\"Will Dravia\", \"Will Elmont\"],\n      \"dimension\": \"auto\"\n    },\n    {\n      \"id\": \"syn:L4-3\",\n      \"inputs",
+   "error": "inputs must be a list of market ids"
+  },
+  {
+   "task": "masked:syn:L4-1:2026-06-12:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    {\n      \"id\": \"syn:L12-1\",\n      \"inputs\": [\"syn:L12-1\"],\n      \"dimension\": \"date\"\n    }\n  ],\n  \"weight\": 0.5,\n  \"target\": {\n    \"id\": \"syn:L12-1\",\n ",
+   "error": "inputs must be a list of market ids"
+  },
+  {
+   "task": "masked:syn:L0-3:2026-05-30:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"model_spec\": {\n    \"family\": \"ladder\",\n    \"inputs\": [\n      \"syn:L0-0\",\n      \"syn:L0-1\",\n      \"syn:L0-2\"\n    ],\n    \"dimension\": \"logit\"\n  }\n}\n```",
+   "error": "family must be one of ['blend', 'copy', 'ensemble', 'ladder', 'linear', 'logic', 'nochange', 'partition', 'prior', 'ridg"
+  },
+  {
+   "task": "masked:syn:T6-1:2026-06-01:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    \"syn:T6-0\",\n    \"syn:T6-2\",\n    \"syn:T6-3\",\n    \"syn:T6-4\"\n  ],\n  \"dimension\": \"logit\"\n}\n```",
+   "error": "ladder.dimension must be auto|date|threshold"
+  },
+  {
+   "task": "masked:syn:T6-2:2026-06-09:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    \"syn:T6-0\",\n    \"syn:T6-1\",\n    \"syn:T6-3\",\n    \"syn:T6-4\"\n  ],\n  \"dimension\": \"logit\"\n}\n```",
+   "error": "ladder.dimension must be auto|date|threshold"
+  },
+  {
+   "task": "masked:syn:P7-1:2026-06-01:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    {\n      \"id\": \"syn:P7-0\",\n      \"inputs\": [\"Will Borealis win the Theta party leadership race?\", \"Will Dravia win the Theta party leadership race?\"]\n ",
+   "error": "response contained no JSON object"
+  },
+  {
+   "task": "masked:syn:T6-1:2026-05-23:h7",
+   "valid": false,
+   "reward": -1.0,
+   "family": null,
+   "text": "```json\n{\n  \"family\": \"ladder\",\n  \"inputs\": [\n    \"syn:T6-0\",\n    \"syn:T6-2\",\n    \"syn:T6-3\",\n    \"syn:T6-4\"\n  ],\n  \"dimension\": \"logit\"\n}\n```",
+   "error": "ladder.dimension must be auto|date|threshold"
+  }
+ ]
+}

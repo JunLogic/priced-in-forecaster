@@ -1,0 +1,9 @@
+{
+ "KXTARIFFRATEPRC-26JUL01": ["Will the US tariff on goods from China be below 10% on 1 July?", "The general rate that is really collected, for all goods. A threat or an announcement does not count.", "China tariff below 10%"],
+ "KXTARIFFRATEEU-26JUL01": ["Will the US tariff on goods from the EU be between 10% and 20% on 1 July?", "The general rate that is really collected, for all goods. Special rates for cars or steel do not decide it.", "EU tariff 10% to 20%"],
+ "KXGABBARDOUT-26": ["Will Tulsi Gabbard leave as head of US intelligence before July?", "She must really have left the office by then. An announcement alone does not count.", "Gabbard leaves before July"],
+ "KXVIRGINIAREDISTRICTING-26": ["Will Virginia's voters let the state redraw its map for Congress?", "A referendum on 21 April 2026 about who draws the districts from which Virginia elects its members of Congress.", "Virginia's new map"],
+ "KXLOSEPRIMARYHOUSED-26NOV03": ["Will 7 or more House Democrats lose their own party's primary?", "A primary is the vote inside a party about who may stand in November. Sitting members rarely lose it.", "7 House Democrats lose primaries"],
+ "KXTXSENCOMBO-26NOV": ["Will Texas's Senate race be James Talarico against Ken Paxton?", "Both have to win their party's nomination: Talarico among the Democrats and Paxton among the Republicans.", "Talarico against Paxton"],
+ "KXCABILLIONAIRETAX-26NOV03": ["Will Californians get to vote on a one-time tax on billionaires?", "The question is only whether the vote takes place by 4 November 2026, and not whether the tax passes.", "California's billionaire tax vote"]
+}

@@ -1,0 +1,254 @@
+{
+ "summary": {
+  "n": 30,
+  "valid_rate": 1.0,
+  "mean_reward": -0.6757002080434212,
+  "mean_reward_valid": -0.6757002080434212,
+  "families": {
+   "ladder": 30
+  },
+  "seconds": 169
+ },
+ "rows": [
+  {
+   "task": "masked:syn:P5-1:2026-05-25:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:P5-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L11-3:2026-05-19:h7",
+   "valid": true,
+   "reward": 0.00338952472199927,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:L11-0\", \"syn:L11-1\", \"syn:L11-2\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"direction\": \"auto\"}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:P4-2:2026-05-22:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:P6-3\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:P0-1:2026-05-25:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:P0-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L13-3:2026-05-20:h7",
+   "valid": true,
+   "reward": 0.045096051765744286,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:L13-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.99}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:T4-1:2026-06-07:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:T4-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L9-3:2026-06-16:h7",
+   "valid": true,
+   "reward": -0.0012604625569660917,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:L9-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"direction\": \"auto\"}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L1-3:2026-05-27:h7",
+   "valid": true,
+   "reward": -0.07499880884026804,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:L1-0\", \"syn:L1-1\", \"syn:L1-2\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L8-1:2026-06-14:h7",
+   "valid": true,
+   "reward": -0.3406301649378573,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:L8-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.99}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:I15:2026-06-15:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:I5\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"direction\": \"auto\"}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L14-1:2026-05-31:h7",
+   "valid": true,
+   "reward": -0.10615211813492947,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:L14-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.99}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:T9-1:2026-05-19:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:T9-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L4-3:2026-06-14:h7",
+   "valid": true,
+   "reward": -0.23807145775442812,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:L4-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.99}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:P6-0:2026-05-29:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:P6-1\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.95}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:P3-0:2026-06-13:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:P3-1\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L19-3:2026-06-12:h7",
+   "valid": true,
+   "reward": -0.0005996235632203212,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:L19-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"direction\": \"auto\"}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:T6-1:2026-06-07:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:T6-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.998}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:P2-1:2026-05-23:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:P1-4\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:T2-4:2026-05-17:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:T2-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.998}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:T4-4:2026-06-14:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:T4-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:T0-2:2026-05-28:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:T0-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.99}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:P3-0:2026-06-10:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:P3-1\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:I16:2026-05-21:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:I6\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"direction\": \"auto\"}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L7-3:2026-06-04:h7",
+   "valid": true,
+   "reward": -0.14520486680806205,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:L3-3\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L4-1:2026-06-12:h7",
+   "valid": true,
+   "reward": -0.32137955670314916,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:L12-1\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.99}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:L0-3:2026-05-30:h7",
+   "valid": true,
+   "reward": -0.09119475849149805,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:L0-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.99}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:T6-1:2026-06-01:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:T6-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.998}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:T6-2:2026-06-09:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:T6-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.998}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:P7-1:2026-06-01:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:P7-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.9999999999999999}",
+   "error": ""
+  },
+  {
+   "task": "masked:syn:T6-1:2026-05-23:h7",
+   "valid": true,
+   "reward": -1.0,
+   "family": "ladder",
+   "text": "{\"family\": \"ladder\", \"inputs\": [\"syn:T6-0\"], \"dimension\": \"date\", \"extrapolation\": \"damped\", \"shrink\": 0.998}",
+   "error": ""
+  }
+ ]
+}

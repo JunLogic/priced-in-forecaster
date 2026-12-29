@@ -1,0 +1,20 @@
+{
+ "rule": "implied.distill.d74",
+ "contexts_tune_sha256": "6ECDC4C4F31F5DC5625BEFA7E02DEFA192578F566ADE083D1142CCAB6BB3FD08",
+ "excluded": {
+  "masked:kalshi:KXFEDCOMBO-26DEC-0-T0:2026-11-13:h7": "fed",
+  "masked:kalshi:KXFEDCOMBO-26DEC-25H-T0:2026-11-20:h7": "fed",
+  "masked:kalshi:KXFEDHIKE-2-26DEC31:2026-10-04:h7": "fed",
+  "masked:kalshi:KXFEDHIKE-2-26DEC31:2026-10-29:h7": "fed",
+  "masked:kalshi:KXFEDHIKE-2-27JUN30:2026-10-21:h7": "fed",
+  "masked:kalshi:KXFEDHIKE-2-27JUN30:2026-11-05:h7": "fed",
+  "masked:kalshi:KXHOUSESEATSD-29-235:2026-11-15:h7": "count",
+  "masked:kalshi:KXHOUSESEATSD-29-235:2026-11-23:h7": "count",
+  "masked:kalshi:KXMEGATSUNAMICOMBO-27FEB-240H54S:2026-11-04:h7": "count",
+  "masked:kalshi:KXRATEHIKE-2026-1:2026-10-07:h7": "fed",
+  "masked:kalshi:KXRATEHIKE-2026-2:2026-11-08:h7": "fed",
+  "masked:kalshi:KXRATEHIKE-2026-2:2026-11-18:h7": "fed",
+  "masked:kalshi:KXRATEHIKE-2026-3:2026-10-24:h7": "fed",
+  "masked:kalshi:KXSENATESEATSR-29-55:2026-11-21:h7": "count"
+ }
+}

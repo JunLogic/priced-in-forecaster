@@ -1,0 +1,42 @@
+split,group,category,series_sampled,series_est,events_sampled,events_est,recurring_events_est,multi_mkt_events_est,multi_me_events_est,markets_est,markets_settled_le_nov30_est,markets_open_or_sealed_est,markets_with_volume_est,indep_cap_week_sampled,indep_cap_week_est,indep_cap_month_sampled,indep_cap_month_est
+train,crypto,Crypto,5,62,14,172,0,0,0,0,0,0,0,14,172,14,172
+train,nonsports,Climate and Weather,10,139,980,14711,14612,62,0,504,480,25,480,155,2308,42,610
+train,nonsports,Commodities,5,67,10,138,60,78,0,884,793,91,780,10,138,8,108
+train,nonsports,Companies,4,49,4,49,0,24,0,245,208,37,159,4,49,4,49
+train,nonsports,Culture,1,1,1,1,0,0,0,1,1,0,1,1,1,1,1
+train,nonsports,Economics,36,451,106,1409,511,785,212,7069,5411,1658,4887,79,1003,74,928
+train,nonsports,Education,1,1,1,1,0,0,0,1,1,0,1,1,1,1,1
+train,nonsports,Elections,121,1515,179,2241,250,2116,1878,10703,9026,1678,8901,160,2003,160,2003
+train,nonsports,Entertainment,119,1501,547,7393,5692,3040,901,45649,42359,3290,38518,307,4121,185,2393
+train,nonsports,Financials,60,761,103,1350,346,879,38,9642,6943,2699,6428,99,1290,85,1080
+train,nonsports,Mentions,27,336,118,1467,510,1467,0,19649,19649,0,19599,103,1281,89,1107
+train,nonsports,Politics,88,1102,139,1790,316,874,237,8718,7007,1711,6682,139,1790,123,1549
+train,nonsports,Science and Technology,18,226,31,390,0,277,151,2378,2000,377,1598,31,390,31,390
+train,nonsports,Social,2,24,2,24,0,0,0,24,24,0,24,2,24,2,24
+train,sports,Sports,10,1091,402,43868,42668,0,0,0,0,0,0,45,4911,22,2401
+val,crypto,Crypto,3,26,197,1404,1392,0,0,0,0,0,0,5,41,3,26
+val,nonsports,Business,1,1,1,1,0,0,0,1,0,1,0,1,1,1,1
+val,nonsports,Climate and Weather,11,154,239,3582,3533,25,0,332,308,25,295,29,425,11,154
+val,nonsports,Commodities,3,39,3,39,0,39,0,260,169,91,169,3,39,3,39
+val,nonsports,Companies,1,12,1,12,0,12,0,49,12,37,12,1,12,1,12
+val,nonsports,Economics,26,324,39,486,0,399,100,3553,1858,1696,1621,39,486,39,486
+val,nonsports,Elections,65,814,67,839,0,801,689,4194,2191,2003,2191,67,839,67,839
+val,nonsports,Entertainment,29,365,92,1158,821,1001,338,15400,12035,3365,11021,38,483,31,390
+val,nonsports,Financials,48,610,69,916,301,552,13,6867,3616,3252,3314,59,766,52,660
+val,nonsports,Mentions,8,99,10,124,37,124,0,1828,1828,0,1816,10,124,8,99
+val,nonsports,Politics,50,627,52,657,45,362,50,3210,1349,1861,1324,52,657,50,627
+val,nonsports,Science and Technology,14,176,26,327,0,277,113,3334,2931,403,2592,26,327,26,327
+val,sports,Sports,9,982,1216,132696,132696,0,0,0,0,0,0,22,2401,9,982
+dev,crypto,Crypto,3,26,1083,7695,7682,0,0,0,0,0,0,9,69,3,26
+dev,nonsports,Business,1,1,1,1,0,0,0,1,0,1,0,1,1,1,1
+dev,nonsports,Climate and Weather,16,216,670,10048,9937,86,0,590,258,332,246,34,487,16,216
+dev,nonsports,Commodities,3,39,3,39,0,39,0,364,273,91,143,3,39,3,39
+dev,nonsports,Companies,2,24,2,24,0,12,0,61,12,49,12,2,24,2,24
+dev,nonsports,Economics,32,404,91,1253,692,474,100,3790,1534,2257,1371,53,681,47,591
+dev,nonsports,Elections,71,889,73,914,0,851,764,4619,1728,2892,1715,73,914,73,914
+dev,nonsports,Entertainment,35,440,127,1596,1196,1351,838,16726,11572,5154,9895,44,558,37,465
+dev,nonsports,Financials,55,705,910,13532,12778,690,13,7219,2925,4294,2812,81,1069,66,843
+dev,nonsports,Mentions,15,187,19,236,0,236,0,3308,2326,982,2326,19,236,19,236
+dev,nonsports,Politics,55,690,58,735,60,375,62,3035,924,2111,899,58,735,55,690
+dev,nonsports,Science and Technology,15,189,37,465,0,415,138,3711,3309,403,2327,37,465,37,465
+dev,sports,Sports,7,764,1262,137716,137716,0,0,0,0,0,0,24,2619,7,764

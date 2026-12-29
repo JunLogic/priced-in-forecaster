@@ -1,0 +1,79 @@
+[
+ {
+  "batch": "m5-frontier",
+  "n": 26,
+  "old_pass": 17,
+  "new_pass_comparable": 13,
+  "new_failed_checks": {
+   "base_rate_provenance": 12,
+   "research_step": 1
+  },
+  "would_fail_d88_2": 20,
+  "new_pass_incl_d88_2": 5,
+  "snippet_only": {
+   "n_records": 9,
+   "rate": 0.47368421052631576,
+   "n_items": 12,
+   "item_rate": 0.23529411764705882,
+   "definition": "records (of those with enabled evidence) citing >= 1 page seen only as a search snippet; item_rate = share of enabled evidence items"
+  },
+  "n_status": 26,
+  "no_tool_call_rate": 0.0,
+  "unretrieved_source_rate": 0.0,
+  "old_checker": "method-v0.3",
+  "new_checker": "method-v0.4"
+ },
+ {
+  "batch": "m5-local-smoke10",
+  "n": 10,
+  "old_pass": 0,
+  "new_pass_comparable": 0,
+  "new_failed_checks": {
+   "base_rate_provenance": 10,
+   "large_update_sources": 1,
+   "sources_retrieved": 2
+  },
+  "would_fail_d88_2": 10,
+  "new_pass_incl_d88_2": 0,
+  "snippet_only": {
+   "n_records": 0,
+   "rate": 0.0,
+   "n_items": 0,
+   "item_rate": 0.0,
+   "definition": "records (of those with enabled evidence) citing >= 1 page seen only as a search snippet; item_rate = share of enabled evidence items"
+  },
+  "n_status": 10,
+  "no_tool_call_rate": 1.0,
+  "unretrieved_source_rate": 0.2,
+  "old_checker": "method-v0.3",
+  "new_checker": "method-v0.4"
+ },
+ {
+  "batch": "m5-local-tools10b",
+  "n": 10,
+  "old_pass": 1,
+  "new_pass_comparable": 1,
+  "new_failed_checks": {
+   "arithmetic": 2,
+   "base_rate_provenance": 6,
+   "coherence_declared": 1,
+   "large_update_sources": 2,
+   "source_dates": 1,
+   "sources_retrieved": 6
+  },
+  "would_fail_d88_2": 10,
+  "new_pass_incl_d88_2": 0,
+  "snippet_only": {
+   "n_records": 0,
+   "rate": 0.0,
+   "n_items": 0,
+   "item_rate": 0.0,
+   "definition": "records (of those with enabled evidence) citing >= 1 page seen only as a search snippet; item_rate = share of enabled evidence items"
+  },
+  "n_status": 10,
+  "no_tool_call_rate": 0.0,
+  "unretrieved_source_rate": 0.3,
+  "old_checker": "method-v0.3",
+  "new_checker": "method-v0.4"
+ }
+]

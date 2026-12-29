@@ -1,0 +1,38 @@
+{
+  "question": "What is the probability that Saudi Aramco reports a net loss in Q1 2027?",
+  "operationalised": {
+    "statement": "Saudi Aramco reports negative net income for the quarter ending 31 March 2027 in its interim results.",
+    "resolution_source": "Saudi Aramco interim financial statements",
+    "deadline": "2027-05-31",
+    "kind": "probability",
+    "refuse": false,
+    "refusal_reason": null
+  },
+  "atoms": [
+    {"symbol": "LOSS", "market_id": null, "meaning": "target", "measure": "P"},
+    {"symbol": "OIL", "market_id": "demo:brent-below-50", "meaning": "Brent below $50 at quarter end", "measure": "P"},
+    {"symbol": "HORMUZ", "market_id": "demo:hormuz-closure-q1", "meaning": "Strait of Hormuz closed >= 72h", "measure": "P"},
+    {"symbol": "STRIKE", "market_id": "demo:refinery-strike", "meaning": "Major Saudi facility struck", "measure": "P"}
+  ],
+  "constraints": [],
+  "target_formula": null,
+  "structural": {
+    "target": "LOSS",
+    "baseline": -6.2,
+    "baseline_sd": 0.8,
+    "drivers": [
+      {"symbol": "OIL", "effect": 2.5, "effect_sd": 0.8, "rationale": "$50 Brent compresses margins but is above a plausible loss breakeven"},
+      {"symbol": "HORMUZ", "effect": 3.5, "effect_sd": 1.0, "rationale": "export volumes collapse despite higher prices"},
+      {"symbol": "STRIKE", "effect": 2.0, "effect_sd": 1.0, "rationale": "impairments and lost output"}
+    ],
+    "interactions": [],
+    "dependence": [
+      {"a": "HORMUZ", "b": "STRIKE", "rho": 0.5},
+      {"a": "OIL", "b": "HORMUZ", "rho": -0.4}
+    ]
+  },
+  "caveats": [
+    "Brent market is a quarter-end level, the loss depends on the quarterly average",
+    "Accounting items (impairments) dominate the baseline and are not priced by any market"
+  ]
+}

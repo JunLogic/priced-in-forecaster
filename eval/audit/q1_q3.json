@@ -1,0 +1,769 @@
+{
+ "label": "TRAIN ONLY (6,000 tasks). DESCRIPTIVE.",
+ "q1": {
+  "tasks": 6000,
+  "events": 314,
+  "tasks_per_event": {
+   "min": 1,
+   "p25": 10.0,
+   "median": 16.0,
+   "mean": 19.10828025477707,
+   "p75": 24.0,
+   "p90": 35.0,
+   "max": 111,
+   "m_eff": 29.263
+  },
+  "top10_events": [
+   {
+    "event": "ipos-before-2027",
+    "tasks": 111,
+    "share": 0.0185
+   },
+   {
+    "event": "who-will-announce-presidential-run-before-2027",
+    "tasks": 92,
+    "share": 0.015333333333333332
+   },
+   {
+    "event": "what-price-will-ethereum-hit-before-2027",
+    "tasks": 74,
+    "share": 0.012333333333333333
+   },
+   {
+    "event": "who-will-attend-a-round-of-us-iran-peace-talks-by-december-31-20260812153824803",
+    "tasks": 72,
+    "share": 0.012
+   },
+   {
+    "event": "which-companies-will-be-acquired-before-2027",
+    "tasks": 64,
+    "share": 0.010666666666666666
+   },
+   {
+    "event": "what-price-will-bitcoin-hit-before-2027",
+    "tasks": 63,
+    "share": 0.0105
+   },
+   {
+    "event": "what-price-will-solana-hit-before-2027",
+    "tasks": 57,
+    "share": 0.0095
+   },
+   {
+    "event": "who-will-trump-meet-with-in-2026",
+    "tasks": 57,
+    "share": 0.0095
+   },
+   {
+    "event": "will-openais-valuation-hit-by-december-31",
+    "tasks": 55,
+    "share": 0.009166666666666667
+   },
+   {
+    "event": "what-price-will-hyperliquid-hit-before-2027",
+    "tasks": 52,
+    "share": 0.008666666666666666
+   }
+  ],
+  "top10_share": 0.11616666666666667,
+  "events_with_ge_20_tasks_share_of_tasks": 0.6325,
+  "target_markets": {
+   "distinct": 1630,
+   "tasks_per_market_mean": 3.6809815950920246,
+   "max": 23,
+   "share_tasks_on_markets_with_ge2_tasks": 0.9411666666666667
+  },
+  "effective_sample_size": {
+   "metric": "per-task KL of v1.2 (mean-KL estimate)",
+   "overall": {
+    "n": 6000,
+    "events": 314,
+    "design_effect": 4.778574626017313,
+    "n_eff": 1255.604541013662,
+    "rho_boot": 0.1336933314233207,
+    "m_eff": 29.263,
+    "halfwidth_clustered": 0.010733442075941652,
+    "halfwidth_iid": 0.004910094272920773
+   },
+   "ladder": {
+    "n": 1500,
+    "events": 151,
+    "design_effect": 1.991362938176002,
+    "n_eff": 753.2529461324272,
+    "rho_boot": 0.06101445951354025,
+    "m_eff": 17.248,
+    "halfwidth_clustered": 0.01487105259010289,
+    "halfwidth_iid": 0.010538201524352562
+   },
+   "siblings": {
+    "n": 1500,
+    "events": 116,
+    "design_effect": 5.285365319068501,
+    "n_eff": 283.8025206296169,
+    "rho_boot": 0.17294575921768057,
+    "m_eff": 25.778666666666666,
+    "halfwidth_clustered": 0.02530153609193231,
+    "halfwidth_iid": 0.011005489993805774
+   },
+   "isolated": {
+    "n": 1500,
+    "events": 147,
+    "design_effect": 5.103380032139753,
+    "n_eff": 293.9228492789861,
+    "rho_boot": 0.30359426103431136,
+    "m_eff": 14.516,
+    "halfwidth_clustered": 0.01412702011604607,
+    "halfwidth_iid": 0.00625347774421562
+   },
+   "hidden-event": {
+    "n": 1500,
+    "events": 230,
+    "design_effect": 2.516719823112002,
+    "n_eff": 596.0139011998577,
+    "rho_boot": 0.1525465827187879,
+    "m_eff": 10.942666666666666,
+    "halfwidth_clustered": 0.017667698971231202,
+    "halfwidth_iid": 0.011136854763683368
+   },
+   "v1.1_overall": {
+    "n": 6000,
+    "events": 314,
+    "design_effect": 3.739796526546642,
+    "n_eff": 1604.3653598289338,
+    "rho_boot": 0.09693933858920291,
+    "m_eff": 29.263,
+    "halfwidth_clustered": 0.021739605673591206,
+    "halfwidth_iid": 0.01124158828075085
+   },
+   "y_overall": {
+    "n": 6000,
+    "events": 314,
+    "design_effect": 9.949948901219486,
+    "n_eff": 603.0181722103747,
+    "rho_boot": 0.3166666277896715,
+    "m_eff": 29.263,
+    "halfwidth_clustered": 0.017290962522230613,
+    "halfwidth_iid": 0.0054816177083333445
+   }
+  },
+  "near_duplicates": {
+   "overall": {
+    "n": 6000,
+    "same_target_other_task_within_7d": 0.49183333333333334,
+    "identical_context_market_set_as_another_task": 0.401,
+    "same_target_and_identical_context_within_7d": 0.24066666666666667,
+    "same_event_other_task_within_7d": 0.803
+   },
+   "ladder": {
+    "n": 1500,
+    "same_target_other_task_within_7d": 0.49866666666666665,
+    "identical_context_market_set_as_another_task": 0.27466666666666667,
+    "same_target_and_identical_context_within_7d": 0.19866666666666666,
+    "same_event_other_task_within_7d": 0.8546666666666667
+   },
+   "siblings": {
+    "n": 1500,
+    "same_target_other_task_within_7d": 0.354,
+    "identical_context_market_set_as_another_task": 0.374,
+    "same_target_and_identical_context_within_7d": 0.204,
+    "same_event_other_task_within_7d": 0.8306666666666667
+   },
+   "isolated": {
+    "n": 1500,
+    "same_target_other_task_within_7d": 0.6866666666666666,
+    "identical_context_market_set_as_another_task": 0.5406666666666666,
+    "same_target_and_identical_context_within_7d": 0.43733333333333335,
+    "same_event_other_task_within_7d": 0.6893333333333334
+   },
+   "hidden-event": {
+    "n": 1500,
+    "same_target_other_task_within_7d": 0.428,
+    "identical_context_market_set_as_another_task": 0.4146666666666667,
+    "same_target_and_identical_context_within_7d": 0.12266666666666666,
+    "same_event_other_task_within_7d": 0.8373333333333334
+   },
+   "note": "same_target: another task with the same target market and |as_of diff| <= 7 d. identical_context: the k=20 visible market-id set equals that of another train task (any date). same_event: another task of the same event within 7 d."
+  }
+ },
+ "q1_mix": {
+  "method": "theme = manual map of the Polymarket event tag (task meta 'category'; THEME in q1_q3.py); template = the ladder-key title template (title with its date phrase and numbers replaced); sports = the registered splits.is_sports tag filter on the target market, plus a keyword scan of target titles",
+  "themes_tasks": {
+   "politics": {
+    "tasks": 1930,
+    "share": 0.32166666666666666
+   },
+   "geopolitics": {
+    "tasks": 1292,
+    "share": 0.21533333333333332
+   },
+   "crypto": {
+    "tasks": 1238,
+    "share": 0.20633333333333334
+   },
+   "finance/macro": {
+    "tasks": 714,
+    "share": 0.119
+   },
+   "tech/business": {
+    "tasks": 418,
+    "share": 0.06966666666666667
+   },
+   "culture/science/other": {
+    "tasks": 408,
+    "share": 0.068
+   }
+  },
+  "themes_events": {
+   "politics": {
+    "events": 112,
+    "share": 0.35668789808917195
+   },
+   "geopolitics": {
+    "events": 77,
+    "share": 0.24522292993630573
+   },
+   "crypto": {
+    "events": 53,
+    "share": 0.16878980891719744
+   },
+   "finance/macro": {
+    "events": 30,
+    "share": 0.09554140127388536
+   },
+   "culture/science/other": {
+    "events": 24,
+    "share": 0.07643312101910828
+   },
+   "tech/business": {
+    "events": 18,
+    "share": 0.05732484076433121
+   }
+  },
+  "distinct_title_templates": 775,
+  "top10_title_templates": [
+   {
+    "template": "Will WTI Crude Oil (WTI) hit (HIGH) <X><MONTH>?",
+    "tasks": 80,
+    "share": 0.013333333333333334
+   },
+   {
+    "template": "Strait of Hormuz traffic returns to normal <DATE>?",
+    "tasks": 75,
+    "share": 0.0125
+   },
+   {
+    "template": "Will Ethereum dip to <X><MONTH>?",
+    "tasks": 71,
+    "share": 0.011833333333333333
+   },
+   {
+    "template": "Will Ethereum reach <X><MONTH>?",
+    "tasks": 58,
+    "share": 0.009666666666666667
+   },
+   {
+    "template": "Will Gold (GC) hit (HIGH) <X><DATE>?",
+    "tasks": 58,
+    "share": 0.009666666666666667
+   },
+   {
+    "template": "Will Bitcoin dip to <X><MONTH>?",
+    "tasks": 57,
+    "share": 0.0095
+   },
+   {
+    "template": "Will Ethereum reach <X><DATE>?",
+    "tasks": 47,
+    "share": 0.007833333333333333
+   },
+   {
+    "template": "Mojtaba Khamenei seen in public <DATE>?",
+    "tasks": 40,
+    "share": 0.006666666666666667
+   },
+   {
+    "template": "Will Bitcoin reach <X><MONTH>?",
+    "tasks": 40,
+    "share": 0.006666666666666667
+   },
+   {
+    "template": "Will Hamas agree to disarm <DATE>?",
+    "tasks": 39,
+    "share": 0.0065
+   }
+  ],
+  "top10_templates_share_of_tasks": 0.09416666666666666,
+  "sports": {
+   "is_sports_target_tasks": 0,
+   "is_sports_events": 0,
+   "sports_share_of_tasks": 0.0,
+   "sports_share_of_events": 0.0,
+   "keyword_scan_title_matches_tasks": 0,
+   "keyword_scan_examples": []
+  }
+ },
+ "q2": {
+  "rows": 2486,
+  "distinct_tasks": 2486,
+  "valid": 2486,
+  "tasks_in_train": 2486,
+  "by_source": {
+   "heuristic": 1928,
+   "copy-nearest": 497,
+   "llm:qwen3:8b": 61
+  },
+  "by_stratum": {
+   "ladder": 1253,
+   "hidden-event": 183,
+   "siblings": 859,
+   "isolated": 191
+  },
+  "families": {
+   "all": {
+    "n": 2486,
+    "family_share": {
+     "ladder": 0.5205148833467418,
+     "partition": 0.27916331456154464,
+     "copy": 0.1999195494770716,
+     "linear": 0.00040225261464199515
+    },
+    "copy_one_market_share": 0.1999195494770716,
+    "any_single_input_spec_share": 0.32099758648431215,
+    "family_counts": {
+     "ladder": 1294,
+     "partition": 694,
+     "copy": 497,
+     "linear": 1
+    },
+    "by_source": {
+     "copy-nearest": {
+      "n": 497,
+      "copy_share": 1.0
+     },
+     "heuristic": {
+      "n": 1928,
+      "copy_share": 0.0
+     },
+     "llm:qwen3:8b": {
+      "n": 61,
+      "copy_share": 0.0
+     }
+    }
+   },
+   "ladder": {
+    "n": 1253,
+    "family_share": {
+     "ladder": 1.0
+    },
+    "copy_one_market_share": 0.0,
+    "any_single_input_spec_share": 0.17238627294493217,
+    "family_counts": {
+     "ladder": 1253
+    },
+    "by_source": {
+     "heuristic": {
+      "n": 1235,
+      "copy_share": 0.0
+     },
+     "llm:qwen3:8b": {
+      "n": 18,
+      "copy_share": 0.0
+     }
+    }
+   },
+   "siblings": {
+    "n": 859,
+    "family_share": {
+     "partition": 0.8067520372526193,
+     "copy": 0.1920838183934808,
+     "ladder": 0.0011641443538998836
+    },
+    "copy_one_market_share": 0.1920838183934808,
+    "any_single_input_spec_share": 0.27473806752037255,
+    "family_counts": {
+     "partition": 693,
+     "copy": 165,
+     "ladder": 1
+    },
+    "by_source": {
+     "copy-nearest": {
+      "n": 165,
+      "copy_share": 1.0
+     },
+     "heuristic": {
+      "n": 693,
+      "copy_share": 0.0
+     },
+     "llm:qwen3:8b": {
+      "n": 1,
+      "copy_share": 0.0
+     }
+    }
+   },
+   "isolated": {
+    "n": 191,
+    "family_share": {
+     "copy": 0.8691099476439791,
+     "ladder": 0.13089005235602094
+    },
+    "copy_one_market_share": 0.8691099476439791,
+    "any_single_input_spec_share": 0.9267015706806283,
+    "family_counts": {
+     "copy": 166,
+     "ladder": 25
+    },
+    "by_source": {
+     "copy-nearest": {
+      "n": 166,
+      "copy_share": 1.0
+     },
+     "llm:qwen3:8b": {
+      "n": 25,
+      "copy_share": 0.0
+     }
+    }
+   },
+   "hidden-event": {
+    "n": 183,
+    "family_share": {
+     "copy": 0.907103825136612,
+     "ladder": 0.08196721311475409,
+     "partition": 0.00546448087431694,
+     "linear": 0.00546448087431694
+    },
+    "copy_one_market_share": 0.907103825136612,
+    "any_single_input_spec_share": 0.9234972677595629,
+    "family_counts": {
+     "copy": 166,
+     "ladder": 15,
+     "partition": 1,
+     "linear": 1
+    },
+    "by_source": {
+     "copy-nearest": {
+      "n": 166,
+      "copy_share": 1.0
+     },
+     "llm:qwen3:8b": {
+      "n": 17,
+      "copy_share": 0.0
+     }
+    }
+   }
+  },
+  "kl": {
+   "all": {
+    "n": 2486,
+    "events": 290,
+    "mean_kl": {
+     "sft_target": 0.08257351925366685,
+     "v1.2": 0.06360205539433571,
+     "base_rate": 0.15732538572553498,
+     "v1.1": 0.08811911952629518,
+     "nearest": 0.4758617743396908
+    },
+    "mean_diff_sft_minus_v1.2": {
+     "mean": 0.018971463859331142,
+     "lo": 0.009569442674589191,
+     "hi": 0.02858667033948831,
+     "n": 2486
+    },
+    "mean_diff_sft_minus_base": {
+     "mean": -0.07475186647186814,
+     "lo": -0.0932373241862533,
+     "hi": -0.05501962803018878,
+     "n": 2486
+    },
+    "share_sft_worse_than_base": 0.26790024135156876,
+    "share_sft_worse_than_v1.2": 0.4034593724859212
+   },
+   "ladder": {
+    "n": 1253,
+    "events": 145,
+    "mean_kl": {
+     "sft_target": 0.04490571493362956,
+     "v1.2": 0.0465572056327752,
+     "base_rate": 0.1666586680794804,
+     "v1.1": 0.045383096937296405,
+     "nearest": 0.40323500106068083
+    },
+    "mean_diff_sft_minus_v1.2": {
+     "mean": -0.0016514906991456338,
+     "lo": -0.0029839659186016174,
+     "hi": -0.0001864591062209977,
+     "n": 1253
+    },
+    "mean_diff_sft_minus_base": {
+     "mean": -0.12175295314585084,
+     "lo": -0.14416582181007254,
+     "hi": -0.102197742504037,
+     "n": 1253
+    },
+    "share_sft_worse_than_base": 0.20989624900239426,
+    "share_sft_worse_than_v1.2": 0.39904229848363926
+   },
+   "siblings": {
+    "n": 859,
+    "events": 104,
+    "mean_kl": {
+     "sft_target": 0.062335473169403785,
+     "v1.2": 0.06500021731824424,
+     "base_rate": 0.1590038520906436,
+     "v1.1": 0.06260684277685227,
+     "nearest": 0.6627695948135238
+    },
+    "mean_diff_sft_minus_v1.2": {
+     "mean": -0.0026647441488404445,
+     "lo": -0.01687851372568273,
+     "hi": 0.01424313806116556,
+     "n": 859
+    },
+    "mean_diff_sft_minus_base": {
+     "mean": -0.09666837892123983,
+     "lo": -0.13264988328602856,
+     "hi": -0.060158790869392804,
+     "n": 859
+    },
+    "share_sft_worse_than_base": 0.2421420256111758,
+    "share_sft_worse_than_v1.2": 0.3492433061699651
+   },
+   "isolated": {
+    "n": 191,
+    "events": 98,
+    "mean_kl": {
+     "sft_target": 0.15676369083592614,
+     "v1.2": 0.07204968144618683,
+     "base_rate": 0.07713341618410167,
+     "v1.1": 0.19105787802029453,
+     "nearest": 0.19105787802029453
+    },
+    "mean_diff_sft_minus_v1.2": {
+     "mean": 0.0847140093897393,
+     "lo": 0.043277637752557,
+     "hi": 0.13286610536082155,
+     "n": 191
+    },
+    "mean_diff_sft_minus_base": {
+     "mean": 0.07963027465182444,
+     "lo": 0.036924079742912154,
+     "hi": 0.13066490306036851,
+     "n": 191
+    },
+    "share_sft_worse_than_base": 0.5392670157068062,
+    "share_sft_worse_than_v1.2": 0.5497382198952879
+   },
+   "hidden-event": {
+    "n": 183,
+    "events": 116,
+    "mean_kl": {
+     "sft_target": 0.3580484789650175,
+     "v1.2": 0.16492817060031575,
+     "base_rate": 0.16923937908778536,
+     "v1.1": 0.39304796739204945,
+     "nearest": 0.39304796739204945
+    },
+    "mean_diff_sft_minus_v1.2": {
+     "mean": 0.19312030836470181,
+     "lo": 0.11752930513188349,
+     "hi": 0.2814603248146656,
+     "n": 183
+    },
+    "mean_diff_sft_minus_base": {
+     "mean": 0.18880909987723213,
+     "lo": 0.10277205698411374,
+     "hi": 0.28921076169221915,
+     "n": 183
+    },
+    "share_sft_worse_than_base": 0.5027322404371585,
+    "share_sft_worse_than_v1.2": 0.5355191256830601
+   }
+  },
+  "kl_by_source": {
+   "copy-nearest": {
+    "n": 497,
+    "mean_kl_sft": 0.25283323989537343,
+    "mean_kl_v1.2": 0.12006525160278053,
+    "mean_kl_base": 0.12119072627368932,
+    "share_worse_than_base": 0.5513078470824949
+   },
+   "heuristic": {
+    "n": 1928,
+    "mean_kl_sft": 0.038217683807951534,
+    "mean_kl_v1.2": 0.046967807455310116,
+    "mean_kl_base": 0.16735408691632242,
+    "share_worse_than_base": 0.19035269709543567
+   },
+   "llm:qwen3:8b": {
+    "n": 61,
+    "mean_kl_sft": 0.09731072548991222,
+    "mean_kl_v1.2": 0.12931716212948807,
+    "mean_kl_base": 0.1347612849342092,
+    "share_worse_than_base": 0.4098360655737705
+   }
+  },
+  "kl_by_family": {
+   "copy": {
+    "n": 497,
+    "mean_kl_sft": 0.25283323989537343,
+    "mean_kl_v1.2": 0.12006525160278053,
+    "mean_kl_base": 0.12119072627368932,
+    "share_worse_than_base": 0.5513078470824949
+   },
+   "ladder": {
+    "n": 1294,
+    "mean_kl_sft": 0.04692630114961061,
+    "mean_kl_v1.2": 0.04942858500051207,
+    "mean_kl_base": 0.1655105817130861,
+    "share_worse_than_base": 0.21792890262751158
+   },
+   "linear": {
+    "n": 1,
+    "mean_kl_sft": 0.09956227448857877,
+    "mean_kl_v1.2": 0.17821918090504477,
+    "mean_kl_base": 0.34380285916168174,
+    "share_worse_than_base": 0.0
+   },
+   "partition": {
+    "n": 694,
+    "mean_kl_sft": 0.02708566667799783,
+    "mean_kl_v1.2": 0.049428633274018724,
+    "mean_kl_base": 0.16767236651262427,
+    "share_worse_than_base": 0.1585014409221902
+   }
+  }
+ },
+ "q3": {
+  "overall": {
+   "n": 6000,
+   "events": 314,
+   "mean_kl": {
+    "v1.1": 0.17691470699711073,
+    "v1.2": 0.09701193636342467,
+    "nearest": 0.3226650837903716,
+    "base": 0.14028948576399985
+   },
+   "share_nearest_lowest_incl_ties": 0.31433333333333335,
+   "share_nearest_strictly_lowest": 0.05516666666666667,
+   "share_nearest_strictly_lowest_vs_different_predictions": 0.312,
+   "share_nearest_identical_to_v1.1": 0.5936666666666667,
+   "share_lowest_by_method(first-min)": {
+    "v1.1": 0.47433333333333333,
+    "v1.2": 0.17316666666666666,
+    "nearest": 0.0555,
+    "base": 0.297
+   },
+   "nearest_wins_ci_event_bootstrap(strict)": {
+    "mean": 0.05516666666666667,
+    "lo": 0.04445419969337012,
+    "hi": 0.0671727013952937,
+    "n": 6000
+   }
+  },
+  "ladder": {
+   "n": 1500,
+   "events": 151,
+   "mean_kl": {
+    "v1.1": 0.06500256812152533,
+    "v1.2": 0.06261814729434899,
+    "nearest": 0.34600643487178306,
+    "base": 0.16893660009949393
+   },
+   "share_nearest_lowest_incl_ties": 0.11866666666666667,
+   "share_nearest_strictly_lowest": 0.114,
+   "share_nearest_strictly_lowest_vs_different_predictions": 0.118,
+   "share_nearest_identical_to_v1.1": 0.01,
+   "share_lowest_by_method(first-min)": {
+    "v1.1": 0.5113333333333333,
+    "v1.2": 0.186,
+    "nearest": 0.11533333333333333,
+    "base": 0.18733333333333332
+   },
+   "nearest_wins_ci_event_bootstrap(strict)": {
+    "mean": 0.114,
+    "lo": 0.0902304279217733,
+    "hi": 0.1407803835867364,
+    "n": 1500
+   }
+  },
+  "siblings": {
+   "n": 1500,
+   "events": 116,
+   "mean_kl": {
+    "v1.1": 0.14238756049469137,
+    "v1.2": 0.10174233842644757,
+    "nearest": 0.4443852009174773,
+    "base": 0.1537225638920998
+   },
+   "share_nearest_lowest_incl_ties": 0.25266666666666665,
+   "share_nearest_strictly_lowest": 0.10666666666666667,
+   "share_nearest_strictly_lowest_vs_different_predictions": 0.25266666666666665,
+   "share_nearest_identical_to_v1.1": 0.36466666666666664,
+   "share_lowest_by_method(first-min)": {
+    "v1.1": 0.5,
+    "v1.2": 0.15733333333333333,
+    "nearest": 0.10666666666666667,
+    "base": 0.236
+   },
+   "nearest_wins_ci_event_bootstrap(strict)": {
+    "mean": 0.10666666666666667,
+    "lo": 0.07414764509513175,
+    "hi": 0.1440810628350658,
+    "n": 1500
+   }
+  },
+  "isolated": {
+   "n": 1500,
+   "events": 147,
+   "mean_kl": {
+    "v1.1": 0.1673219231448772,
+    "v1.2": 0.06625935897589977,
+    "nearest": 0.1673219231448772,
+    "base": 0.06905482355530192
+   },
+   "share_nearest_lowest_incl_ties": 0.43,
+   "share_nearest_strictly_lowest": 0.0,
+   "share_nearest_strictly_lowest_vs_different_predictions": 0.43,
+   "share_nearest_identical_to_v1.1": 1.0,
+   "share_lowest_by_method(first-min)": {
+    "v1.1": 0.43,
+    "v1.2": 0.18,
+    "nearest": 0.0,
+    "base": 0.39
+   },
+   "nearest_wins_ci_event_bootstrap(strict)": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1500
+   }
+  },
+  "hidden-event": {
+   "n": 1500,
+   "events": 230,
+   "mean_kl": {
+    "v1.1": 0.33294677622734903,
+    "v1.2": 0.15742790075700236,
+    "nearest": 0.33294677622734903,
+    "base": 0.16944395550910368
+   },
+   "share_nearest_lowest_incl_ties": 0.456,
+   "share_nearest_strictly_lowest": 0.0,
+   "share_nearest_strictly_lowest_vs_different_predictions": 0.44733333333333336,
+   "share_nearest_identical_to_v1.1": 1.0,
+   "share_lowest_by_method(first-min)": {
+    "v1.1": 0.456,
+    "v1.2": 0.16933333333333334,
+    "nearest": 0.0,
+    "base": 0.37466666666666665
+   },
+   "nearest_wins_ci_event_bootstrap(strict)": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1500
+   }
+  }
+ },
+ "pm_db_sha256_before": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5",
+ "pm_db_sha256_after": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5"
+}

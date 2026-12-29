@@ -1,0 +1,764 @@
+{
+  "seed": 20261204,
+  "rows": [
+    {
+      "pair_id": "T00386-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00402-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01184-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T07142-C1",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T00786-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01721-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T07989-C1",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T00848-C2",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T01755-C2",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00985-C1",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T00094-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01259-C2",
+      "stratum": "S2",
+      "haiku": "EQUIVALENT"
+    },
+    {
+      "pair_id": "T08520-C1",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T01163-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T05600-C4",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T00285-C4",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T03846-C1",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00272-C2",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T02268-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01257-C3",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01721-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00786-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02886-C2",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00598-C3",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01033-C3",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00986-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00985-C3",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T07285-C4",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T02510-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02464-C2",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T00197-C3",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02181-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01989-C1",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T01660-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00585-C4",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T02691-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00995-C4",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T00757-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02031-C2",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00628-C4",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T01095-C1",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00282-C3",
+      "stratum": "S2",
+      "haiku": "EQUIVALENT"
+    },
+    {
+      "pair_id": "T00494-C3",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T00186-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02302-C2",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02181-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01186-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00185-C4",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T03257-C4",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02524-C1",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T06296-C1",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T08872-C3",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02067-C3",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T12075-C1",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00961-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01586-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02505-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02788-C3",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00585-C2",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T04129-C4",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T02223-C3",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T00309-C2",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01454-C4",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T01322-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00426-C4",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T00585-C1",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T00186-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T05900-C2",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00386-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02601-C4",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T00185-C2",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T02815-C4",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T00846-C1",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00233-C2",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00954-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00186-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00556-C4",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T03135-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00593-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00786-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02181-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01721-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00076-C1",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01386-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01734-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02549-C1",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00528-C4",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T01586-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T12921-C2",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T03069-C3",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00894-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02535-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00185-C1",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T00081-C1",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T01921-C3",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T00688-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01178-C2",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01308-C2",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T04943-C3",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T01130-C3",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T01332-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T05318-C1",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00507-C4",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T00593-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00277-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01385-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00132-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T09390-C2",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T03057-C2",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T00907-C4",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02209-C4",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T07207-C3",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01385-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T06375-C4",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02401-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00378-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00068-C4",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01386-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T12741-C4",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T03172-C3",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T01844-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02898-C1",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T07321-C1",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01921-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01734-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00985-C2",
+      "stratum": "S1",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T01921-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01313-C4",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T00628-C1",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T06840-C1",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T00786-C3",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00593-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00993-C4",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00048-C2",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T02321-C3",
+      "stratum": "S2",
+      "haiku": "EQUIVALENT"
+    },
+    {
+      "pair_id": "T02939-C1",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T00018-C3",
+      "stratum": "S2",
+      "haiku": "BOUND"
+    },
+    {
+      "pair_id": "T09293-C2",
+      "stratum": "S4",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00894-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00357-C2",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00402-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01586-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T01385-C4",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T03667-C1",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T03198-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02765-C3",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T02390-C1",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T12219-C3",
+      "stratum": "S4",
+      "haiku": "UNRELATED"
+    },
+    {
+      "pair_id": "T03109-C2",
+      "stratum": "S1",
+      "haiku": "CLUE"
+    },
+    {
+      "pair_id": "T00893-C3",
+      "stratum": "S3",
+      "haiku": "CLUE"
+    }
+  ],
+  "population": {
+    "S1": 72,
+    "S2": 165,
+    "S3": 5155,
+    "S4_CLUE": 17229,
+    "S4_UNRELATED": 17048
+  },
+  "both_ak": 289,
+  "signal_total": 11636
+}

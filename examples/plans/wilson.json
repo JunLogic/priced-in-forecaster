@@ -1,0 +1,28 @@
+{
+  "question": "What is the probability that Jess Wilson resigns before her party wins the Victorian state election?",
+  "operationalised": {
+    "statement": "Wilson stops being Liberal leader before polling day (resignation proxy) AND the Coalition forms government after the 2026 Victorian election.",
+    "resolution_source": "Victorian Electoral Commission results; party announcements",
+    "deadline": "2026-12-31",
+    "kind": "probability",
+    "refuse": false,
+    "refusal_reason": null
+  },
+  "atoms": [
+    {"symbol": "W", "market_id": "demo:vic-coalition-govt", "meaning": "Coalition forms government", "measure": "P"},
+    {"symbol": "P", "market_id": "demo:vic-wilson-premier", "meaning": "Wilson becomes Premier", "measure": "P"},
+    {"symbol": "L", "market_id": "demo:vic-wilson-leader-exit", "meaning": "Wilson ceases to be leader before polling day", "measure": "P"},
+    {"symbol": "R", "market_id": null, "meaning": "Wilson resigns (voluntarily) before the result", "measure": "P"}
+  ],
+  "constraints": [
+    {"formula": "P -> W", "justification": "a Liberal Premier requires the Coalition to form government"},
+    {"formula": "L -> ~P", "justification": "a former leader does not become Premier after this election"},
+    {"formula": "R -> L", "justification": "resigning before polling day ends her leadership"}
+  ],
+  "target_formula": "R & W",
+  "structural": null,
+  "caveats": [
+    "W & ~P (=P(W)-P(P)) also includes spills and Wilson losing her seat, so it is only an upper bound on the question asked",
+    "L counts any exit (spill, resignation, illness); R is a subset"
+  ]
+}

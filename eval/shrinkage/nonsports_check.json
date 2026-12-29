@@ -1,0 +1,722 @@
+{
+ "label": "TRAIN ONLY, descriptive (D-48 scope check); nothing refit or changed",
+ "rules": {
+  "registered": "splits.is_sports: any tag or the category in splits.SPORTS",
+  "title_audit": "registered OR title matches \\b(nba|nfl|mlb|nhl|mls|wnba|ufc|mma|nascar|f1|formula 1|grand prix|premier league|champions league|europa league|la liga|serie a|bundesliga|ligue 1|world cup|super bowl|world series|stanley cup|fifa|uefa|ncaa|march madness|wimbledon|us open|french open|australian open|olympics?|ballon d'or|heisman|mvp|playoffs?|championship|tournament|golf|tennis|boxing|cricket|esports?|dota|counter-strike|league of legends|rookie of the year|cy young|vs\\.?)\\b",
+  "event": "an event is sports if any of its markets is",
+  "crypto_tags": [
+   "airdrops",
+   "bitcoin",
+   "crypto",
+   "crypto culture",
+   "crypto legal",
+   "crypto prices",
+   "dogecoin",
+   "ethereum",
+   "fdv",
+   "hyperliquid",
+   "lighter",
+   "memecoins",
+   "pre-market",
+   "price milestone",
+   "solana",
+   "stablecoins",
+   "token launch",
+   "xrp"
+  ],
+  "culture_tags": [
+   "awards",
+   "box office",
+   "celebrities",
+   "culture",
+   "entertainment",
+   "movies",
+   "music",
+   "pop culture",
+   "the odyssey",
+   "tv"
+  ]
+ },
+ "pm_db": {
+  "markets": 10550,
+  "sports_markets": 7276,
+  "events": 987,
+  "sports_events": 621,
+  "title_regex_recall_on_registered_sports": 0.6238317757009346,
+  "title_matches_among_registered_non_sports": {
+   "markets": 0,
+   "events": 0,
+   "examples": []
+  }
+ },
+ "train_window_eligible": {
+  "sports": {
+   "all": {
+    "market_days": 80873,
+    "events": 232
+   },
+   "siblings": {
+    "market_days": 65464,
+    "events": 230
+   },
+   "with_siblings": {
+    "market_days": 80538,
+    "events": 230
+   },
+   "isolated": {
+    "market_days": 335,
+    "events": 81
+   },
+   "no_siblings": {
+    "market_days": 335,
+    "events": 81
+   },
+   "ladder": {
+    "market_days": 15074,
+    "events": 97
+   }
+  },
+  "non_sports": {
+   "all": {
+    "market_days": 186387,
+    "events": 314
+   },
+   "ladder": {
+    "market_days": 80521,
+    "events": 159
+   },
+   "with_siblings": {
+    "market_days": 166439,
+    "events": 255
+   },
+   "siblings": {
+    "market_days": 85918,
+    "events": 128
+   },
+   "isolated": {
+    "market_days": 19948,
+    "events": 168
+   },
+   "no_siblings": {
+    "market_days": 19948,
+    "events": 168
+   }
+  },
+  "share_market_days": {
+   "all": 0.30260046396767193,
+   "ladder": 0.1576860714472514,
+   "siblings": 0.4324424304078424,
+   "isolated": 0.016516294433762263
+  },
+  "note": "pre-hiding strata (hidden-event is a 25% whole-event draw from these at build time); events counted separately per class, so a mixed event appears in both"
+ },
+ "train_tasks_sports_share": {
+  "registered": {
+   "tasks": 6000,
+   "sports_tasks": 0,
+   "task_share": 0.0,
+   "events": 314,
+   "sports_events": 0,
+   "event_share": 0.0,
+   "by_stratum": {
+    "ladder": {
+     "tasks": 1500,
+     "sports_tasks": 0,
+     "task_share": 0.0,
+     "events": 151,
+     "sports_events": 0,
+     "event_share": 0.0
+    },
+    "siblings": {
+     "tasks": 1500,
+     "sports_tasks": 0,
+     "task_share": 0.0,
+     "events": 116,
+     "sports_events": 0,
+     "event_share": 0.0
+    },
+    "isolated": {
+     "tasks": 1500,
+     "sports_tasks": 0,
+     "task_share": 0.0,
+     "events": 147,
+     "sports_events": 0,
+     "event_share": 0.0
+    },
+    "hidden-event": {
+     "tasks": 1500,
+     "sports_tasks": 0,
+     "task_share": 0.0,
+     "events": 230,
+     "sports_events": 0,
+     "event_share": 0.0
+    }
+   }
+  },
+  "title_audit": {
+   "tasks": 6000,
+   "sports_tasks": 0,
+   "task_share": 0.0,
+   "events": 314,
+   "sports_events": 0,
+   "event_share": 0.0,
+   "by_stratum": {
+    "ladder": {
+     "tasks": 1500,
+     "sports_tasks": 0,
+     "task_share": 0.0,
+     "events": 151,
+     "sports_events": 0,
+     "event_share": 0.0
+    },
+    "siblings": {
+     "tasks": 1500,
+     "sports_tasks": 0,
+     "task_share": 0.0,
+     "events": 116,
+     "sports_events": 0,
+     "event_share": 0.0
+    },
+    "isolated": {
+     "tasks": 1500,
+     "sports_tasks": 0,
+     "task_share": 0.0,
+     "events": 147,
+     "sports_events": 0,
+     "event_share": 0.0
+    },
+    "hidden-event": {
+     "tasks": 1500,
+     "sports_tasks": 0,
+     "task_share": 0.0,
+     "events": 230,
+     "sports_events": 0,
+     "event_share": 0.0
+    }
+   }
+  }
+ },
+ "title_audit_flagged_markets": [],
+ "train_tasks_other_slices": {
+  "crypto": {
+   "tasks": 6000,
+   "sports_tasks": 1094,
+   "task_share": 0.18233333333333332,
+   "events": 314,
+   "sports_events": 44,
+   "event_share": 0.14012738853503184,
+   "by_stratum": {
+    "ladder": {
+     "tasks": 1500,
+     "sports_tasks": 566,
+     "task_share": 0.37733333333333335,
+     "events": 151,
+     "sports_events": 39,
+     "event_share": 0.2582781456953642
+    },
+    "siblings": {
+     "tasks": 1500,
+     "sports_tasks": 66,
+     "task_share": 0.044,
+     "events": 116,
+     "sports_events": 11,
+     "event_share": 0.09482758620689655
+    },
+    "isolated": {
+     "tasks": 1500,
+     "sports_tasks": 99,
+     "task_share": 0.066,
+     "events": 147,
+     "sports_events": 10,
+     "event_share": 0.06802721088435375
+    },
+    "hidden-event": {
+     "tasks": 1500,
+     "sports_tasks": 363,
+     "task_share": 0.242,
+     "events": 230,
+     "sports_events": 40,
+     "event_share": 0.17391304347826086
+    }
+   }
+  },
+  "culture": {
+   "tasks": 6000,
+   "sports_tasks": 438,
+   "task_share": 0.073,
+   "events": 314,
+   "sports_events": 20,
+   "event_share": 0.06369426751592357,
+   "by_stratum": {
+    "ladder": {
+     "tasks": 1500,
+     "sports_tasks": 17,
+     "task_share": 0.011333333333333334,
+     "events": 151,
+     "sports_events": 5,
+     "event_share": 0.033112582781456956
+    },
+    "siblings": {
+     "tasks": 1500,
+     "sports_tasks": 240,
+     "task_share": 0.16,
+     "events": 116,
+     "sports_events": 11,
+     "event_share": 0.09482758620689655
+    },
+    "isolated": {
+     "tasks": 1500,
+     "sports_tasks": 81,
+     "task_share": 0.054,
+     "events": 147,
+     "sports_events": 9,
+     "event_share": 0.061224489795918366
+    },
+    "hidden-event": {
+     "tasks": 1500,
+     "sports_tasks": 100,
+     "task_share": 0.06666666666666667,
+     "events": 230,
+     "sports_events": 13,
+     "event_share": 0.05652173913043478
+    }
+   }
+  }
+ },
+ "delta_v12_minus_v11": {
+  "definition": "mean KL(v1.1) - KL(v1.2); positive = v1.2 better; 95% event-clustered bootstrap, seed 0",
+  "oof": {
+   "non_sports_registered": {
+    "overall": {
+     "mean": 0.07872892787157247,
+     "lo": 0.06384402292601456,
+     "hi": 0.09443829387292063,
+     "n": 6000,
+     "clusters": 314
+    },
+    "ladder": {
+     "mean": 0.0015494689875084012,
+     "lo": -0.0008245552016866944,
+     "hi": 0.004112708003605133,
+     "n": 1500,
+     "clusters": 151
+    },
+    "siblings": {
+     "mean": 0.04014033526889107,
+     "lo": 0.01463100326173972,
+     "hi": 0.06860725263772886,
+     "n": 1500,
+     "clusters": 116
+    },
+    "isolated": {
+     "mean": 0.09925538094327424,
+     "lo": 0.0653567088661692,
+     "hi": 0.13747534556685537,
+     "n": 1500,
+     "clusters": 147
+    },
+    "hidden-event": {
+     "mean": 0.1739705262866162,
+     "lo": 0.13621281206236635,
+     "hi": 0.21474361777572756,
+     "n": 1500,
+     "clusters": 230
+    },
+    "siblings+hidden-event": {
+     "mean": 0.10705543077775363,
+     "lo": 0.08457300168102855,
+     "hi": 0.13000285567168818,
+     "n": 3000,
+     "clusters": 236
+    }
+   },
+   "non_sports_title_audit": {
+    "overall": {
+     "mean": 0.07872892787157247,
+     "lo": 0.06384402292601456,
+     "hi": 0.09443829387292063,
+     "n": 6000,
+     "clusters": 314
+    },
+    "ladder": {
+     "mean": 0.0015494689875084012,
+     "lo": -0.0008245552016866944,
+     "hi": 0.004112708003605133,
+     "n": 1500,
+     "clusters": 151
+    },
+    "siblings": {
+     "mean": 0.04014033526889107,
+     "lo": 0.01463100326173972,
+     "hi": 0.06860725263772886,
+     "n": 1500,
+     "clusters": 116
+    },
+    "isolated": {
+     "mean": 0.09925538094327424,
+     "lo": 0.0653567088661692,
+     "hi": 0.13747534556685537,
+     "n": 1500,
+     "clusters": 147
+    },
+    "hidden-event": {
+     "mean": 0.1739705262866162,
+     "lo": 0.13621281206236635,
+     "hi": 0.21474361777572756,
+     "n": 1500,
+     "clusters": 230
+    },
+    "siblings+hidden-event": {
+     "mean": 0.10705543077775363,
+     "lo": 0.08457300168102855,
+     "hi": 0.13000285567168818,
+     "n": 3000,
+     "clusters": 236
+    }
+   },
+   "audit_flagged_only": {
+    "overall": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0,
+     "clusters": 0
+    },
+    "ladder": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0,
+     "clusters": 0
+    },
+    "siblings": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0,
+     "clusters": 0
+    },
+    "isolated": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0,
+     "clusters": 0
+    },
+    "hidden-event": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0,
+     "clusters": 0
+    },
+    "siblings+hidden-event": {
+     "mean": null,
+     "lo": null,
+     "hi": null,
+     "n": 0,
+     "clusters": 0
+    }
+   },
+   "non_sports_audit_excl_crypto_culture": {
+    "overall": {
+     "mean": 0.07711477682659207,
+     "lo": 0.05878251234619982,
+     "hi": 0.0960182956142165,
+     "n": 4476,
+     "clusters": 251
+    },
+    "ladder": {
+     "mean": 0.002429219316700479,
+     "lo": -0.0003468237148849428,
+     "hi": 0.005736947828066135,
+     "n": 919,
+     "clusters": 108
+    },
+    "siblings": {
+     "mean": 0.039345331759919465,
+     "lo": 0.008349577908878345,
+     "hi": 0.07313684250353457,
+     "n": 1194,
+     "clusters": 94
+    },
+    "isolated": {
+     "mean": 0.0963440983040478,
+     "lo": 0.060651837418144526,
+     "hi": 0.13957345419616787,
+     "n": 1326,
+     "clusters": 129
+    },
+    "hidden-event": {
+     "mean": 0.16220124209379666,
+     "lo": 0.11672138634666253,
+     "hi": 0.21271129099928685,
+     "n": 1037,
+     "clusters": 177
+    },
+    "siblings+hidden-event": {
+     "mean": 0.0964504769935504,
+     "lo": 0.07136389553771558,
+     "hi": 0.12403707058666431,
+     "n": 2231,
+     "clusters": 182
+    }
+   },
+   "crypto_only": {
+    "overall": {
+     "mean": 0.07873328258329068,
+     "lo": 0.045736980266682235,
+     "hi": 0.111905419268909,
+     "n": 1094,
+     "clusters": 44
+    },
+    "ladder": {
+     "mean": 0.00021025913440799674,
+     "lo": -0.0036886815234476854,
+     "hi": 0.0053277259067517745,
+     "n": 566,
+     "clusters": 39
+    },
+    "siblings": {
+     "mean": 0.08956987669098936,
+     "lo": -0.004322718181231859,
+     "hi": 0.30288239781462667,
+     "n": 66,
+     "clusters": 11
+    },
+    "isolated": {
+     "mean": 0.11031928595491627,
+     "lo": -0.07113485633251773,
+     "hi": 0.27803782736759686,
+     "n": 99,
+     "clusters": 10
+    },
+    "hidden-event": {
+     "mean": 0.19058397604656493,
+     "lo": 0.1108744906428821,
+     "hi": 0.2654553898751675,
+     "n": 363,
+     "clusters": 40
+    },
+    "siblings+hidden-event": {
+     "mean": 0.17504334537647637,
+     "lo": 0.10448966477197606,
+     "hi": 0.2511218171456368,
+     "n": 429,
+     "clusters": 40
+    }
+   }
+  },
+  "in_sample_frozen": {
+   "non_sports_registered": {
+    "overall": {
+     "mean": 0.07987590014557276,
+     "lo": 0.06494365642486584,
+     "hi": 0.09578786356007711,
+     "n": 6000,
+     "clusters": 314
+    },
+    "ladder": {
+     "mean": 0.002304690219496828,
+     "lo": -0.00022449035468891736,
+     "hi": 0.005261612592470081,
+     "n": 1500,
+     "clusters": 151
+    },
+    "siblings": {
+     "mean": 0.04064434330898558,
+     "lo": 0.015324324628099137,
+     "hi": 0.06853829519685278,
+     "n": 1500,
+     "clusters": 116
+    },
+    "isolated": {
+     "mean": 0.10106426608761591,
+     "lo": 0.06758785759708583,
+     "hi": 0.13890261253699135,
+     "n": 1500,
+     "clusters": 147
+    },
+    "hidden-event": {
+     "mean": 0.17549030096619272,
+     "lo": 0.1371518809127373,
+     "hi": 0.21719875245033782,
+     "n": 1500,
+     "clusters": 230
+    },
+    "siblings+hidden-event": {
+     "mean": 0.10806732213758914,
+     "lo": 0.08541301805551581,
+     "hi": 0.13104046096676536,
+     "n": 3000,
+     "clusters": 236
+    }
+   },
+   "non_sports_title_audit": {
+    "overall": {
+     "mean": 0.07987590014557276,
+     "lo": 0.06494365642486584,
+     "hi": 0.09578786356007711,
+     "n": 6000,
+     "clusters": 314
+    },
+    "ladder": {
+     "mean": 0.002304690219496828,
+     "lo": -0.00022449035468891736,
+     "hi": 0.005261612592470081,
+     "n": 1500,
+     "clusters": 151
+    },
+    "siblings": {
+     "mean": 0.04064434330898558,
+     "lo": 0.015324324628099137,
+     "hi": 0.06853829519685278,
+     "n": 1500,
+     "clusters": 116
+    },
+    "isolated": {
+     "mean": 0.10106426608761591,
+     "lo": 0.06758785759708583,
+     "hi": 0.13890261253699135,
+     "n": 1500,
+     "clusters": 147
+    },
+    "hidden-event": {
+     "mean": 0.17549030096619272,
+     "lo": 0.1371518809127373,
+     "hi": 0.21719875245033782,
+     "n": 1500,
+     "clusters": 230
+    },
+    "siblings+hidden-event": {
+     "mean": 0.10806732213758914,
+     "lo": 0.08541301805551581,
+     "hi": 0.13104046096676536,
+     "n": 3000,
+     "clusters": 236
+    }
+   },
+   "non_sports_audit_excl_crypto_culture": {
+    "overall": {
+     "mean": 0.07835729261884432,
+     "lo": 0.0596460469086934,
+     "hi": 0.09725601858854449,
+     "n": 4476,
+     "clusters": 251
+    },
+    "ladder": {
+     "mean": 0.0033586799163498387,
+     "lo": 0.00016625648565027538,
+     "hi": 0.00759897724045877,
+     "n": 919,
+     "clusters": 108
+    },
+    "siblings": {
+     "mean": 0.040039276385732424,
+     "lo": 0.009721443628849606,
+     "hi": 0.07324113570232754,
+     "n": 1194,
+     "clusters": 94
+    },
+    "isolated": {
+     "mean": 0.09787988465207892,
+     "lo": 0.062409417989872436,
+     "hi": 0.14096968523015443,
+     "n": 1326,
+     "clusters": 129
+    },
+    "hidden-event": {
+     "mean": 0.163977812792286,
+     "lo": 0.11739951679498001,
+     "hi": 0.21627006346397756,
+     "n": 1037,
+     "clusters": 177
+    },
+    "siblings+hidden-event": {
+     "mean": 0.09764764135820934,
+     "lo": 0.07213678888820113,
+     "hi": 0.12574653629501978,
+     "n": 2231,
+     "clusters": 182
+    }
+   }
+  }
+ },
+ "base_rates": {
+  "non_sports_registered": {
+   "ladder": {
+    "n": 1500,
+    "mean_y": 0.25476800000000005,
+    "frozen": 0.254768
+   },
+   "siblings": {
+    "n": 1500,
+    "mean_y": 0.24913899999999997,
+    "frozen": 0.249139
+   },
+   "isolated": {
+    "n": 1500,
+    "mean_y": 0.16306400000000001,
+    "frozen": 0.163064
+   },
+   "hidden-event": {
+    "n": 1500,
+    "mean_y": 0.25460133333333335,
+    "frozen": 0.254601
+   }
+  },
+  "non_sports_title_audit": {
+   "ladder": {
+    "n": 1500,
+    "mean_y": 0.25476800000000005,
+    "frozen": 0.254768
+   },
+   "siblings": {
+    "n": 1500,
+    "mean_y": 0.24913899999999997,
+    "frozen": 0.249139
+   },
+   "isolated": {
+    "n": 1500,
+    "mean_y": 0.16306400000000001,
+    "frozen": 0.163064
+   },
+   "hidden-event": {
+    "n": 1500,
+    "mean_y": 0.25460133333333335,
+    "frozen": 0.254601
+   }
+  },
+  "non_sports_audit_excl_crypto_culture": {
+   "ladder": {
+    "n": 919,
+    "mean_y": 0.22102121871599562,
+    "frozen": 0.254768
+   },
+   "siblings": {
+    "n": 1194,
+    "mean_y": 0.25368467336683415,
+    "frozen": 0.249139
+   },
+   "isolated": {
+    "n": 1326,
+    "mean_y": 0.15749811463046756,
+    "frozen": 0.163064
+   },
+   "hidden-event": {
+    "n": 1037,
+    "mean_y": 0.24417984570877532,
+    "frozen": 0.254601
+   }
+  }
+ },
+ "seeds": {
+  "folds": 0,
+  "bootstrap": 0
+ },
+ "pm_db_sha256": {
+  "before": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5",
+  "after": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5"
+ },
+ "seconds": 12.991382500011241
+}

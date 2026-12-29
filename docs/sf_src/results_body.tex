@@ -1,0 +1,99 @@
+\subsection{Data and protocol}
+\textbf{Data.} 987 Polymarket events downloaded through the public Gamma and CLOB APIs: the 700
+highest-volume events that closed between 1 June and 11 November 2026, plus the 300 highest-volume
+active events, keeping binary markets with at least \$20k volume (up to 25 per event). That gives
+10{,}798 markets, 660{,}758 daily prices (January 2025 to November 2026) and 9{,}127 resolved outcomes.
+Volume ranking makes the sample about 70\% sports and esports, so results are reported for
+\textbf{non-sports} markets (3{,}274 with prices: politics, geopolitics including Iran, finance, crypto,
+AI, culture), the domain the engine is for, with sports as a secondary check.
+
+\textbf{Protocol.} The heuristic policy and the ladder code were developed on as-of dates from June to
+August 2026 (development window). All numbers below come from a \emph{held-out window}, as-of
+1 September to 10 November 2026, with fresh random seeds: 300 masked and 300 forecast tasks (75 per
+stratum, balanced by quota), 150 resolve tasks, and a smaller sports set. Horizon $h=7$ days. The
+heuristic writes one spec per task. The random policy writes $N=16$.
+
+\begin{warnbox}
+\textbf{Three ladder bugs were found by looking at real data.} None of them showed up on synthetic data.
+(i) Titles without a year (``airdrop by June 30?'') combined with unreliable venue close dates mixed
+2025 and 2026 rungs. (ii) A rung one day from expiry priced at 1.8\textcent{} (tick floor and longshot
+bias) was read as a 1.8\% \emph{daily} hazard and extrapolated to 26\%. Both were fixed on the
+development window: near-expiry rungs are now lower bounds only, prices are censored at the tick floor,
+and extrapolation became a parent-chosen setting. (iii) \emph{Survival} ladders (``ceasefire continues
+through \ldots''), where the price falls as the date gets later, were treated as cumulative. This one
+was found in the held-out appendix example \emph{after} the first test run. It was fixed and everything
+re-run. The fix changed no masked or forecast result by more than 0.001 and is disclosed here.
+\end{warnbox}
+
+\subsection{Masked markets: siblings carry the answer, and model choice matters}
+\TABLESREALMASKED
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_gate.pdf}
+\caption{Held-out non-sports results by mode and stratum (95\% CIs). Masked mode shows large,
+significant gains from structural specs and positive headroom. Forecast and resolve modes show
+nothing detectable at this horizon with these policies.}
+\label{fig:gate}
+\end{figure}
+
+\textbf{Reading.} Hiding a market and reconstructing it from its siblings works. The hand-written
+heuristic (ladder fit, partition complement, else copy the nearest market) cuts KL by \textbf{0.18}
+on average (CI $0.12$--$0.26$). On ladder tasks the cut is \textbf{0.28}, on candidate-field siblings
+\textbf{0.46}. Against the stronger base-rate baseline (Table~\ref{tab:real-baserate}) the gain is
+\textbf{0.29} overall and still significant on ladders (\textbf{0.17}, CI $0.06$--$0.30$).
+
+\textbf{Headroom is real but modest.} Best-of-16 random specs beat the null oracle by
+\textbf{+0.031} overall (CI $0.011$--$0.055$) and by \textbf{+0.088} on sibling tasks. So
+\emph{which} model is chosen matters beyond luck, which is the precondition for RL. On
+\emph{hidden-event} tasks headroom is zero, and an ensemble of random specs is \emph{worse} than
+copying the nearest market ($-0.13$). Without siblings the parent must learn when not to be clever.
+That stratum is the hardest, and the one that matters most for unpriced questions.
+
+\subsection{Forecast and resolve: no detectable edge yet}
+\TABLESREALFR
+
+At a seven-day horizon, neither policy beats ``no change'' (heuristic $-0.0000$, CI
+$\pm0.001$; best-of-16 headroom $+0.001$, CI includes zero). On outcomes, neither beats the market
+price: the heuristic is $+0.002$ (CI includes zero) and the random ensemble is significantly
+\emph{worse} ($-0.009$). This is what Proposition~\ref{prop:martingale} predicts for an efficient
+market, and it is the honest current state. \textbf{No trading or ``beats the crowd'' claim is
+supported.} The synthetic experiment below shows the harness \emph{can} detect forecast edge when
+it exists (stale markets lagging fresh siblings). Real edge, if any, may need intraday data, order
+books, or specs smarter than the random space.
+
+\subsection{Synthetic check (known dynamics)}
+\TABLESYNTH
+In a universe where 60\% of markets update only every 3--7 days, blending a stale target towards the ladder of its \emph{fresh} siblings, with $\kappa$ fitted on the target's own past, beats no change by $+0.0055$ (CI $+0.0012$ to $+0.0104$) and costs only $0.0033$ on fresh targets. Forcing $\kappa=1$ is worse on both: $-0.0041$ on stale and $-0.0277$ on fresh targets. The signal exists and the harness detects it. But exploiting it depends on judgements (is this market stale? how hard should it be pulled?) that a trained parent could make from the 7-day-change column it is shown, and that the random policy does not.
+
+\subsection{Training pipeline checks}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}Y Y Y@{}}
+\toprule
+\textbf{Check (CPU, this session)} & \textbf{Result} & \textbf{Meaning}\\
+\midrule
+GRPO, tiny random model, cold start & reward $-1$ on every sample; zero within-group spread & no gradient without a warm start\\
+Qwen2.5-0.5B-Instruct, 30 held-out synthetic tasks, before SFT & valid specs \SMALLBEFORE; mean reward $-1.00$ & small models do not follow the language unaided\\
+After 40 expert-iteration SFT steps & valid specs \SMALLAFTER; mean reward \SMALLREWARD; all 30 specs \code{ladder} & format learned, judgement not; collapse onto the commonest winner\\
+GRPO from the SFT adapter (6 steps) & reward s.d. \GRPOSTD{} within groups; zero-spread fraction 0 & learning signal present\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The collapse led to a fix now in the code: expert-iteration data are capped per (mode, stratum,
+winning family) at twice the smallest group, so no single family dominates the warm start.
+
+\subsection{Ladder coherence on real prices}
+Across 14{,}060 snapshots of date ladders (every third day), \textbf{2.0\%} had a rung priced more than
+2\textcent{} out of order, with a median gap of 5\textcent{}. Before survival ladders were handled
+correctly the scan reported 3.4\% and 14.5\textcent{}, a reminder that ``arbitrage'' detectors are only as
+good as their reading of the contract. Daily history records last trades, not live quotes, so these
+are candidates for the trading audit (roadmap step 6), not proven free money.
+
+\subsection{Decision}
+\begin{keybox}
+\textbf{Masked mode: GO.} Structural specs beat both baselines with tight CIs, and headroom over noise
+is positive. Train the parent here first, with a curriculum towards hidden-event tasks.
+\textbf{Forecast and resolve: NO-GO for the random-spec space.} Run the LLM gate (roadmap step 2);
+proceed with RL in these modes only if the LLM's best-of-16 headroom is positive. Until then, the
+engine's value is L1: crowd-quality numbers for questions without their own market.
+\end{keybox}

@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Priced In: read me first</title><style>/*STYLE*/
+section.step{grid-template-columns:3.2rem minmax(0,1fr);margin-top:34px;padding-top:14px;border-top:1px solid var(--rule)}.step h3{font:600 25px/1.2 Sitka Display,Charter,Georgia,serif;margin:0 0 .3em}
+.step pre,.fix pre{font:15px/1.5 Menlo,Cascadia Mono,Consolas,monospace;border:0;border-left:4px solid var(--ink);padding:.7em .9em;background:color-mix(in srgb,var(--ink) 6%,transparent);user-select:all;-webkit-user-select:all}
+.big{font:600 clamp(74px,15vw,150px)/.9 Sitka Display,Charter,Georgia,serif;letter-spacing:-.04em;margin:.1em 0 .05em}.level{border-top:6px solid var(--ink);margin-top:72px;padding-top:10px}.level p.k{font:600 15px/1.4 Segoe UI,system-ui,sans-serif;color:var(--dim);margin:.4em 0 0}
+.see{font:16px/1.5 Segoe UI,system-ui,sans-serif;margin:.45em 0}.see b{color:var(--accent)}.fix{border-top:1px solid var(--rule);padding:.9em 0;max-width:44em}.fix h3{font:600 19px/1.3 Segoe UI,system-ui,sans-serif;margin:0 0 .2em}.fix p{margin:.3em 0}
+@media(max-width:760px){section.step{grid-template-columns:2rem minmax(0,1fr);gap:0 12px}section.step .num{font-size:26px}.step pre{margin-left:-2.7rem}}
+</style><main>
+<div class="top"><span>Priced In: the travel kit</span><span>Built {{BUILT}}</span></div>
+<h1>Read me first</h1>
+<p class="lead">There are two ways to show this project. The first needs one double click. The second takes about half an hour to set up, once, at home, with internet. After that it is meant to work without internet.</p>
+<p class="note">Honest warning: nobody has tried level 2 on a real Mac yet. It was built and checked on a Windows PC. Try all of it at home, before the day that matters. Level 1 is all you need for a good demo.</p>
+
+<div class="level"><p class="k">Level 1: needs nothing, works without internet</p><p class="big">1 file</p><h2>Open the pages</h2></div>
+<p>Open the folder DEMO on this stick and double-click <a href="DEMO/START.html">START.html</a>. It opens in Safari or Chrome. Every page it leads to is on the stick too.</p>
+<p>The one thing on these pages that needs internet is a click on a news source, because that is somebody else’s website. The app called “Argue with it” belongs to level 2.</p>
+<p>Better still, copy the DEMO folder to the Mac’s desktop first. Then you can take the stick out.</p>
+
+<div class="level"><p class="k">Level 2: the app, and a new forecast made on the Mac itself</p><p class="big">10 steps</p><h2>Set it up once, at home</h2></div>
+<p>You need a Mac with an Apple chip (M1 or newer), macOS 14 or newer, 16 GB of memory and about 12 GB of free space. Apple menu, then “About This Mac”, shows the first three.</p>
+<p>Each grey line is one command. Copy the whole line, paste it into Terminal, press return, and wait until the prompt comes back. Steps 1 to 5 give you the app. Steps 6 to 10 add the small AI model.</p>
+
+<section class="step"><div class="num" aria-hidden="true">1</div><div><h3>Find the stick</h3><p>Plug it in. Press Command and Space, type Terminal, press return. Then:</p>
+<pre>ls -d /Volumes/*/TRAVEL_KIT</pre>
+<p class="see"><b>You should see</b> one line, such as /Volumes/PRICEDIN/TRAVEL_KIT. It takes a second. If the Mac asks whether Terminal may use the removable volume, click Allow.</p>
+<p class="see"><b>If it says “no matches found”</b>, the stick is not in, or the folder TRAVEL_KIT is not at the top of the stick.</p></div></section>
+
+<section class="step"><div class="num" aria-hidden="true">2</div><div><h3>Copy the app to the Mac</h3>
+<pre>ditto /Volumes/*/TRAVEL_KIT/APP ~/PricedIn</pre>
+<p class="see"><b>You should see</b> nothing; the prompt comes back in under a minute. There is now a folder PricedIn in your home folder.</p>
+<p class="see"><b>If it fails</b> with “Operation not permitted”: System Settings, Privacy &amp; Security, Files and Folders, Terminal, switch on Removable Volumes, and try again.</p></div></section>
+
+<section class="step"><div class="num" aria-hidden="true">3</div><div><h3>Check Python</h3>
+<pre>python3 --version</pre>
+<p class="see"><b>You should see</b> Python 3.10 or a higher number, up to 3.14.</p>
+<p class="see"><b>If it shows 3.9, or a window offers “command line developer tools”</b>, close that window. Download the macOS installer from python.org/downloads (needs internet, about 70 MB), double-click it, click through, open a new Terminal window and repeat this step. Python’s installer is signed, so the Mac should let it through.</p></div></section>
+
+<section class="step"><div class="num" aria-hidden="true">4</div><div><h3>Set the app up</h3>
+<pre>bash ~/PricedIn/setup.sh</pre>
+<p class="see"><b>You should see</b> a last line that starts with READY. It takes one to three minutes. The packages it needs are in the kit, so it should work without internet.</p>
+<p class="see"><b>If it says NOT READY</b>, the line says why. Most often: connect to the internet and run the same line again.</p></div></section>
+
+<section class="step"><div class="num" aria-hidden="true">5</div><div><h3>Start the app</h3>
+<pre>bash ~/PricedIn/app.sh</pre>
+<p class="see"><b>You should see</b> “Priced In is at http://127.0.0.1:8765”, and your browser opens. Scroll to “Past forecasts” and click “Argue with it”. You can already choose the step you disagree with by hand: the sums work without any AI.</p>
+<p class="see"><b>Leave that Terminal window open.</b> To stop the app, click into it and press Control and C. <b>If the browser stays empty</b>, open the address yourself. <b>If it says the app is already running</b>, look for the other Terminal window.</p></div></section>
+
+<section class="step"><div class="num" aria-hidden="true">6</div><div><h3>Install ollama</h3><p>ollama is a free program that runs AI models on your own computer. It is not in this kit. Download it from ollama.com/download (needs internet), open the file, drag Ollama into Applications, and open it. If the Mac asks whether to open an app from the internet, click Open. Then, in a new Terminal window:</p>
+<pre>ollama --version</pre>
+<p class="see"><b>You should see</b> a version number. The PC that made this kit has 0.40.25. <b>If it says “command not found”</b>, open the Ollama app once more and let it finish its setup.</p></div></section>
+
+<section class="step"><div class="num" aria-hidden="true">7</div><div><h3>Give ollama the model</h3>
+<pre>ditto /Volumes/*/TRAVEL_KIT/MODEL/ollama ~/.ollama/models</pre>
+<p class="see"><b>You should see</b> nothing for one to ten minutes: it copies 5.2 GB. A slow stick takes longer. Models that ollama already has stay as they are.</p></div></section>
+
+<section class="step"><div class="num" aria-hidden="true">8</div><div><h3>Check that ollama sees it</h3><p>Click the Ollama picture in the menu bar at the top, choose Quit, open Ollama again, and then:</p>
+<pre>ollama list</pre>
+<p class="see"><b>You should see</b> a line with qwen3:8b and 5.2 GB.</p>
+<p class="see"><b>If it is not there</b>, this second way makes the same model from the stick (some minutes, no internet):</p>
+<pre>ollama create qwen3:8b -f /Volumes/*/TRAVEL_KIT/MODEL/ollama/Modelfile</pre>
+<p class="see"><b>If that fails too</b> and you have internet, this fetches it (5.2 GB):</p>
+<pre>ollama pull qwen3:8b</pre></div></section>
+
+<section class="step"><div class="num" aria-hidden="true">9</div><div><h3>Make one forecast</h3><p>Close other big programs first, and plug the Mac in. Your question goes between the quotation marks. Leave out exclamation marks.</p>
+<pre>bash ~/PricedIn/forecast.sh "Will the Reserve Bank of Australia cut its cash rate by 31 March 2027?"</pre>
+<p class="see"><b>You should see</b> DONE and a report in your browser. Nobody has timed it on a MacBook Air. Expect somewhere between 5 and 30 minutes; the Air has no fan and gets warm.</p>
+<p class="see"><b>If it says NO REPORT</b>, run it once more. A small model sometimes gives an answer that fails our checks, and we would rather show nothing than something broken.</p></div></section>
+
+<section class="step"><div class="num" aria-hidden="true">10</div><div><h3>Rehearse without internet</h3><p>Switch Wi-Fi off. Start the app again:</p>
+<pre>bash ~/PricedIn/app.sh</pre>
+<p class="see"><b>You should see</b> the same as in step 5. Now type a sentence into “Argue with it”, such as “I think the company will agree to sell”. The first answer is slow, because the model has to be loaded. If this works, you are ready.</p></div></section>
+
+<div class="level"><h2>What this kit cannot do</h2></div>
+<ul><li><b>It has no news.</b> Our news index is much too large for a small kit. A forecast made on the Mac uses past cases and market prices only, and its page says so. The forecasts that are already finished did use news.</li>
+<li><b>Its prices stand still.</b> They are from {{PRICES}}. A new forecast is made as if it were that day.</li>
+<li><b>The small AI makes mistakes.</b> In our tests it misread about one sentence in three. Check its suggestion, or choose the step yourself.</li>
+<li><b>It does not use a model of our own.</b> None of ours has passed its test yet. MODEL/OUR_OWN_MODEL is an empty place for it.</li>
+<li><b>It does not beat the markets.</b> It is an experimental student project, and not advice.</li></ul>
+
+<div class="level"><h2>If something goes wrong</h2></div>
+<div class="fix"><h3>The Mac says that a file is damaged or from an unidentified developer</h3><p>That should not happen with files from a stick. If it does, this line takes the mark off our folder only:</p><pre>xattr -dr com.apple.quarantine ~/PricedIn</pre></div>
+<div class="fix"><h3>You want to know if the copy on the stick is complete</h3><p>This reads all 5 GB and takes some minutes. No answer means that every file is right:</p><pre>cd /Volumes/*/TRAVEL_KIT &amp;&amp; shasum -a 256 -c MANIFEST.sha256 | grep -v OK</pre></div>
+<div class="fix"><h3>You want a clean start</h3><p>Drag the folder PricedIn from your home folder to the Bin, and begin at step 2. Changes that you saved in “Argue with it” go with it.</p></div>
+
+<div class="level"><h2>Putting the kit on a stick (on the Windows PC)</h2></div>
+<p>The stick must use the format exFAT. The common older format FAT32 refuses the model, because that file is larger than 4 GB. In Explorer, right-click the stick, choose Properties and read “File system”. If it is not exFAT, choose Format and exFAT. <b>Formatting erases everything on the stick.</b> Then drag the whole folder TRAVEL_KIT onto it, and use “Eject” before you pull it out.</p>
+<p class="dim">SIZES.txt shows how large each part is. MANIFEST.tsv lists every file with its size and its SHA-256, a kind of fingerprint.</p>
+<footer><p>Made by a student with a lot of help from AI. Commit {{COMMIT}}.</p></footer></main></html>

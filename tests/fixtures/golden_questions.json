@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-10-15",
+  "store": "pm.db snapshot data-2026-11-13",
+  "note": "expected_siblings must appear among the retrieved candidates (top-30 + sibling expansion). p_bounds are sanity bounds for the no-LLM answer, not truths.",
+  "questions": [
+    {"id": "g01", "type": "T1", "question": "Will there be a Russia x Ukraine ceasefire agreement by March 15, 2027?",
+     "expected_siblings": ["polymarket:4338144", "polymarket:3701687"], "expected_case": "structural", "expected_family": "ladder", "p_bounds": [0.265, 0.305]},
+    {"id": "g02", "type": "T1", "question": "Will the Israel x Iran ceasefire continue through November 20?",
+     "expected_siblings": ["polymarket:5339986", "polymarket:3902370"], "expected_case": "structural", "expected_family": "ladder", "p_bounds": [0.62, 0.725]},
+    {"id": "g03", "type": "T1", "question": "Will Trump be impeached by March 31, 2027?",
+     "expected_siblings": ["polymarket:568116", "polymarket:4595916"], "expected_case": "structural", "expected_family": "ladder", "p_bounds": [0.0265, 0.475]},
+    {"id": "g04", "type": "T2", "question": "Will Bitcoin dip to $27,500 by December 31, 2026?",
+     "expected_siblings": ["polymarket:701504", "polymarket:1339769"], "expected_case": "structural", "expected_family": "ladder", "p_bounds": [0.009, 0.015]},
+    {"id": "g05", "type": "T2", "question": "Will OpenAI's valuation hit $1.35T by December 31?",
+     "expected_siblings": ["polymarket:2299989", "polymarket:2299988"], "expected_case": "structural", "expected_family": "ladder", "p_bounds": [0.265, 0.71]},
+    {"id": "g06", "type": "T2", "question": "Will gold hit $5,500 by end of December?",
+     "expected_siblings": ["polymarket:3224927", "polymarket:1294368"], "expected_case": "structural", "expected_family": "ladder", "p_bounds": [0.045, 0.205]},
+    {"id": "g07", "type": "T3", "question": "Will the US enter a recession by the end of 2026?",
+     "expected_siblings": ["polymarket:609655"], "expected_case": "direct", "expected_family": "copy", "p_bounds": [0.07, 0.08]},
+    {"id": "g08", "type": "T4", "question": "Will there be no US recession by end of 2026?",
+     "expected_siblings": ["polymarket:609655"], "expected_case": "direct", "expected_family": "copy", "p_bounds": [0.92, 0.93]},
+    {"id": "g09", "type": "T5", "question": "Will someone other than Alexandria Ocasio-Cortez and Gavin Newsom win the 2028 US Presidential Election?",
+     "expected_siblings": ["polymarket:561231", "polymarket:561230"], "expected_case": "structural", "expected_family": "partition", "p_bounds": [0.7, 0.8]},
+    {"id": "g10", "type": "T5", "question": "Will someone other than Benjamin Netanyahu and Gadi Eizenkot be the next Prime Minister of Israel?",
+     "expected_siblings": ["polymarket:682705", "polymarket:682708"], "expected_case": "structural", "expected_family": "partition", "p_bounds": [0.15, 0.3]},
+    {"id": "g11", "type": "T6", "question": "Will both a Russia x Ukraine ceasefire agreement and a US recession happen by December 31, 2026?",
+     "expected_siblings": ["polymarket:2243897", "polymarket:609655"], "expected_case": "structural", "expected_family": "logic", "p_bounds": [0.0, 0.075]},
+    {"id": "g12", "type": "T7", "question": "Will a human land on Mars by 2030?",
+     "expected_siblings": [], "expected_case": "no_basis", "expected_family": null, "p_bounds": null}
+  ]
+}

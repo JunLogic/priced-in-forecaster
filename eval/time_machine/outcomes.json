@@ -1,0 +1,30 @@
+{
+ "KXTARIFFRATEPRC-26JUL01": {
+  "outcome": 0,
+  "settled": "2026-07-01"
+ },
+ "KXGABBARDOUT-26": {
+  "outcome": 1,
+  "settled": "2026-06-19"
+ },
+ "KXVIRGINIAREDISTRICTING-26": {
+  "outcome": 1,
+  "settled": "2026-04-22"
+ },
+ "KXLOSEPRIMARYHOUSED-26NOV03": {
+  "outcome": 1,
+  "settled": "2026-08-18"
+ },
+ "KXTXSENCOMBO-26NOV": {
+  "outcome": 1,
+  "settled": "2026-05-27"
+ },
+ "KXCABILLIONAIRETAX-26NOV03": {
+  "outcome": 1,
+  "settled": "2026-11-04"
+ },
+ "KXTARIFFRATEEU-26JUL01": {
+  "outcome": 1,
+  "settled": "2026-07-01"
+ }
+}

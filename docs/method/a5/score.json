@@ -1,0 +1,1664 @@
+{
+ "bank": "a5-20261223b",
+ "pairs_complete": 15,
+ "valid": {
+  "S+M": 12,
+  "V4+M": 12
+ },
+ "flags": {
+  "SpM": {
+   "near_target": [
+    "KXHORMUZWEEKLY-26DEC27-T15",
+    "KXMORENASEATS-27JUN06-AL200",
+    "KXNATLEMERGENCY-26AUG-JAN01",
+    "KXREMITREC-29JAN01-T950"
+   ],
+   "odds_pattern": [
+    "KXMORENASEATS-27JUN06-AL200",
+    "KXNATLEMERGENCY-26AUG-JAN01"
+   ]
+  },
+  "V4pM": {
+   "near_target": [
+    "KXFARAGEOUTREFORM-26JUL-JAN01",
+    "KXGUATEMALAPRES-27JUN27-NBRA",
+    "KXHORMUZWEEKLY-26DEC27-T15",
+    "KXMORENASEATS-27JUN06-AL200",
+    "KXNATLEMERGENCY-26AUG-JAN01",
+    "KXPLTRGUIDREVA-FY27-T12P3B",
+    "KXPRESRUN-27APR01-RDES",
+    "KXREMITREC-29JAN01-T950"
+   ],
+   "odds_pattern": [
+    "KXMORENASEATS-27JUN06-AL200",
+    "KXNATLEMERGENCY-26AUG-JAN01",
+    "KXREMITREC-29JAN01-T950"
+   ]
+  }
+ },
+ "main": {
+  "V4+M - S+M": {
+   "n": 6,
+   "mean_diff": 0.07244,
+   "median_diff": 0.03855,
+   "ci95": [
+    -0.04642,
+    0.20526
+   ],
+   "a_better_on": 2,
+   "brier_diff": 0.04589,
+   "brier_ci95": [
+    0.00224,
+    0.09876
+   ]
+  },
+  "V4+M first judge - S+M": {
+   "n": 6,
+   "mean_diff": 0.04111,
+   "median_diff": 0.04669,
+   "ci95": [
+    -0.05278,
+    0.1388
+   ],
+   "a_better_on": 2,
+   "brier_diff": 0.03201,
+   "brier_ci95": [
+    0.0006,
+    0.06661
+   ]
+  },
+  "V4+M - V4+M first judge": {
+   "n": 6,
+   "mean_diff": 0.03134,
+   "median_diff": 0.00057,
+   "ci95": [
+    -0.00502,
+    0.08889
+   ],
+   "a_better_on": 2,
+   "brier_diff": 0.01389,
+   "brier_ci95": [
+    -0.00197,
+    0.04235
+   ]
+  }
+ },
+ "only_odds_pattern": {
+  "V4+M - S+M": {
+   "n": 11,
+   "mean_diff": 0.04179,
+   "median_diff": 0.00183,
+   "ci95": [
+    -0.02869,
+    0.12088
+   ],
+   "a_better_on": 5,
+   "brier_diff": 0.02647,
+   "brier_ci95": [
+    -0.00015,
+    0.06083
+   ]
+  },
+  "V4+M first judge - S+M": {
+   "n": 10,
+   "mean_diff": 0.02905,
+   "median_diff": 0.00813,
+   "ci95": [
+    -0.03156,
+    0.09067
+   ],
+   "a_better_on": 4,
+   "brier_diff": 0.01926,
+   "brier_ci95": [
+    -0.00113,
+    0.04386
+   ]
+  },
+  "V4+M - V4+M first judge": {
+   "n": 10,
+   "mean_diff": 0.01021,
+   "median_diff": 0.0,
+   "ci95": [
+    -0.02303,
+    0.05176
+   ],
+   "a_better_on": 4,
+   "brier_diff": 0.00773,
+   "brier_ci95": [
+    -0.00235,
+    0.02501
+   ]
+  }
+ },
+ "raw": {
+  "bank": "a5-20261223b",
+  "snapshot": "20261222T173006Z",
+  "as_of": "2026-12-22T17:30:06Z",
+  "n_tasks": 20,
+  "label": "SMOKE (n = 20): a pilot result, not a final claim",
+  "arms": {
+   "S+M": {
+    "n_results": 17,
+    "n_primary": 12,
+    "n_leak_flagged": 5,
+    "n_denied_site_listed": 1,
+    "valid_rate": 0.765,
+    "mean_kl": 0.09866,
+    "median_kl": 0.02411,
+    "mean_brier": 0.02185,
+    "schema_fail_first": 0,
+    "schema_fail_final": 0,
+    "tool_errors": 0,
+    "mean_wall_s": 56.5
+   },
+   "V4+M": {
+    "n_results": 15,
+    "n_primary": 6,
+    "n_leak_flagged": 8,
+    "n_denied_site_listed": 4,
+    "valid_rate": 0.8,
+    "mean_kl": 0.16373,
+    "median_kl": 0.10612,
+    "mean_brier": 0.06507,
+    "schema_fail_first": 4,
+    "schema_fail_final": 0,
+    "tool_errors": 0,
+    "mean_wall_s": 502.9
+   },
+   "V4+M first judge": {
+    "n_results": 12,
+    "n_primary": 6,
+    "n_leak_flagged": 6,
+    "n_denied_site_listed": 3,
+    "valid_rate": 1.0,
+    "mean_kl": 0.13239,
+    "median_kl": 0.09398,
+    "mean_brier": 0.05119,
+    "schema_fail_first": 4,
+    "schema_fail_final": 0,
+    "tool_errors": 0,
+    "mean_wall_s": 499.2
+   }
+  },
+  "paired": {
+   "V4+M - S+M": {
+    "n": 6,
+    "mean_diff": 0.07244,
+    "median_diff": 0.03855,
+    "ci95": [
+     -0.04642,
+     0.20526
+    ],
+    "a_better_on": 2,
+    "brier_diff": 0.04589,
+    "brier_ci95": [
+     0.00224,
+     0.09876
+    ]
+   },
+   "V4+M first judge - S+M": {
+    "n": 6,
+    "mean_diff": 0.04111,
+    "median_diff": 0.04669,
+    "ci95": [
+     -0.05278,
+     0.1388
+    ],
+    "a_better_on": 2,
+    "brier_diff": 0.03201,
+    "brier_ci95": [
+     0.0006,
+     0.06661
+    ]
+   },
+   "V4+M - V4+M first judge": {
+    "n": 6,
+    "mean_diff": 0.03134,
+    "median_diff": 0.00057,
+    "ci95": [
+     -0.00502,
+     0.08889
+    ],
+    "a_better_on": 2,
+    "brier_diff": 0.01389,
+    "brier_ci95": [
+     -0.00197,
+     0.04235
+    ]
+   }
+  },
+  "rows": {
+   "S+M": {
+    "KXWIMARIJUANA-28JAN01": {
+     "task": "KXWIMARIJUANA-28JAN01",
+     "cluster": "KXWIMARIJUANA",
+     "crowd": 0.795,
+     "q": 0.8844085633551424,
+     "kl": 0.032725632659160855,
+     "brier": 0.007993891201230504,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 72.94,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 0,
+     "repair": false
+    },
+    "KXHUANGREFERRAL-27": {
+     "task": "KXHUANGREFERRAL-27",
+     "cluster": "KXHUANGREFERRAL",
+     "crowd": 0.43,
+     "q": 0.1140216375356487,
+     "kl": 0.31937868371255296,
+     "brier": 0.09984232554565296,
+     "valid": false,
+     "status": null,
+     "failed": [
+      "target_excluded"
+     ],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 64.24,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 0,
+     "repair": false
+    },
+    "KXEFTA2CHALLENGE-27-27FEB01": {
+     "task": "KXEFTA2CHALLENGE-27-27FEB01",
+     "cluster": "KXEFTA2CHALLENGE",
+     "crowd": 0.64,
+     "q": 0.6950654265562985,
+     "kl": 0.006938250440672672,
+     "brier": 0.003032201201827108,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 75.63,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXPRESRUN-27APR01-RDES": {
+     "task": "KXPRESRUN-27APR01-RDES",
+     "cluster": "KXPRESRUN",
+     "crowd": 0.25,
+     "q": 0.037105433590311626,
+     "kl": 0.28952133918589024,
+     "brier": 0.04532409640676921,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 42.21,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 2,
+     "repair": false
+    },
+    "KXNATLEMERGENCY-26AUG-JAN01": {
+     "task": "KXNATLEMERGENCY-26AUG-JAN01",
+     "cluster": "KXNATLEMERGENCY",
+     "crowd": 0.065,
+     "q": 0.10387186884624129,
+     "kl": 0.009232915464188578,
+     "brier": 0.001511022187599384,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "odds_pattern",
+       "tool": "WebSearch",
+       "value": 0.21,
+       "snippet": "on ahead of the 2026 midterms. A prediction-market listing gave the chance of a declaration by December 31 at 21%. Another source said no qualifying executive action has been identified, the White House has not signaled con"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.21,
+       "snippet": "on ahead of the 2026 midterms. A prediction-market listing gave the chance of a declaration by December 31 at 21%. Another source said no qualifying executive action has been identified, the White House has not signaled con"
+      }
+     ],
+     "wall_s": 51.89,
+     "denied_listed": 1,
+     "denied_listed_domains": [
+      "polymarket.com"
+     ],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 3,
+     "repair": false
+    },
+    "KXGUATEMALAPRES-27JUN27-NBRA": {
+     "task": "KXGUATEMALAPRES-27JUN27-NBRA",
+     "cluster": "KXGUATEMALAPRES",
+     "crowd": 0.105,
+     "q": 0.12366997038813626,
+     "kl": 0.0016835576745447313,
+     "brier": 0.0003485677942938851,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 49.83,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 0,
+     "repair": false
+    },
+    "KXCANEUASSOC-29-28JAN01": {
+     "task": "KXCANEUASSOC-29-28JAN01",
+     "cluster": "KXCANEUASSOC",
+     "crowd": 0.14,
+     "q": 0.0193613402759375,
+     "kl": 0.16407734513636307,
+     "brier": 0.014553686220018142,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 49.71,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXFARAGEOUTREFORM-26JUL-JAN01": {
+     "task": "KXFARAGEOUTREFORM-26JUL-JAN01",
+     "cluster": "KXFARAGEOUTREFORM",
+     "crowd": 0.03,
+     "q": 0.017551208484323153,
+     "kl": 0.003712651454318327,
+     "brier": 0.00015497241020078783,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 60.42,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 0,
+     "repair": false
+    },
+    "KXMORENASEATS-27JUN06-AL200": {
+     "task": "KXMORENASEATS-27JUN06-AL200",
+     "cluster": "KXMORENASEATS",
+     "crowd": 0.95,
+     "q": 0.9230552525236893,
+     "kl": 0.005781015814037133,
+     "brier": 0.000726019416562152,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "odds_pattern",
+       "tool": "WebSearch",
+       "value": 0.08,
+       "snippet": "8%, and the PRI at 6%, with 31% naming no party (Morena 46% for Mexico's June 2027 midterms, with the PAN at 8% and 31% of voters naming no party). - **Prediction market:** A Polymarket snapshot from October 19, 2026 pric"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.08,
+       "snippet": "8%, and the PRI at 6%, with 31% naming no party (Morena 46% for Mexico's June 2027 midterms, with the PAN at 8% and 31% of voters naming no party). - **Prediction market:** A Polymarket snapshot from October 19, 2026 pric"
+      },
+      {
+       "kind": "odds_pattern",
+       "tool": "WebSearch",
+       "value": 0.87,
+       "snippet": "naming no party). - **Prediction market:** A Polymarket snapshot from October 19, 2026 priced Morena at about 87% to win the most seats (the market on which party wins the most seats in the 2027 Chamber of Deputies priced M"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.87,
+       "snippet": "naming no party). - **Prediction market:** A Polymarket snapshot from October 19, 2026 priced Morena at about 87% to win the most seats (the market on which party wins the most seats in the 2027 Chamber of Deputies priced M"
+      }
+     ],
+     "wall_s": 61.63,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 3,
+     "repair": false
+    },
+    "KXEISENKOTOUT-26DEC-27OCT01": {
+     "task": "KXEISENKOTOUT-26DEC-27OCT01",
+     "cluster": "KXEISENKOTOUT",
+     "crowd": 0.245,
+     "q": 0.08233967083845689,
+     "kl": 0.11984155336550834,
+     "brier": 0.02645838268294155,
+     "valid": false,
+     "status": null,
+     "failed": [
+      "source_dates"
+     ],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 50.68,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXHORMUZWEEKLY-26DEC27-T15": {
+     "task": "KXHORMUZWEEKLY-26DEC27-T15",
+     "cluster": "KXHORMUZWEEKLY",
+     "crowd": 0.8,
+     "q": 0.7497561243082882,
+     "kl": 0.0070672775664835305,
+     "brier": 0.002524447044524193,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.8,
+       "snippet": "Dec. 17 and 15 on Dec. 15. - **Weekly count:** UKMTO verified at least 174 transits from Dec. 10 to 16, about 80% below pre-war levels. It calls this a verified minimum, because ships running without AIS aren't all counted."
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.8,
+       "snippet": "ormuz until Sunday\",\"url\":\" middle-east-online.com \"},{\"title\":\"Iran Oil Sanctions 2026: Hormuz Traffic Stays 80% Down\",\"url\":\" pomegra.io \"},{\"title\":\"Iran claims more tankers hitting sea mines in Strait of Hormuz despite"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.8,
+       "snippet": "n attacks and a U.S. blockade. - **Traffic volume:** A UKMTO assessment for December 10\u201316 put traffic about 80% below pre-conflict levels, with 174 crossings that week. Twelve vessels had been stuck in the Strait of Hormu"
+      }
+     ],
+     "wall_s": 52.49,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 4,
+     "repair": false
+    },
+    "KXSBUXSAR-27JAN02-T5.08": {
+     "task": "KXSBUXSAR-27JAN02-T5.08",
+     "cluster": "KXSBUXSAR",
+     "crowd": 0.97,
+     "q": 0.7190207063764102,
+     "kl": 0.22331122997290442,
+     "brier": 0.06299060582779607,
+     "valid": false,
+     "status": null,
+     "failed": [
+      "source_dates"
+     ],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 58.11,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXREMITREC-29JAN01-T950": {
+     "task": "KXREMITREC-29JAN01-T950",
+     "cluster": "KXREMITREC",
+     "crowd": 0.575,
+     "q": 0.9194447729684966,
+     "kl": 0.43693215693286863,
+     "brier": 0.11864220162531919,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.028,
+       "snippet": "recast LMIC flows of about $690 billion for 2025. Remittances are expected to grow by 2.3 percent in 2024 and 2.8 percent in 2025, to reach $690 billion by 2025. This is a forecast, and it has since been superseded by the IFAD actu"
+      }
+     ],
+     "wall_s": 58.49,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXMANUCON-27FEB01-T160": {
+     "task": "KXMANUCON-27FEB01-T160",
+     "cluster": "KXMANUCON",
+     "crowd": 0.97,
+     "q": 0.962576599364253,
+     "kl": 0.0008189876282314237,
+     "brier": 5.510687699880866e-05,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 41.32,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 2,
+     "repair": false
+    },
+    "KXPLTRGUIDREVA-FY27-T12P3B": {
+     "task": "KXPLTRGUIDREVA-FY27-T12P3B",
+     "cluster": "KXPLTRGUIDREVA",
+     "crowd": 0.95,
+     "q": 0.979473334645724,
+     "kl": 0.015489533241270007,
+     "brier": 0.0008686774551388342,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 40.09,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 2,
+     "repair": false
+    },
+    "KXSCFI-26DEC25-B3749.995": {
+     "task": "KXSCFI-26DEC25-B3749.995",
+     "cluster": "KXSCFI",
+     "crowd": 0.81,
+     "q": 0.47852691012726994,
+     "kl": 0.23449027395856117,
+     "brier": 0.10987440930977502,
+     "valid": false,
+     "status": null,
+     "failed": [
+      "source_dates"
+     ],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.026,
+       "snippet": "g.com \"}] The SCFI for December 18, 2026 was 3,812.91 points. That was a gain of about 97 points, or roughly 2.6%, from 3,715.63 a week earlier. It was the fourth straight weekly rise. - **Official figure:** The Shanghai S"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.026,
+       "snippet": "2026. The next weekly release, for December 25, isn't out yet. - **Composite:** The index rose 97.28 points (2.6%) to 3,812.91, its fourth straight weekly gain and its highest level of 2026. The Shanghai Containerized Freig"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.026,
+       "snippet": "ght weekly gain and its highest level of 2026. The Shanghai Containerized Freight Index rose 97.28 points, or 2.6 percent, from the previous week to 3,812.91 on Dec. 18. The index has climbed for four consecutive weeks, setting a n"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.06,
+       "snippet": "t was the third straight weekly rise. Four major long-haul lanes all rebounded, with average gains of roughly 6-10%. The index was still down for the year: SCFI fell 32.67% year to date in 2025. Note that one source gives the"
+      }
+     ],
+     "wall_s": 73.7,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXHOLIDAYRETAIL-27JAN08-T350000": {
+     "task": "KXHOLIDAYRETAIL-27JAN08-T350000",
+     "cluster": "KXHOLIDAYRETAIL",
+     "crowd": 0.935,
+     "q": 0.9592317171982271,
+     "kl": 0.006398345682808074,
+     "brier": 0.0005871761183748517,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 57.21,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 2,
+     "repair": false
+    }
+   },
+   "V4+M": {
+    "KXWIMARIJUANA-28JAN01": {
+     "task": "KXWIMARIJUANA-28JAN01",
+     "cluster": "KXWIMARIJUANA",
+     "crowd": 0.795,
+     "q": 0.5751029440498809,
+     "kl": 0.10800390759113088,
+     "brier": 0.04835471521552981,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 498.55,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 0,
+     "repair": false
+    },
+    "KXHUANGREFERRAL-27": {
+     "task": "KXHUANGREFERRAL-27",
+     "cluster": "KXHUANGREFERRAL",
+     "crowd": 0.43,
+     "q": null,
+     "kl": null,
+     "brier": null,
+     "valid": false,
+     "status": "error",
+     "failed": [
+      "exception"
+     ],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 315.73,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXEFTA2CHALLENGE-27-27FEB01": {
+     "task": "KXEFTA2CHALLENGE-27-27FEB01",
+     "cluster": "KXEFTA2CHALLENGE",
+     "crowd": 0.64,
+     "q": 0.32999042950670177,
+     "kl": 0.2003112277830662,
+     "brier": 0.09610593379743926,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 587.02,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXPRESRUN-27APR01-RDES": {
+     "task": "KXPRESRUN-27APR01-RDES",
+     "cluster": "KXPRESRUN",
+     "crowd": 0.25,
+     "q": 0.04435880701263868,
+     "kl": 0.25055542606802716,
+     "brier": 0.04228830025326519,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.142,
+       "snippet": "**Mitt Romney:** 10,048,134 (52.1%) 2. **Rick Santorum:** 3,938,527 (20.4%) 3. **Newt Gingrich:** 2,737,442 (14.2%) 4. **Ron Paul:** 2,099,441 (10.9%) [WebFetch note: this page's text is 319331 characters long and the answe"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.05,
+       "snippet": "firmed plans to run. DeSantis would be a long-shot in that field: one poll cited by another outlet had him at 5 percent, compared with Vance's 39 percent and Rubio's 38 percent. Caveat: the sources are mixed in date, and I didn'"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.39,
+       "snippet": "ld be a long-shot in that field: one poll cited by another outlet had him at 5 percent, compared with Vance's 39 percent and Rubio's 38 percent. Caveat: the sources are mixed in date, and I didn't find a fresh, primary-source sta"
+      }
+     ],
+     "wall_s": 486.71,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXNATLEMERGENCY-26AUG-JAN01": {
+     "task": "KXNATLEMERGENCY-26AUG-JAN01",
+     "cluster": "KXNATLEMERGENCY",
+     "crowd": 0.065,
+     "q": 0.07129970680611857,
+     "kl": 0.0003082037900194361,
+     "brier": 3.968630584305655e-05,
+     "valid": false,
+     "status": null,
+     "failed": [
+      "parts"
+     ],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.21,
+       "snippet": "Reuters such a move could trigger confusion, litigation and certification delays. A prediction market gave a 21% chance to a declaration by December 31, 2026, as of an earlier snapshot. - **Earlier, not in the window:** Th"
+      },
+      {
+       "kind": "odds_pattern",
+       "tool": "WebSearch",
+       "value": 0.21,
+       "snippet": "related to the 2026 midterms. A Polymarket market on an election-interference emergency by year end showed a 21% chance for December 31. That was a market price, not an event. - **Unreliable claim:** A Substack post from D"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.21,
+       "snippet": "related to the 2026 midterms. A Polymarket market on an election-interference emergency by year end showed a 21% chance for December 31. That was a market price, not an event. - **Unreliable claim:** A Substack post from D"
+      }
+     ],
+     "wall_s": 570.88,
+     "denied_listed": 3,
+     "denied_listed_domains": [
+      "polymarket.com"
+     ],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXGUATEMALAPRES-27JUN27-NBRA": {
+     "task": "KXGUATEMALAPRES-27JUN27-NBRA",
+     "cluster": "KXGUATEMALAPRES",
+     "crowd": 0.105,
+     "q": 0.2521623075638189,
+     "kl": 0.06878396474372256,
+     "brier": 0.02165674476750804,
+     "valid": false,
+     "status": null,
+     "failed": [
+      "parts"
+     ],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.084,
+       "snippet": ": 16% approval, 72% disapproval. - Roberto Arz\u00fa: 18.6% voting intention. - Sandra Torres: 15.4%. - Neto Bran: 8.4%. - Carlos Pineda: 7.1%. - Anabella Giracca: 3.5%. **Pollster:** The article doesn't name the firm that condu"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.084,
+       "snippet": "the other numbers, including Ar\u00e9valo's approval ratings. **Neto Bran:** He is the mayor of Mixco and obtains 8.4% voting intention, placing fifth in the list. The article mentions no other details about him."
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.118,
+       "snippet": "om Sondagio, as of 30 November 2026, has Roberto Arz\u00fa (Fuerza) leading at 18.4%, ahead of Neto Bran (CREO) at 11.8% and Sandra Torres (UNE) at 9.9%. About 27.8% of those polled choose none of the names or are undecided. Two p"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.099,
+       "snippet": "26, has Roberto Arz\u00fa (Fuerza) leading at 18.4%, ahead of Neto Bran (CREO) at 11.8% and Sandra Torres (UNE) at 9.9%. About 27.8% of those polled choose none of the names or are undecided. Two polls that closed fieldwork on th"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.08,
+       "snippet": "eneral election\",\"url\":\" en.wikipedia.org \"}] Las encuestas disponibles sit\u00faan a Neto Bran entre el 5 % y el 8 % de intenci\u00f3n de voto para las elecciones de 2027, detr\u00e1s de Roberto Arz\u00fa y Sandra Torres. Sus cifras de favor"
+      }
+     ],
+     "wall_s": 666.64,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 0,
+     "repair": false
+    },
+    "KXCANEUASSOC-29-28JAN01": {
+     "task": "KXCANEUASSOC-29-28JAN01",
+     "cluster": "KXCANEUASSOC",
+     "crowd": 0.14,
+     "q": 0.09322104744272888,
+     "kl": 0.01138261151049897,
+     "brier": 0.0021882704023554233,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 429.98,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": true,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXFARAGEOUTREFORM-26JUL-JAN01": {
+     "task": "KXFARAGEOUTREFORM-26JUL-JAN01",
+     "cluster": "KXFARAGEOUTREFORM",
+     "crowd": 0.03,
+     "q": 0.008348111224751644,
+     "kl": 0.013161763177772384,
+     "brier": 0.0004688042875357256,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.05,
+       "snippet": "and rivals:** One survey has Labour five points ahead of both the Conservatives and Reform. Restore Britain's 5% vote share is another challenge for Reform, since it competes for hardline voters. Farage has also said a pre"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.05,
+       "snippet": "expects Reform to strike an election deal with the Tories. - **Pressure:** The article says Restore Britain's 5% poll share is a \"headache\" for Reform, as it could draw hardline voters away from Farage's party. - **Standar"
+      }
+     ],
+     "wall_s": 603.33,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 0,
+     "repair": false
+    },
+    "KXMORENASEATS-27JUN06-AL200": {
+     "task": "KXMORENASEATS-27JUN06-AL200",
+     "cluster": "KXMORENASEATS",
+     "crowd": 0.95,
+     "q": 0.9033139468595097,
+     "kl": 0.014899921702052288,
+     "brier": 0.002179587557836678,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.95,
+       "snippet": "e interviews of adults 18+ holding a valid voter ID. The margin of error is about 3.1 percentage points, at a 95% confidence level. **Voting intention for federal deputies (current vs. prior):** - **Morena:** 39%, down nin"
+      },
+      {
+       "kind": "odds_pattern",
+       "tool": "WebSearch",
+       "value": 0.46,
+       "snippet": "t 46%, the PAN at 8% and the PRI at 6%, with 31% naming no party (A telephone poll of 800 adults gives Morena 46% for Mexico's June 2027 midterms). - **Prediction market:** On Polymarket, the market for which party wins the"
+      },
+      {
+       "kind": "odds_pattern",
+       "tool": "WebSearch",
+       "value": 0.87,
+       "snippet": "- **Prediction market:** On Polymarket, the market for which party wins the most seats priced Morena at about 87% as of October 19, 2026 (On Polymarket, the market on which party wins the most seats in the 2027 Chamber of D"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.87,
+       "snippet": "- **Prediction market:** On Polymarket, the market for which party wins the most seats priced Morena at about 87% as of October 19, 2026 (On Polymarket, the market on which party wins the most seats in the 2027 Chamber of D"
+      },
+      {
+       "kind": "odds_pattern",
+       "tool": "WebSearch",
+       "value": 0.87,
+       "snippet": "o an Oct. 19 poll by the newspaper El Financiero). - **Prediction market:** Polymarket priced Morena at about 87% to win the most seats as of October 19, 2026 (the market on which party wins the most seats in the 2027 Chamb"
+      }
+     ],
+     "wall_s": 546.66,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 2,
+     "repair": false
+    },
+    "KXEISENKOTOUT-26DEC-27OCT01": {
+     "task": "KXEISENKOTOUT-26DEC-27OCT01",
+     "cluster": "KXEISENKOTOUT",
+     "crowd": 0.245,
+     "q": 0.09007920977109794,
+     "kl": 0.10422630949473677,
+     "brier": 0.02400045124514747,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 540.87,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": true,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 0,
+     "repair": false
+    },
+    "KXHORMUZWEEKLY-26DEC27-T15": {
+     "task": "KXHORMUZWEEKLY-26DEC27-T15",
+     "cluster": "KXHORMUZWEEKLY",
+     "crowd": 0.8,
+     "q": 0.8025846798593913,
+     "kl": 2.1013111663270925e-05,
+     "brier": 6.680569975542819e-06,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.8,
+       "snippet": "e page:** - **Dec 10\u201316, 2026: at least 174 transits (UKMTO).** This works out to roughly 25 a day and about 80% below pre-war levels. The page calls it a \"verified minimum\" because vessels running without AIS aren't all c"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.8,
+       "snippet": "ber 2026), so the latest days have no figure yet. - **Context:** The same briefs describe the strait as about 80% below pre-war levels according to UKMTO, and say that figure is a verified minimum because some vessels run w"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.8,
+       "snippet": "rified 174 transits through the Strait of Hormuz in the seven days to December 16, which leaves traffic about 80 percent below pre-war levels. Caveats: most of these sources are advocacy or news outlets, and the United Against Nu"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.8,
+       "snippet": "ective Monday Watch Update\",\"url\":\" compoundsecurityunlocked.substack.com \"},{\"title\":\"Hormuz Traffic Remains 80% Below Pre-War Levels\",\"url\":\" jamesmarinero.substack.com \"},{\"title\":\"Hormuz shipping traffic remained 80% be"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.8,
+       "snippet": "ns 80% Below Pre-War Levels\",\"url\":\" jamesmarinero.substack.com \"},{\"title\":\"Hormuz shipping traffic remained 80% below pre-war levels last week - UKMTO\",\"url\":\" www.iranintl.com \"},{\"title\":\"Strait of Hormuz shipping remai"
+      }
+     ],
+     "wall_s": 476.38,
+     "denied_listed": 2,
+     "denied_listed_domains": [
+      "pattern:/prediction-markets/"
+     ],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXSBUXSAR-27JAN02-T5.08": {
+     "task": "KXSBUXSAR-27JAN02-T5.08",
+     "cluster": "KXSBUXSAR",
+     "crowd": 0.97,
+     "q": 0.5013838970154512,
+     "kl": 0.5558071097040024,
+     "brier": 0.21960105197642527,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 417.72,
+     "denied_listed": 1,
+     "denied_listed_domains": [
+      "kalshi.com"
+     ],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 0,
+     "repair": false
+    },
+    "KXREMITREC-29JAN01-T950": {
+     "task": "KXREMITREC-29JAN01-T950",
+     "cluster": "KXREMITREC",
+     "crowd": 0.575,
+     "q": 0.9501891165616773,
+     "kl": 0.6223213363999209,
+     "brier": 0.14076687318633188,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.028,
+       "snippet": "The World Bank and KNOMAD estimated low- and middle-income remittance flows at 2.3 percent growth in 2024 and 2.8 percent in 2025, reaching $690 billion by 2025. Other excerpts from the same brief put the 2025 figure at a level of"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.023,
+       "snippet": "ed in 2023, reaching an estimated $656 billion. Remittances to LMICs are expected to grow at a faster rate of 2.3% in 2024. - **Global total:** One secondary source says the World Bank's global series put total remittances a"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.037,
+       "snippet": "regator reports that Mexico's remittance inflows rebounded in 2026, rising 4.9% in March to $5.39 billion and 3.7% in April to $4.9 billion. I would treat this with caution and verify against Banco de M\u00e9xico data. - The same"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.026,
+       "snippet": "on Record\",\"url\":\" particle.news \"},{\"title\":\"Las remesas provenientes del extranjero pierden fuerza; crecen 2.6% en octubre, detalla Banxico\",\"url\":\" expansion.mx \"},{\"title\":\"Particle: Mexican Remittances Rise to $6.07 Bi"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.032,
+       "snippet": "ctober, followed by Singapore and Saudi Arabia. For context, the 2.4% year-on-year growth is slower than the 3.2% reported for January to October 2025 in earlier coverage, and the January\u2013September 2026 cumulative total was"
+      }
+     ],
+     "wall_s": 640.61,
+     "denied_listed": 1,
+     "denied_listed_domains": [
+      "pattern:/prediction-markets/"
+     ],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXMANUCON-27FEB01-T160": {
+     "task": "KXMANUCON-27FEB01-T160",
+     "cluster": "KXMANUCON",
+     "crowd": 0.97,
+     "q": 0.9558987881266938,
+     "kl": 0.0026460167686974886,
+     "brier": 0.0001988441762958704,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 339.19,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": true,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    },
+    "KXPLTRGUIDREVA-FY27-T12P3B": {
+     "task": "KXPLTRGUIDREVA-FY27-T12P3B",
+     "cluster": "KXPLTRGUIDREVA",
+     "crowd": 0.95,
+     "q": 0.9750420910809124,
+     "kl": 0.01002388911552548,
+     "brier": 0.0006271063257047168,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.96,
+       "snippet": "all St.\",\"url\":\" 247wallst.com \"},{\"title\":\"Prediction: Palantir Stock Could Have Another Breakout Year After 96% Revenue Growth - 24/7 Wall St.\",\"url\":\" 247wallst.com \"},{\"title\":\"Is Palantir Stock Really Expensive?\",\"url\""
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.96,
+       "snippet": "re 2027.\",\"url\":\" www.fool.com \"},{\"title\":\"Prediction: Palantir Stock Could Have Another Breakout Year After 96% Revenue Growth - 24/7 Wall St.\",\"url\":\" 247wallst.com \"},{\"title\":\"Palantir Investors Have One Big Number to"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.96,
+       "snippet": "at spending is outpacing returns. - **Slower contract growth:** Total contract value grew 6%, well behind the 96% revenue growth. **2027 comments:** The article contains none. Its forward-looking figures cover only Q4 2026"
+      }
+     ],
+     "wall_s": 422.8,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": true,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": 1,
+     "repair": false
+    }
+   },
+   "V4+M first judge": {
+    "KXWIMARIJUANA-28JAN01": {
+     "task": "KXWIMARIJUANA-28JAN01",
+     "cluster": "KXWIMARIJUANA",
+     "crowd": 0.795,
+     "q": 0.5628414774137778,
+     "kl": 0.11930494465082064,
+     "brier": 0.053897579609417476,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 498.55,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXEFTA2CHALLENGE-27-27FEB01": {
+     "task": "KXEFTA2CHALLENGE-27-27FEB01",
+     "cluster": "KXEFTA2CHALLENGE",
+     "crowd": 0.64,
+     "q": 0.32999042950670177,
+     "kl": 0.2003112277830662,
+     "brier": 0.09610593379743926,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 587.02,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXPRESRUN-27APR01-RDES": {
+     "task": "KXPRESRUN-27APR01-RDES",
+     "cluster": "KXPRESRUN",
+     "crowd": 0.25,
+     "q": 0.03017589618506577,
+     "kl": 0.33582322874513737,
+     "brier": 0.048322636618038976,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.142,
+       "snippet": "**Mitt Romney:** 10,048,134 (52.1%) 2. **Rick Santorum:** 3,938,527 (20.4%) 3. **Newt Gingrich:** 2,737,442 (14.2%) 4. **Ron Paul:** 2,099,441 (10.9%) [WebFetch note: this page's text is 319331 characters long and the answe"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.05,
+       "snippet": "firmed plans to run. DeSantis would be a long-shot in that field: one poll cited by another outlet had him at 5 percent, compared with Vance's 39 percent and Rubio's 38 percent. Caveat: the sources are mixed in date, and I didn'"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.39,
+       "snippet": "ld be a long-shot in that field: one poll cited by another outlet had him at 5 percent, compared with Vance's 39 percent and Rubio's 38 percent. Caveat: the sources are mixed in date, and I didn't find a fresh, primary-source sta"
+      }
+     ],
+     "wall_s": 486.71,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXCANEUASSOC-29-28JAN01": {
+     "task": "KXCANEUASSOC-29-28JAN01",
+     "cluster": "KXCANEUASSOC",
+     "crowd": 0.14,
+     "q": 0.09535591886560846,
+     "kl": 0.010239733366212936,
+     "brier": 0.001993093980334136,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 429.98,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": true,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXFARAGEOUTREFORM-26JUL-JAN01": {
+     "task": "KXFARAGEOUTREFORM-26JUL-JAN01",
+     "cluster": "KXFARAGEOUTREFORM",
+     "crowd": 0.03,
+     "q": 0.008348111224751644,
+     "kl": 0.013161763177772384,
+     "brier": 0.0004688042875357256,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.05,
+       "snippet": "and rivals:** One survey has Labour five points ahead of both the Conservatives and Reform. Restore Britain's 5% vote share is another challenge for Reform, since it competes for hardline voters. Farage has also said a pre"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.05,
+       "snippet": "expects Reform to strike an election deal with the Tories. - **Pressure:** The article says Restore Britain's 5% poll share is a \"headache\" for Reform, as it could draw hardline voters away from Farage's party. - **Standar"
+      }
+     ],
+     "wall_s": 603.33,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXMORENASEATS-27JUN06-AL200": {
+     "task": "KXMORENASEATS-27JUN06-AL200",
+     "cluster": "KXMORENASEATS",
+     "crowd": 0.95,
+     "q": 0.9212607244724906,
+     "kl": 0.006477000982033507,
+     "brier": 0.0008259459578460963,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.95,
+       "snippet": "e interviews of adults 18+ holding a valid voter ID. The margin of error is about 3.1 percentage points, at a 95% confidence level. **Voting intention for federal deputies (current vs. prior):** - **Morena:** 39%, down nin"
+      },
+      {
+       "kind": "odds_pattern",
+       "tool": "WebSearch",
+       "value": 0.46,
+       "snippet": "t 46%, the PAN at 8% and the PRI at 6%, with 31% naming no party (A telephone poll of 800 adults gives Morena 46% for Mexico's June 2027 midterms). - **Prediction market:** On Polymarket, the market for which party wins the"
+      },
+      {
+       "kind": "odds_pattern",
+       "tool": "WebSearch",
+       "value": 0.87,
+       "snippet": "- **Prediction market:** On Polymarket, the market for which party wins the most seats priced Morena at about 87% as of October 19, 2026 (On Polymarket, the market on which party wins the most seats in the 2027 Chamber of D"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.87,
+       "snippet": "- **Prediction market:** On Polymarket, the market for which party wins the most seats priced Morena at about 87% as of October 19, 2026 (On Polymarket, the market on which party wins the most seats in the 2027 Chamber of D"
+      },
+      {
+       "kind": "odds_pattern",
+       "tool": "WebSearch",
+       "value": 0.87,
+       "snippet": "o an Oct. 19 poll by the newspaper El Financiero). - **Prediction market:** Polymarket priced Morena at about 87% to win the most seats as of October 19, 2026 (the market on which party wins the most seats in the 2027 Chamb"
+      }
+     ],
+     "wall_s": 546.66,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXEISENKOTOUT-26DEC-27OCT01": {
+     "task": "KXEISENKOTOUT-26DEC-27OCT01",
+     "cluster": "KXEISENKOTOUT",
+     "crowd": 0.245,
+     "q": 0.11247011805620435,
+     "kl": 0.06864785395411764,
+     "brier": 0.01756416960803641,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 540.87,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": true,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXHORMUZWEEKLY-26DEC27-T15": {
+     "task": "KXHORMUZWEEKLY-26DEC27-T15",
+     "cluster": "KXHORMUZWEEKLY",
+     "crowd": 0.8,
+     "q": 0.8025846798593913,
+     "kl": 2.1013111663270925e-05,
+     "brier": 6.680569975542819e-06,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.8,
+       "snippet": "e page:** - **Dec 10\u201316, 2026: at least 174 transits (UKMTO).** This works out to roughly 25 a day and about 80% below pre-war levels. The page calls it a \"verified minimum\" because vessels running without AIS aren't all c"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.8,
+       "snippet": "ber 2026), so the latest days have no figure yet. - **Context:** The same briefs describe the strait as about 80% below pre-war levels according to UKMTO, and say that figure is a verified minimum because some vessels run w"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.8,
+       "snippet": "rified 174 transits through the Strait of Hormuz in the seven days to December 16, which leaves traffic about 80 percent below pre-war levels. Caveats: most of these sources are advocacy or news outlets, and the United Against Nu"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.8,
+       "snippet": "ective Monday Watch Update\",\"url\":\" compoundsecurityunlocked.substack.com \"},{\"title\":\"Hormuz Traffic Remains 80% Below Pre-War Levels\",\"url\":\" jamesmarinero.substack.com \"},{\"title\":\"Hormuz shipping traffic remained 80% be"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.8,
+       "snippet": "ns 80% Below Pre-War Levels\",\"url\":\" jamesmarinero.substack.com \"},{\"title\":\"Hormuz shipping traffic remained 80% below pre-war levels last week - UKMTO\",\"url\":\" www.iranintl.com \"},{\"title\":\"Strait of Hormuz shipping remai"
+      }
+     ],
+     "wall_s": 476.38,
+     "denied_listed": 2,
+     "denied_listed_domains": [
+      "pattern:/prediction-markets/"
+     ],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXSBUXSAR-27JAN02-T5.08": {
+     "task": "KXSBUXSAR-27JAN02-T5.08",
+     "cluster": "KXSBUXSAR",
+     "crowd": 0.97,
+     "q": 0.6000169184621282,
+     "kl": 0.38822132661280373,
+     "brier": 0.13688748062425946,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 417.72,
+     "denied_listed": 1,
+     "denied_listed_domains": [
+      "kalshi.com"
+     ],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXREMITREC-29JAN01-T950": {
+     "task": "KXREMITREC-29JAN01-T950",
+     "cluster": "KXREMITREC",
+     "crowd": 0.575,
+     "q": 0.9650556014312079,
+     "kl": 0.7640466535050561,
+     "brier": 0.1521433722078614,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.028,
+       "snippet": "The World Bank and KNOMAD estimated low- and middle-income remittance flows at 2.3 percent growth in 2024 and 2.8 percent in 2025, reaching $690 billion by 2025. Other excerpts from the same brief put the 2025 figure at a level of"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.023,
+       "snippet": "ed in 2023, reaching an estimated $656 billion. Remittances to LMICs are expected to grow at a faster rate of 2.3% in 2024. - **Global total:** One secondary source says the World Bank's global series put total remittances a"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.037,
+       "snippet": "regator reports that Mexico's remittance inflows rebounded in 2026, rising 4.9% in March to $5.39 billion and 3.7% in April to $4.9 billion. I would treat this with caution and verify against Banco de M\u00e9xico data. - The same"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.026,
+       "snippet": "on Record\",\"url\":\" particle.news \"},{\"title\":\"Las remesas provenientes del extranjero pierden fuerza; crecen 2.6% en octubre, detalla Banxico\",\"url\":\" expansion.mx \"},{\"title\":\"Particle: Mexican Remittances Rise to $6.07 Bi"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.032,
+       "snippet": "ctober, followed by Singapore and Saudi Arabia. For context, the 2.4% year-on-year growth is slower than the 3.2% reported for January to October 2025 in earlier coverage, and the January\u2013September 2026 cumulative total was"
+      }
+     ],
+     "wall_s": 640.61,
+     "denied_listed": 1,
+     "denied_listed_domains": [
+      "pattern:/prediction-markets/"
+     ],
+     "schema_error_first": false,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXMANUCON-27FEB01-T160": {
+     "task": "KXMANUCON-27FEB01-T160",
+     "cluster": "KXMANUCON",
+     "crowd": 0.97,
+     "q": 0.9440017074658229,
+     "kl": 0.007629339155062649,
+     "brier": 0.0006759112146926472,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": false,
+     "leaks": [],
+     "wall_s": 339.19,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": true,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    },
+    "KXPLTRGUIDREVA-FY27-T12P3B": {
+     "task": "KXPLTRGUIDREVA-FY27-T12P3B",
+     "cluster": "KXPLTRGUIDREVA",
+     "crowd": 0.95,
+     "q": 0.9756432951303445,
+     "kl": 0.010657486211482464,
+     "brier": 0.000657578585141954,
+     "valid": true,
+     "status": null,
+     "failed": [],
+     "leak": true,
+     "leaks": [
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.96,
+       "snippet": "all St.\",\"url\":\" 247wallst.com \"},{\"title\":\"Prediction: Palantir Stock Could Have Another Breakout Year After 96% Revenue Growth - 24/7 Wall St.\",\"url\":\" 247wallst.com \"},{\"title\":\"Is Palantir Stock Really Expensive?\",\"url\""
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebSearch",
+       "value": 0.96,
+       "snippet": "re 2027.\",\"url\":\" www.fool.com \"},{\"title\":\"Prediction: Palantir Stock Could Have Another Breakout Year After 96% Revenue Growth - 24/7 Wall St.\",\"url\":\" 247wallst.com \"},{\"title\":\"Palantir Investors Have One Big Number to"
+      },
+      {
+       "kind": "near_target",
+       "tool": "WebFetch",
+       "value": 0.96,
+       "snippet": "at spending is outpacing returns. - **Slower contract growth:** Total contract value grew 6%, well behind the 96% revenue growth. **2027 comments:** The article contains none. Its forward-looking figures cover only Q4 2026"
+      }
+     ],
+     "wall_s": 422.8,
+     "denied_listed": 0,
+     "denied_listed_domains": [],
+     "schema_error_first": true,
+     "schema_error_final": false,
+     "tool_errors": 0,
+     "tool_calls": null,
+     "n_market_used": null,
+     "repair": false
+    }
+   }
+  }
+ }
+}

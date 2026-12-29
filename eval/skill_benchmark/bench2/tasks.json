@@ -1,0 +1,346 @@
+{
+ "snapshot_id": "20261218T042115Z",
+ "as_of": "2026-12-18T04:21:15Z",
+ "seed": "skill-bench-2-20261218",
+ "n": 20,
+ "tasks": [
+  {
+   "task_id": "bench:KXSARACHARGE-27JUL01",
+   "ticker": "KXSARACHARGE-27JUL01",
+   "event_ticker": "KXSARACHARGE-27JUL01",
+   "series_ticker": "KXSARACHARGE",
+   "category": "politics",
+   "stratum": "thin",
+   "days_to_deadline": 194.82,
+   "related": {
+    "siblings": 0,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXSARACHARGE"
+  },
+  {
+   "task_id": "bench:KXAGICO-COMP-27Q1",
+   "ticker": "KXAGICO-COMP-27Q1",
+   "event_ticker": "KXAGICO-COMP",
+   "series_ticker": "KXAGICO",
+   "category": "science and technology",
+   "stratum": "middle",
+   "days_to_deadline": 103.82,
+   "related": {
+    "siblings": 10,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXAGICO"
+  },
+  {
+   "task_id": "bench:KXNGUARDCITY-26-SF",
+   "ticker": "KXNGUARDCITY-26-SF",
+   "event_ticker": "KXNGUARDCITY-26",
+   "series_ticker": "KXNGUARDCITY",
+   "category": "politics",
+   "stratum": "thin",
+   "days_to_deadline": 13.82,
+   "related": {
+    "siblings": 4,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXNGUARDCITY"
+  },
+  {
+   "task_id": "bench:KXAILEGISLATION-27-27JUL01",
+   "ticker": "KXAILEGISLATION-27-27JUL01",
+   "event_ticker": "KXAILEGISLATION-27",
+   "series_ticker": "KXAILEGISLATION",
+   "category": "politics",
+   "stratum": "thin",
+   "days_to_deadline": 195.82,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXAILEGISLATION"
+  },
+  {
+   "task_id": "bench:KXWHRTOP5-27MAR20-NLD",
+   "ticker": "KXWHRTOP5-27MAR20-NLD",
+   "event_ticker": "KXWHRTOP5-27MAR20",
+   "series_ticker": "KXWHRTOP5",
+   "category": "politics",
+   "stratum": "thin",
+   "days_to_deadline": 92.82,
+   "related": {
+    "siblings": 9,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXWHRTOP5"
+  },
+  {
+   "task_id": "bench:KXJACKSONVILLEMAYOR-27-DDEE",
+   "ticker": "KXJACKSONVILLEMAYOR-27-DDEE",
+   "event_ticker": "KXJACKSONVILLEMAYOR-27",
+   "series_ticker": "KXJACKSONVILLEMAYOR",
+   "category": "elections",
+   "stratum": "thin",
+   "days_to_deadline": 378.82,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXJACKSONVILLEMAYOR"
+  },
+  {
+   "task_id": "bench:KXIAETHANOL-27JAN31-T4.6",
+   "ticker": "KXIAETHANOL-27JAN31-T4.6",
+   "event_ticker": "KXIAETHANOL-27JAN31",
+   "series_ticker": "KXIAETHANOL",
+   "category": "economics",
+   "stratum": "thin",
+   "days_to_deadline": 44.82,
+   "related": {
+    "siblings": 7,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXIAETHANOL"
+  },
+  {
+   "task_id": "bench:KXSTARSHIPSPACE-26-4.0",
+   "ticker": "KXSTARSHIPSPACE-26-4.0",
+   "event_ticker": "KXSTARSHIPSPACE-26",
+   "series_ticker": "KXSTARSHIPSPACE",
+   "category": "science and technology",
+   "stratum": "middle",
+   "days_to_deadline": 13.82,
+   "related": {
+    "siblings": 1,
+    "series": 1,
+    "keyword_ge_0.5": 3
+   },
+   "cluster": "KXSTARSHIPSPACE"
+  },
+  {
+   "task_id": "bench:KXFAAL3HARRIS-28-28JAN01",
+   "ticker": "KXFAAL3HARRIS-28-28JAN01",
+   "event_ticker": "KXFAAL3HARRIS-28",
+   "series_ticker": "KXFAAL3HARRIS",
+   "category": "politics",
+   "stratum": "thin",
+   "days_to_deadline": 378.82,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXFAAL3HARRIS"
+  },
+  {
+   "task_id": "bench:KXMULLINANNOUNCEOUT-26NOV-27FEB01",
+   "ticker": "KXMULLINANNOUNCEOUT-26NOV-27FEB01",
+   "event_ticker": "KXMULLINANNOUNCEOUT-26NOV",
+   "series_ticker": "KXMULLINANNOUNCEOUT",
+   "category": "politics",
+   "stratum": "thin",
+   "days_to_deadline": 44.82,
+   "related": {
+    "siblings": 7,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXMULLINANNOUNCEOUT"
+  },
+  {
+   "task_id": "bench:KXCREDITC-27JAN05-T4.50",
+   "ticker": "KXCREDITC-27JAN05-T4.50",
+   "event_ticker": "KXCREDITC-27JAN05",
+   "series_ticker": "KXCREDITC",
+   "category": "economics",
+   "stratum": "thin",
+   "days_to_deadline": 17.82,
+   "related": {
+    "siblings": 3,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXCREDITC"
+  },
+  {
+   "task_id": "bench:KXFRPRESDROPOUT-27-EPHI",
+   "ticker": "KXFRPRESDROPOUT-27-EPHI",
+   "event_ticker": "KXFRPRESDROPOUT-27",
+   "series_ticker": "KXFRPRESDROPOUT",
+   "category": "elections",
+   "stratum": "thin",
+   "days_to_deadline": 88.82,
+   "related": {
+    "siblings": 15,
+    "series": 0,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXFRPRESDROPOUT"
+  },
+  {
+   "task_id": "bench:KXTECHRANKLISTAICODE-26DEC31-CHAT",
+   "ticker": "KXTECHRANKLISTAICODE-26DEC31-CHAT",
+   "event_ticker": "KXTECHRANKLISTAICODE-26DEC31",
+   "series_ticker": "KXTECHRANKLISTAICODE",
+   "category": "science and technology",
+   "stratum": "thin",
+   "days_to_deadline": 13.82,
+   "related": {
+    "siblings": 2,
+    "series": 9,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXTECHRANKLISTAICODE"
+  },
+  {
+   "task_id": "bench:KXMANDERSSONOUT-28-27JAN01",
+   "ticker": "KXMANDERSSONOUT-28-27JAN01",
+   "event_ticker": "KXMANDERSSONOUT-28",
+   "series_ticker": "KXMANDERSSONOUT",
+   "category": "politics",
+   "stratum": "thin",
+   "days_to_deadline": 13.82,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXMANDERSSONOUT"
+  },
+  {
+   "task_id": "bench:KXCHINAHUKOU-26JUL08-28JAN01",
+   "ticker": "KXCHINAHUKOU-26JUL08-28JAN01",
+   "event_ticker": "KXCHINAHUKOU-26JUL08",
+   "series_ticker": "KXCHINAHUKOU",
+   "category": "politics",
+   "stratum": "thin",
+   "days_to_deadline": 378.82,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXCHINAHUKOU"
+  },
+  {
+   "task_id": "bench:GOVPARTYKY-27-R",
+   "ticker": "GOVPARTYKY-27-R",
+   "event_ticker": "GOVPARTYKY-27",
+   "series_ticker": "GOVPARTYKY",
+   "category": "elections",
+   "stratum": "middle",
+   "days_to_deadline": 378.82,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "GOVPARTYKY"
+  },
+  {
+   "task_id": "bench:KXUSTESTSREADING-26-NSD",
+   "ticker": "KXUSTESTSREADING-26-NSD",
+   "event_ticker": "KXUSTESTSREADING-26",
+   "series_ticker": "KXUSTESTSREADING",
+   "category": "science and technology",
+   "stratum": "middle",
+   "days_to_deadline": 13.82,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXUSTESTSREADING"
+  },
+  {
+   "task_id": "bench:KXARGENTINAPRES-27-PBULL",
+   "ticker": "KXARGENTINAPRES-27-PBULL",
+   "event_ticker": "KXARGENTINAPRES-27",
+   "series_ticker": "KXARGENTINAPRES",
+   "category": "elections",
+   "stratum": "thin",
+   "days_to_deadline": 378.82,
+   "related": {
+    "siblings": 8,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXARGENTINAPRES"
+  },
+  {
+   "task_id": "bench:KXDEFAPPROP-26NOV-27JUL01",
+   "ticker": "KXDEFAPPROP-26NOV-27JUL01",
+   "event_ticker": "KXDEFAPPROP-26NOV",
+   "series_ticker": "KXDEFAPPROP",
+   "category": "politics",
+   "stratum": "thin",
+   "days_to_deadline": 194.82,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 3
+   },
+   "cluster": "KXDEFAPPROP"
+  },
+  {
+   "task_id": "bench:KXGOVFORMSERBIA-27FEB16-27FEB16",
+   "ticker": "KXGOVFORMSERBIA-27FEB16-27FEB16",
+   "event_ticker": "KXGOVFORMSERBIA-27FEB16",
+   "series_ticker": "KXGOVFORMSERBIA",
+   "category": "politics",
+   "stratum": "thin",
+   "days_to_deadline": 59.82,
+   "related": {
+    "siblings": 4,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXGOVFORMSERBIA"
+  }
+ ],
+ "funnel": {
+  "filter": {
+   "priced_in_scope": 42052,
+   "sports_fallback": 53,
+   "d54_excluded": 3254,
+   "out_of_band": 9331,
+   "wording_links_market_site": 0,
+   "kept": 29414,
+   "sports_reasons": {
+    "ticker": 34,
+    "keyword:mls": 1,
+    "keyword:football": 1,
+    "keyword:golf": 17
+   }
+  },
+  "eligibility": {
+   "not_thin_or_middle": 25362,
+   "market_derived": 1150,
+   "excluded_pilot_m5": 842,
+   "deadline": 1046,
+   "no_related": 80,
+   "twin_of_excluded": 137
+  },
+  "eligible": 797
+ },
+ "exclusions": {
+  "events": 620,
+  "series": 268,
+  "sources": [
+   "eval/method_v1/pilot/pilot_pull_1_20261212T192911Z.json",
+   "eval/method_v1/pilot/pilot_pull_2_20261213T010830Z.json",
+   "eval/method_v1/pilot/pilot_pull_3_20261217T133053Z.json",
+   "eval/method_v1/pilot/pilot_drop_m5.json",
+   "bank:skill-bench-1"
+  ],
+  "ref": "origin/method-pilot-launch",
+  "sha256": "ed7364fd401933bdc26961cb3a62755e098ae8e063a4129311e4a9e8dcaa6807"
+ }
+}

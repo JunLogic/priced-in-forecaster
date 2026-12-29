@@ -1,0 +1,65 @@
+{
+ "n_markets": 40,
+ "pool": 13765,
+ "fields_first_candle": {
+  "end_period_ts:int": 80,
+  "open_interest_fp:str": 8,
+  "price:": 6,
+  "volume_fp:str": 8,
+  "yes_ask:close_dollars,high_dollars,low_dollars,open_dollars": 8,
+  "yes_bid:close_dollars,high_dollars,low_dollars,open_dollars": 8,
+  "open_interest:str": 72,
+  "price:close,high,low,mean,open,previous": 72,
+  "volume:str": 72,
+  "yes_ask:close,high,low,open": 72,
+  "yes_bid:close,high,low,open": 72,
+  "price:close_dollars,high_dollars,low_dollars,mean_dollars,open_dollars": 2
+ },
+ "daily": {
+  "candles": 916,
+  "close_missing_share": 0.536,
+  "close_missing_but_prev_trade_share": 0.44,
+  "close_missing_no_trade_yet_share": 0.096,
+  "stale_age_days_quantiles": {
+   "0.5": 5,
+   "0.75": 13,
+   "0.9": 39
+  },
+  "markets_never_traded_in_window": 1,
+  "two_sided_book_share": 0.761,
+  "spread_quantiles_dollars": {
+   "0.1": 0.01,
+   "0.25": 0.01,
+   "0.5": 0.05,
+   "0.75": 0.09,
+   "0.9": 0.17
+  },
+  "spread_le_2c_share": 0.354,
+  "spread_gt_10c_share": 0.152,
+  "abs_close_minus_mid_median": 0.01
+ },
+ "tick_values": {
+  "whole_cent": 2245,
+  "sub_cent": 12
+ },
+ "cost": {
+  "daily_bytes": 8097.7,
+  "daily_secs": 0.7,
+  "daily_req": 1,
+  "hourly_bytes": 94277.3,
+  "hourly_secs": 0.8,
+  "hourly_req": 1,
+  "days_open": 25.6
+ },
+ "cost_median": {
+  "daily_bytes": 1680.5,
+  "hourly_bytes": 30504.5,
+  "hourly_req": 1.0,
+  "days_open": 4.7
+ },
+ "sources": {
+  "live": 4,
+  "historical": 36
+ },
+ "markets_with_zero_volume": 1
+}

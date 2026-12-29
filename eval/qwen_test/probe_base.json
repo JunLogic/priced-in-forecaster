@@ -1,0 +1,69 @@
+{
+ "adapter_sha256": null,
+ "batch_size": 8,
+ "bootstrap": {
+  "draws": 2000,
+  "seed": 0
+ },
+ "control_detects_memory": false,
+ "db_sha256_before_and_after": {
+  "after": {
+   "kalshi.db": "552FBEE6CB1F8400A6B0D66E5150ABC504C5765191D9C835B0C832967AB65106",
+   "pm.db": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5"
+  },
+  "before": {
+   "kalshi.db": "552FBEE6CB1F8400A6B0D66E5150ABC504C5765191D9C835B0C832967AB65106",
+   "pm.db": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5"
+  }
+ },
+ "device": "cuda",
+ "done_marker_sha256": "83B85F8DC1AF91004634B4A09FF7010B0EEF75D71E1AC432B3A4085AAE2587DC",
+ "flag": false,
+ "flag_rule": "post_cutoff AUC lower 95% bound > 0.65",
+ "head_sha256": null,
+ "label": "base",
+ "model_path": "E:\\priced-in-pc\\hf-cache\\hub\\models--Qwen--Qwen3-1.7B\\snapshots\\70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+ "model_weights_sha256": {
+  "model-00001-of-00002.safetensors": "169AD53EC313C3A34B06C0809216E4FC072CCE444A5D4FF2B59690D064130ED5",
+  "model-00002-of-00002.safetensors": "912BECFF8D60672AA8628EF08C05898D9ADF17C2AD4AE3CAF99B065622FDEFF9"
+ },
+ "predictions_sha256": "EC00CB4F7849BEACA642C1326EA4BA2CAD55CFCBDE450AA1FC865EE8E8A0B662",
+ "qwen_note": "For Qwen both sets resolved after the repo-recorded training-data boundary 2026-01-01 (D-71): 'positive_control' is a second post-cutoff set here, not a positive control. The base-model AUC is the no-memory reference (title and deadline guessability).",
+ "readout_ids": [
+  9454,
+  2753
+ ],
+ "sets": {
+  "positive_control": {
+   "auc": 0.49694749694749696,
+   "distinct_predictions": 34,
+   "draws": 2000,
+   "dropped_no_outcome": 0,
+   "fallbacks": 0,
+   "hi": 0.6630151098901098,
+   "items": 60,
+   "lo": 0.3361231720070393,
+   "no": 39,
+   "one_class_draws": 0,
+   "scored": 60,
+   "seed": 0,
+   "yes": 21
+  },
+  "post_cutoff": {
+   "auc": 0.49588719153936545,
+   "distinct_predictions": 32,
+   "draws": 2000,
+   "dropped_no_outcome": 0,
+   "fallbacks": 0,
+   "hi": 0.6544128869496516,
+   "items": 60,
+   "lo": 0.33967534722222226,
+   "no": 37,
+   "one_class_draws": 0,
+   "scored": 60,
+   "seed": 0,
+   "yes": 23
+  }
+ },
+ "sets_sha256": "7C63762592C83E9D500B4F470A5150068A4CF3D0D1E660579FB34ADE59B0B7D5"
+}

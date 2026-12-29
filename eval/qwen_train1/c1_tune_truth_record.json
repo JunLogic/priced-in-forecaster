@@ -1,0 +1,22 @@
+{
+ "code_commit": "bf38b62300396b62ca2aeb2c4332b334c2b5f88e",
+ "contexts_sha256": "6ecdc4c4f31f5dc5625befa7e02defa192578f566ade083d1142ccab6bb3fd08",
+ "freeze_sha256": "3856dd75c0519cf86db3e30d6866202081a3ed078b69379c798424df513f2fa5",
+ "kalshi_db_sha256": "552fbee6cb1f8400a6b0d66e5150abc504c5765191d9c835b0c832967ab65106",
+ "kalshi_db_sha256_after": "552fbee6cb1f8400a6b0d66e5150abc504c5765191d9c835b0c832967ab65106",
+ "kalshi_db_sha256_before": "552fbee6cb1f8400a6b0d66e5150abc504c5765191d9c835b0c832967ab65106",
+ "label": "TUNE, model selection, not a test",
+ "n": 604,
+ "read_at_utc": "2026-12-11T12:10:23Z",
+ "read_started_utc": "2026-12-11T12:09:54Z",
+ "reader": "implied.distill.tunetruth.read_tune_truth (RealisedT7Reader: KalshiScorer gate + load_truths, max age 2 d)",
+ "task_ids_sha256": "443ffaea49dae39ce13d2cf15a86229704be6f8ff04f77c2ebfee9294f2afdcd",
+ "truth_file": "runs\\qwen_train1\\c1_tune_truth.json",
+ "truth_sha256": "ace99bacf61be926ca5be5749691cee5c0f413696bdd751dbbb32fd91279f2dd",
+ "tune_data_sha256": "35dbc72bf46a2f6e35552f8191ec02d1dd78ca9173effdc81ade992935f8b0f1",
+ "what": "TUNE truth read (review_qwen re-review MUST 2)",
+ "window": [
+  "2026-09-01",
+  "2026-11-23"
+ ]
+}

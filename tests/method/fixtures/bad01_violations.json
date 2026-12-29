@@ -1,0 +1,107 @@
+{
+  "record_id": "bad01_violations",
+  "mode": "forecast",
+  "as_of": "2026-11-20T00:00:00Z",
+  "question": {
+    "question_id": "SYN-BAD01",
+    "text": "Synthetic question fx01_forecast_base_rate?",
+    "resolution_criteria": "Resolves YES if the synthetic event happens by the deadline.",
+    "deadline": "2026-12-31",
+    "edge_cases": [
+      "If the event is postponed, resolves NO."
+    ],
+    "venue": "synthetic",
+    "market_ticker": "SYN-FX01_FORECAST_BASE_RATE",
+    "event_ticker": "SYN-EVENT",
+    "family_id": null,
+    "family_relation": null
+  },
+  "base_rate": {
+    "reference_class": "Synthetic reference class of similar past events.",
+    "p0": 0.2,
+    "n": null,
+    "source": "https://data.example.org/reference-class",
+    "computation": "(k + 1) / (n + 2) with n = 40",
+    "source_published_at": "2026-10-01",
+    "tool": null
+  },
+  "decomposition": null,
+  "evidence": [
+    {
+      "id": "e1",
+      "claim": "Synthetic evidence item 1.",
+      "source_url": "https://www.example.com/a",
+      "published_at": "2026-11-21",
+      "retrieved_at": "2026-11-20T00:10:00Z",
+      "direction": "up",
+      "log_lr": 1.6,
+      "reason": "Synthetic: this report is more likely if YES than if NO.",
+      "enabled": true
+    },
+    {
+      "id": "e2",
+      "claim": "Synthetic evidence item 2.",
+      "source_url": "https://example.org/b",
+      "published_at": "2026-11-18",
+      "retrieved_at": "2026-11-20T00:10:00Z",
+      "direction": "down",
+      "log_lr": 0.0,
+      "reason": "Synthetic: this report is more likely if NO.",
+      "enabled": true
+    }
+  ],
+  "updates": {
+    "prior_source": "base_rate",
+    "prior": 0.2,
+    "logit_prior": -1.3862943611198906,
+    "sum_log_lr": 0.39999999999999997,
+    "logit_q_raw": -0.9862943611198907,
+    "q_raw": 0.5
+  },
+  "calibration": {
+    "method": "identity",
+    "params": {},
+    "q": 0.2716446317527227
+  },
+  "q": 0.2716446317527227,
+  "coherence": [],
+  "log": {
+    "runner_id": "synthetic-runner",
+    "model": "synthetic-model",
+    "method_version": "method-v0.7",
+    "news_snapshot": null,
+    "tool_calls": [
+      {
+        "tool": "WebSearch",
+        "input": "synthetic query",
+        "at": null
+      }
+    ],
+    "retrieval_log": [
+      {
+        "url": "https://data.example.org/reference-class",
+        "retrieved_at": "2026-11-20T00:10:00Z"
+      },
+      {
+        "url": "https://www.example.com/a",
+        "retrieved_at": "2026-11-20T00:10:00Z"
+      },
+      {
+        "url": "https://example.org/b",
+        "retrieved_at": "2026-11-20T00:10:00Z"
+      }
+    ],
+    "market_price_seen": 0.25,
+    "anchor_price": null,
+    "anchor_as_of": null,
+    "transcript_path": null,
+    "started_at": "2026-11-20T00:00:05Z",
+    "finished_at": "2026-11-20T00:20:00Z"
+  },
+  "chain": {
+    "prev_hash": null,
+    "hash": null
+  },
+  "change_log": [],
+  "notes": "SYNTHETIC fixture"
+}

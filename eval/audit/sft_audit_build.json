@@ -1,0 +1,10 @@
+{
+ "sft_sha256": "6a182663af316c94b946b431f4471a3328fc9b8c03116fa96a525864183fc379",
+ "rows": 2486,
+ "rows_task_not_in_train": 0,
+ "rows_invalid_or_failed": 0,
+ "rows_scored": 2486,
+ "wall_seconds": 8.3,
+ "pm_db_sha256_before": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5",
+ "pm_db_sha256_after": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5"
+}

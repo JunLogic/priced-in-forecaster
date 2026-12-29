@@ -1,0 +1,19 @@
+{
+  "_doc": "WS-7b sealing (docs/method/SEALING.md). Committed before any pilot run. split_version must equal split.SPLIT_VERSION (the seed and the 70/30 rule live in split.py). The CONFIRM stream = every cluster of a candidate file whose split_of(cluster_id) is confirm. pinned_candidates: candidate files that must exist unchanged (SHA-256), else every scoring read is refused. max_looks_per_unit: how many differently named looks may open the same confirm cluster (default 1 = one look). looks_head_pin: optional {seq, hash} of the looks log that the log must still contain (commit it after a look). drop_files: committed D-90.1 drop files (bank/pilot_drop.py) with their SHA-256; a dropped cluster is not a confirm unit.",
+  "seal_version": "seal-v1",
+  "split_version": "split-v1:method-v1-pilot-split-seed-20261213:0.7",
+  "candidate_dir": "eval/method_v1/pilot",
+  "candidate_glob": "pilot_pull_*.json",
+  "pinned_candidates": {
+    "eval/method_v1/pilot/pilot_pull_1_20261212T192911Z.json": "0F0B61559A27A60AA74F2F4DDDC3E643D5AED9D0028FFDC6700256386A869558",
+    "eval/method_v1/pilot/pilot_pull_2_20261213T010830Z.json": "6D2EE23F6EDE4F23AAC9F0A49D16DD083D907419359D248020912620D241D935",
+    "eval/method_v1/pilot/pilot_pull_3_20261217T133053Z.json": "0A086CBFCE2A25374D2BD4EE1600F50838246929598F21E745296B411FFDC610",
+    "eval/method_v1/pilot/live/pilot_pull_1_20261220T010005Z.json": "B1CDF8D7942EB96B36D7094195CE9CF71664E6289E23F338F4EF8415A95EB272"
+  },
+  "sealed_root": "runs/method/sealed",
+  "max_looks_per_unit": 1,
+  "looks_head_pin": null,
+  "drop_files": {
+    "eval/method_v1/pilot/pilot_drop_m5.json": "844AD5A118A0B9C53D6FA11EAC83BA58E6ABB8DAB29C11B761A4357843290B42"
+  }
+}

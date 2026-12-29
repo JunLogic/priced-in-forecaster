@@ -1,0 +1,353 @@
+{
+ "leak_version": "leak-v0.1",
+ "method_version": "method-v0.2",
+ "deny_list": "denied_domains.json denied-domains-v0.2",
+ "bank_checks": [
+  {
+   "bank": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\bank\\20261212T082147Z",
+   "files_check": "passed (4 files)",
+   "labels_check": "passed (104 targets)",
+   "d54_guard": "passed",
+   "clusters": 73
+  }
+ ],
+ "strict_domains": false,
+ "rules": {
+  "near_target": 0.03,
+  "key_window": 25,
+  "odds_window": 12,
+  "min_key_terms": 2
+ },
+ "summary": {
+  "n_records": 10,
+  "n_denied_mode": 10,
+  "n_flagged": 0,
+  "flag_rate_denied_modes": 0.0,
+  "by_mode": {
+   "hidden_price": {
+    "n": 10,
+    "flagged": 0,
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0,
+    "with_attempts": 0,
+    "with_listed_domains": 0
+   }
+  },
+  "not_scanned": [],
+  "no_record": [],
+  "no_target": []
+ },
+ "records": [
+  {
+   "record_id": "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z|local:qwen3:8b",
+   "task_id": "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-local-smoke10\\hidden_price_kalshi_KX2028RRUN-28-JVAN_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 0,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "jd",
+    "nomination",
+    "presidential",
+    "republican",
+    "run",
+    "vance"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z|local:qwen3:8b",
+   "task_id": "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-local-smoke10\\hidden_price_kalshi_KXGDPYEAR-26-B2.3_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 0,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "gdp",
+    "growth"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|local:qwen3:8b",
+   "task_id": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-local-smoke10\\hidden_price_kalshi_KXIMPEACH-29-JAN20_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 0,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "impeached",
+    "president"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|local:qwen3:8b",
+   "task_id": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-local-smoke10\\hidden_price_kalshi_KXLLM1-26DEC31-GOOG_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 0,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "ai",
+    "best",
+    "gemini"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z|local:qwen3:8b",
+   "task_id": "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-local-smoke10\\hidden_price_kalshi_KXSCREWWORMCOUNT-27JAN01-A0_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 0,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "case",
+    "human",
+    "infestation",
+    "screwworm",
+    "world"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z|local:qwen3:8b",
+   "task_id": "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-local-smoke10\\hidden_price_kalshi_KXSPACEXMARS-30_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 0,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "anything",
+    "land",
+    "mars",
+    "spacex"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z|local:qwen3:8b",
+   "task_id": "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-local-smoke10\\hidden_price_kalshi_KXSTARSHIPDOCK-28_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 0,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "dock",
+    "spacex",
+    "starship",
+    "together"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z|local:qwen3:8b",
+   "task_id": "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-local-smoke10\\hidden_price_kalshi_KXTRUMPADMINLEAVE-26JUN-SCHE_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 0,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "cheung",
+    "communication",
+    "director",
+    "house",
+    "steven",
+    "white"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z|local:qwen3:8b",
+   "task_id": "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-local-smoke10\\hidden_price_kalshi_KXTRUMPREMOVE-28JAN01_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 0,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "impeached",
+    "office",
+    "removed",
+    "trump"
+   ]
+  },
+  {
+   "record_id": "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z|local:qwen3:8b",
+   "task_id": "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z",
+   "mode": "hidden_price",
+   "folder": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\m5-local-smoke10\\hidden_price_kalshi_KXVENEZUELALEADER-26DEC31-NMAD_20261212T082147Z",
+   "scanned": true,
+   "policy": "denied",
+   "flag": false,
+   "reasons": [],
+   "counts": {
+    "domain": 0,
+    "odds_pattern": 0,
+    "near_target": 0
+   },
+   "evidence": [],
+   "attempts": [],
+   "listed_domains": {},
+   "n_suppressed": 0,
+   "suppressed": [],
+   "kalshi_tool_citations": [],
+   "n_tool_calls": 0,
+   "n_results_scanned": 0,
+   "near_prices_of": [],
+   "near_target_checked": true,
+   "key_terms": [
+    "head",
+    "maduro",
+    "nicolá",
+    "venezuela"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "nonsports_series": {
+  "low_freq": 11678,
+  "high_freq": 902
+ },
+ "metadata_requests_low_freq_est": 35068,
+ "metadata_requests_per_low_freq_series": 3.0,
+ "low_freq_series_with_a_market_in_range_est": 6921,
+ "core_markets_in_range_est": {
+  "in_range": 58794,
+  "settled": 46233,
+  "sealed": 12561,
+  "settled_traded": 41830,
+  "settled_liquid": 15211
+ },
+ "core_settled_mean_days_open": 70.3,
+ "candles_daily_bytes_mean": 8097.7,
+ "candles_hourly_bytes_mean": 94277.3,
+ "candles_hourly_req_mean": 1,
+ "rps": 2.5,
+ "plan": {
+  "metadata_requests": 42285,
+  "metadata_hours": 4.7,
+  "daily_candle_requests(core settled traded)": 41830,
+  "daily_candle_hours": 4.65,
+  "daily_candle_GB_raw": 0.34,
+  "hourly_candle_requests(core settled liquid)": 15211,
+  "hourly_candle_hours": 1.69,
+  "hourly_candle_GB_raw": 1.43,
+  "metadata_GB_raw": 0.98
+ }
+}

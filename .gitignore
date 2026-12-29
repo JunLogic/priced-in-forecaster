@@ -1,0 +1,47 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.db
+.venv/
+docs/spec_src/*.aux
+docs/spec_src/*.log
+docs/spec_src/*.out
+docs/spec_src/*.toc
+*.db.gz
+*.sqlite
+runs/
+checkpoints/
+wandb/
+.env
+*.jsonl
+!data/fixtures/*.jsonl
+!examples/**/*.jsonl
+docs/**/*.aux
+docs/**/*.log
+docs/**/*.out
+docs/**/*.toc
+.DS_Store
+.vscode/settings.json
+
+# app build (BUILD.md v1)
+node_modules/
+web/dist/
+backups/
+/demo/
+/demo-pack.zip
+/demo-v2/
+/demo-v2-pack.zip
+
+# Single-run v1.1 evaluation marker
+/eval/.v1.1-fresh-started
+
+# v1.1 release artifacts contain a local market store
+/demo-v3/
+/demo-v3-pack.zip
+
+# v1.1 review demo artifacts contain a local market store
+/demo-v4/
+/demo-v4-pack.zip
+eval/qwen_train1/tune_looks.log.lock
+# the hidden prices of the 30B test stay on this PC; the manifest holds their hash
+eval/local30b/*/HIDDEN/

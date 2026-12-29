@@ -1,0 +1,2935 @@
+{
+ "as_of": 1797055200,
+ "series": {
+  "series": [
+   {
+    "ticker": "KXPOLX",
+    "category": "Politics",
+    "tags": []
+   },
+   {
+    "ticker": "KXECONY",
+    "category": "Economics",
+    "tags": []
+   },
+   {
+    "ticker": "KXSCIZ",
+    "category": "Science and Technology",
+    "tags": []
+   },
+   {
+    "ticker": "KXNBA",
+    "category": "Sports",
+    "tags": [
+     "Basketball"
+    ]
+   },
+   {
+    "ticker": "KXPOLSB",
+    "category": "Politics",
+    "tags": []
+   },
+   {
+    "ticker": "CONTROLH",
+    "category": "Politics",
+    "tags": []
+   },
+   {
+    "ticker": "KXPOLW",
+    "category": "Politics",
+    "tags": []
+   },
+   {
+    "ticker": "KXCLIM",
+    "category": "Climate and Weather",
+    "tags": []
+   },
+   {
+    "ticker": "KXPOLV",
+    "category": "Politics",
+    "tags": []
+   }
+  ]
+ },
+ "pages": [
+  {
+   "cursor": "p2",
+   "events": [
+    {
+     "event_ticker": "KXPOLX-27",
+     "series_ticker": "KXPOLX",
+     "title": "Who will lead the party in 2027?",
+     "sub_title": "",
+     "mutually_exclusive": true,
+     "category": "",
+     "settlement_sources": [
+      {
+       "name": "Associated Press",
+       "url": "https://apnews.com/"
+      },
+      {
+       "name": "official sources of ",
+       "url": "https://kalshi.com/"
+      }
+     ],
+     "markets": [
+      {
+       "ticker": "KXPOLX-27-AL",
+       "event_ticker": "KXPOLX-27",
+       "title": "Will Alice lead the party in 2027?",
+       "yes_sub_title": "Alice",
+       "no_sub_title": "Alice",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will Alice lead the party in 2027, then the market resolves to Yes.",
+       "rules_secondary": "If no leader is chosen by Dec 31, 2027, the market resolves to No. Ties resolve to No.",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.6200",
+       "yes_ask_dollars": "0.6400",
+       "last_price_dollars": null,
+       "volume_fp": "80000.00",
+       "volume_24h_fp": "800.00",
+       "open_interest_fp": "10000.00",
+       "can_close_early": true,
+       "early_close_condition": "This market closes early if a leader is chosen."
+      },
+      {
+       "ticker": "KXPOLX-27-BO",
+       "event_ticker": "KXPOLX-27",
+       "title": "Will Bob lead the party in 2027?",
+       "yes_sub_title": "Bob",
+       "no_sub_title": "Bob",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will Bob lead the party in 2027, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.2000",
+       "yes_ask_dollars": "0.2200",
+       "last_price_dollars": null,
+       "volume_fp": "60000.00",
+       "volume_24h_fp": "600.00",
+       "open_interest_fp": "6000.00",
+       "can_close_early": false,
+       "early_close_condition": ""
+      },
+      {
+       "ticker": "KXPOLX-27-CA",
+       "event_ticker": "KXPOLX-27",
+       "title": "Will Carol lead the party in 2027?",
+       "yes_sub_title": "Carol",
+       "no_sub_title": "Carol",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will Carol lead the party in 2027, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.0500",
+       "yes_ask_dollars": "0.0900",
+       "last_price_dollars": null,
+       "volume_fp": "0.00",
+       "volume_24h_fp": "0.00",
+       "open_interest_fp": "0.00",
+       "can_close_early": false,
+       "early_close_condition": ""
+      }
+     ]
+    },
+    {
+     "event_ticker": "KXECONY-27",
+     "series_ticker": "KXECONY",
+     "title": "US GDP growth in 2027",
+     "sub_title": "",
+     "mutually_exclusive": false,
+     "category": "",
+     "settlement_sources": [
+      {
+       "name": "Associated Press",
+       "url": "https://apnews.com/"
+      },
+      {
+       "name": "official sources of ",
+       "url": "https://kalshi.com/"
+      }
+     ],
+     "markets": [
+      {
+       "ticker": "KXECONY-27-T2",
+       "event_ticker": "KXECONY-27",
+       "title": "Will US real GDP growth exceed two percent in 2027?",
+       "yes_sub_title": "Above two",
+       "no_sub_title": "Above two",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will US real GDP growth exceed two percent in 2027, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.6800",
+       "yes_ask_dollars": "0.7200",
+       "last_price_dollars": null,
+       "volume_fp": "5000.00",
+       "volume_24h_fp": "50.00",
+       "open_interest_fp": "1000.00",
+       "can_close_early": false,
+       "early_close_condition": "",
+       "strike_type": "greater",
+       "floor_strike": 2.0
+      },
+      {
+       "ticker": "KXECONY-27-T3",
+       "event_ticker": "KXECONY-27",
+       "title": "Will US real GDP growth exceed three percent in 2027?",
+       "yes_sub_title": "Above three",
+       "no_sub_title": "Above three",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will US real GDP growth exceed three percent in 2027, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.1800",
+       "yes_ask_dollars": "0.2200",
+       "last_price_dollars": null,
+       "volume_fp": "4000.00",
+       "volume_24h_fp": "40.00",
+       "open_interest_fp": "900.00",
+       "can_close_early": false,
+       "early_close_condition": "",
+       "strike_type": "greater",
+       "floor_strike": 3.0
+      },
+      {
+       "ticker": "KXECONY-27-T25",
+       "event_ticker": "KXECONY-27",
+       "title": "Will US real GDP growth exceed two and a half percent in 2027?",
+       "yes_sub_title": "Above two and a half",
+       "no_sub_title": "Above two and a half",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will US real GDP growth exceed two and a half percent in 2027, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.4300",
+       "yes_ask_dollars": "0.4700",
+       "last_price_dollars": null,
+       "volume_fp": "6000.00",
+       "volume_24h_fp": "60.00",
+       "open_interest_fp": "1500.00",
+       "can_close_early": false,
+       "early_close_condition": "",
+       "strike_type": "greater",
+       "floor_strike": 2.5
+      }
+     ]
+    },
+    {
+     "event_ticker": "KXSCIZ-30",
+     "series_ticker": "KXSCIZ",
+     "title": "When will the probe launch?",
+     "sub_title": "",
+     "mutually_exclusive": false,
+     "category": "",
+     "settlement_sources": [
+      {
+       "name": "Associated Press",
+       "url": "https://apnews.com/"
+      },
+      {
+       "name": "official sources of ",
+       "url": "https://kalshi.com/"
+      }
+     ],
+     "markets": [
+      {
+       "ticker": "KXSCIZ-30-28",
+       "event_ticker": "KXSCIZ-30",
+       "title": "Will the probe launch before 2028?",
+       "yes_sub_title": "Before 2028",
+       "no_sub_title": "Before 2028",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will the probe launch before 2028, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.3000",
+       "yes_ask_dollars": "0.3400",
+       "last_price_dollars": null,
+       "volume_fp": "3000.00",
+       "volume_24h_fp": "30.00",
+       "open_interest_fp": "800.00",
+       "can_close_early": false,
+       "early_close_condition": ""
+      },
+      {
+       "ticker": "KXSCIZ-30-30",
+       "event_ticker": "KXSCIZ-30",
+       "title": "Will the probe launch before 2030?",
+       "yes_sub_title": "Before 2030",
+       "no_sub_title": "Before 2030",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will the probe launch before 2030, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2029-12-31T15:00:00Z",
+       "latest_expiration_time": "2029-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.5500",
+       "yes_ask_dollars": "0.6000",
+       "last_price_dollars": null,
+       "volume_fp": "2500.00",
+       "volume_24h_fp": "25.00",
+       "open_interest_fp": "700.00",
+       "can_close_early": false,
+       "early_close_condition": ""
+      }
+     ]
+    },
+    {
+     "event_ticker": "KXNBA-26DEC",
+     "series_ticker": "KXNBA",
+     "title": "Lakers vs Celtics",
+     "sub_title": "",
+     "mutually_exclusive": false,
+     "category": "",
+     "settlement_sources": [
+      {
+       "name": "Associated Press",
+       "url": "https://apnews.com/"
+      },
+      {
+       "name": "official sources of ",
+       "url": "https://kalshi.com/"
+      }
+     ],
+     "markets": [
+      {
+       "ticker": "KXNBA-26DEC-LAL",
+       "event_ticker": "KXNBA-26DEC",
+       "title": "Will the Lakers win?",
+       "yes_sub_title": "",
+       "no_sub_title": "",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will the Lakers win, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.5000",
+       "yes_ask_dollars": "0.5200",
+       "last_price_dollars": null,
+       "volume_fp": "900000.00",
+       "volume_24h_fp": "9000.00",
+       "open_interest_fp": "90000.00",
+       "can_close_early": false,
+       "early_close_condition": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "cursor": "",
+   "events": [
+    {
+     "event_ticker": "KXPOLSB-27",
+     "series_ticker": "KXPOLSB",
+     "title": "Trump at the Super Bowl",
+     "sub_title": "",
+     "mutually_exclusive": false,
+     "category": "",
+     "settlement_sources": [
+      {
+       "name": "Associated Press",
+       "url": "https://apnews.com/"
+      },
+      {
+       "name": "official sources of ",
+       "url": "https://kalshi.com/"
+      }
+     ],
+     "markets": [
+      {
+       "ticker": "KXPOLSB-27",
+       "event_ticker": "KXPOLSB-27",
+       "title": "Will Trump attend the Super Bowl in 2027?",
+       "yes_sub_title": "",
+       "no_sub_title": "",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will Trump attend the Super Bowl in 2027, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.3000",
+       "yes_ask_dollars": "0.3200",
+       "last_price_dollars": null,
+       "volume_fp": "70000.00",
+       "volume_24h_fp": "700.00",
+       "open_interest_fp": "9000.00",
+       "can_close_early": false,
+       "early_close_condition": ""
+      }
+     ]
+    },
+    {
+     "event_ticker": "CONTROLH-2028",
+     "series_ticker": "CONTROLH",
+     "title": "House control after 2028",
+     "sub_title": "",
+     "mutually_exclusive": true,
+     "category": "",
+     "settlement_sources": [
+      {
+       "name": "Associated Press",
+       "url": "https://apnews.com/"
+      },
+      {
+       "name": "official sources of ",
+       "url": "https://kalshi.com/"
+      }
+     ],
+     "markets": [
+      {
+       "ticker": "CONTROLH-2028-D",
+       "event_ticker": "CONTROLH-2028",
+       "title": "Will Democrats control the House after 2028?",
+       "yes_sub_title": "Democrats",
+       "no_sub_title": "Democrats",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will Democrats control the House after 2028, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.5500",
+       "yes_ask_dollars": "0.5600",
+       "last_price_dollars": null,
+       "volume_fp": "900000.00",
+       "volume_24h_fp": "9000.00",
+       "open_interest_fp": "300000.00",
+       "can_close_early": false,
+       "early_close_condition": ""
+      },
+      {
+       "ticker": "CONTROLH-2028-R",
+       "event_ticker": "CONTROLH-2028",
+       "title": "Will Republicans control the House after 2028?",
+       "yes_sub_title": "Republicans",
+       "no_sub_title": "Republicans",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will Republicans control the House after 2028, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.4400",
+       "yes_ask_dollars": "0.4500",
+       "last_price_dollars": null,
+       "volume_fp": "900000.00",
+       "volume_24h_fp": "9000.00",
+       "open_interest_fp": "300000.00",
+       "can_close_early": false,
+       "early_close_condition": ""
+      }
+     ]
+    },
+    {
+     "event_ticker": "KXPOLW-28",
+     "series_ticker": "KXPOLW",
+     "title": "Will the treaty be signed?",
+     "sub_title": "",
+     "mutually_exclusive": false,
+     "category": "",
+     "settlement_sources": [
+      {
+       "name": "Associated Press",
+       "url": "https://apnews.com/"
+      },
+      {
+       "name": "official sources of ",
+       "url": "https://kalshi.com/"
+      }
+     ],
+     "markets": [
+      {
+       "ticker": "KXPOLW-28",
+       "event_ticker": "KXPOLW-28",
+       "title": "Will the treaty be signed before 2028?",
+       "yes_sub_title": "",
+       "no_sub_title": "",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will the treaty be signed before 2028, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-10-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.4000",
+       "yes_ask_dollars": "0.4100",
+       "last_price_dollars": null,
+       "volume_fp": "200000.00",
+       "volume_24h_fp": "2000.00",
+       "open_interest_fp": "50000.00",
+       "can_close_early": false,
+       "early_close_condition": ""
+      }
+     ]
+    },
+    {
+     "event_ticker": "KXCLIM-27",
+     "series_ticker": "KXCLIM",
+     "title": "Hottest year",
+     "sub_title": "",
+     "mutually_exclusive": false,
+     "category": "",
+     "settlement_sources": [
+      {
+       "name": "Associated Press",
+       "url": "https://apnews.com/"
+      },
+      {
+       "name": "official sources of ",
+       "url": "https://kalshi.com/"
+      }
+     ],
+     "markets": [
+      {
+       "ticker": "KXCLIM-27",
+       "event_ticker": "KXCLIM-27",
+       "title": "Will 2027 be the hottest year on record?",
+       "yes_sub_title": "",
+       "no_sub_title": "",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will 2027 be the hottest year on record, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.9800",
+       "yes_ask_dollars": "0.9900",
+       "last_price_dollars": null,
+       "volume_fp": "100000.00",
+       "volume_24h_fp": "1000.00",
+       "open_interest_fp": "20000.00",
+       "can_close_early": false,
+       "early_close_condition": ""
+      }
+     ]
+    },
+    {
+     "event_ticker": "KXPOLV-27",
+     "series_ticker": "KXPOLV",
+     "title": "Cabinet changes in 2027",
+     "sub_title": "",
+     "mutually_exclusive": false,
+     "category": "",
+     "settlement_sources": [
+      {
+       "name": "Associated Press",
+       "url": "https://apnews.com/"
+      },
+      {
+       "name": "official sources of ",
+       "url": "https://kalshi.com/"
+      }
+     ],
+     "markets": [
+      {
+       "ticker": "KXPOLV-27-SEC",
+       "event_ticker": "KXPOLV-27",
+       "title": "Will the Secretary of State leave office in 2027?",
+       "yes_sub_title": "",
+       "no_sub_title": "",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will the Secretary of State leave office in 2027, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.2500",
+       "yes_ask_dollars": "0.2700",
+       "last_price_dollars": null,
+       "volume_fp": "120000.00",
+       "volume_24h_fp": "1200.00",
+       "open_interest_fp": "15000.00",
+       "can_close_early": false,
+       "early_close_condition": "",
+       "strike_type": "custom"
+      },
+      {
+       "ticker": "KXPOLV-27-DEF",
+       "event_ticker": "KXPOLV-27",
+       "title": "Will the Secretary of Defense leave office in 2027?",
+       "yes_sub_title": "",
+       "no_sub_title": "",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will the Secretary of Defense leave office in 2027, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.3300",
+       "yes_ask_dollars": "0.3500",
+       "last_price_dollars": null,
+       "volume_fp": "110000.00",
+       "volume_24h_fp": "1100.00",
+       "open_interest_fp": "12000.00",
+       "can_close_early": false,
+       "early_close_condition": "",
+       "strike_type": "custom"
+      },
+      {
+       "ticker": "KXPOLV-27-TRE",
+       "event_ticker": "KXPOLV-27",
+       "title": "Will the Treasury Secretary leave office in 2027?",
+       "yes_sub_title": "",
+       "no_sub_title": "",
+       "status": "active",
+       "market_type": "binary",
+       "rules_primary": "If Will the Treasury Secretary leave office in 2027, then the market resolves to Yes.",
+       "rules_secondary": "",
+       "open_time": "2026-09-01T14:00:00Z",
+       "close_time": "2027-12-31T15:00:00Z",
+       "latest_expiration_time": "2027-12-31T15:00:00Z",
+       "updated_time": "2026-12-12T05:00:00Z",
+       "yes_bid_dollars": "0.1500",
+       "yes_ask_dollars": "0.1600",
+       "last_price_dollars": null,
+       "volume_fp": "100000.00",
+       "volume_24h_fp": "1000.00",
+       "open_interest_fp": "11000.00",
+       "can_close_early": false,
+       "early_close_condition": "",
+       "strike_type": "custom"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "candles": {
+  "KXPOLW-28": {
+   "ticker": "KXPOLW-28",
+   "candlesticks": [
+    {
+     "end_period_ts": 1796364000,
+     "yes_bid": {
+      "close_dollars": "0.2900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796367600,
+     "yes_bid": {
+      "close_dollars": "0.2900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796371200,
+     "yes_bid": {
+      "close_dollars": "0.2900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796374800,
+     "yes_bid": {
+      "close_dollars": "0.2900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796378400,
+     "yes_bid": {
+      "close_dollars": "0.2900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796382000,
+     "yes_bid": {
+      "close_dollars": "0.2900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796385600,
+     "yes_bid": {
+      "close_dollars": "0.2900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796389200,
+     "yes_bid": {
+      "close_dollars": "0.2900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796392800,
+     "yes_bid": {
+      "close_dollars": "0.2900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796396400,
+     "yes_bid": {
+      "close_dollars": "0.2900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796400000,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796403600,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796407200,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796410800,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796414400,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796418000,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796421600,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796425200,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796428800,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796432400,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796436000,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796439600,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796443200,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796446800,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796450400,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796454000,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796457600,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796461200,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796464800,
+     "yes_bid": {
+      "close_dollars": "0.3000"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3200"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796468400,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796472000,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796475600,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796479200,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796482800,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796486400,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796490000,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796493600,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796497200,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796500800,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796504400,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796508000,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796511600,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796515200,
+     "yes_bid": {
+      "close_dollars": "0.3100"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3300"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796626800,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796630400,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796634000,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796637600,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796641200,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796644800,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796648400,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796652000,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796655600,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796659200,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796662800,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796666400,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796670000,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796673600,
+     "yes_bid": {
+      "close_dollars": "0.3300"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3500"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796677200,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796680800,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796684400,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796688000,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796691600,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796695200,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796698800,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796702400,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796706000,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796709600,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796713200,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796716800,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796720400,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796724000,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796727600,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796731200,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796734800,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796738400,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796742000,
+     "yes_bid": {
+      "close_dollars": "0.3400"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3600"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796745600,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796749200,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796752800,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796756400,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796760000,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796763600,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796767200,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796770800,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796774400,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796778000,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796781600,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796785200,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796788800,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796792400,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796796000,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796799600,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796803200,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796806800,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796810400,
+     "yes_bid": {
+      "close_dollars": "0.3500"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3700"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796814000,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796817600,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796821200,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796824800,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796828400,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796832000,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796835600,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796839200,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796842800,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796846400,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796850000,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796853600,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796857200,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796860800,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796864400,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796868000,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796871600,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796875200,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796878800,
+     "yes_bid": {
+      "close_dollars": "0.3600"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3800"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796882400,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796886000,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796889600,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796893200,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796896800,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796900400,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796904000,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796907600,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796911200,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796914800,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796918400,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796922000,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796925600,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796929200,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796932800,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796936400,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796940000,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796943600,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796947200,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796950800,
+     "yes_bid": {
+      "close_dollars": "0.3700"
+     },
+     "yes_ask": {
+      "close_dollars": "0.3900"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796954400,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796958000,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796961600,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796965200,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796968800,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796972400,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796976000,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796979600,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796983200,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796986800,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796990400,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796994000,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1796997600,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797001200,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797004800,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797008400,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797012000,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797015600,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797019200,
+     "yes_bid": {
+      "close_dollars": "0.3800"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4000"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797022800,
+     "yes_bid": {
+      "close_dollars": "0.3900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797026400,
+     "yes_bid": {
+      "close_dollars": "0.3900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797030000,
+     "yes_bid": {
+      "close_dollars": "0.3900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797033600,
+     "yes_bid": {
+      "close_dollars": "0.3900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797037200,
+     "yes_bid": {
+      "close_dollars": "0.3900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797040800,
+     "yes_bid": {
+      "close_dollars": "0.3900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797044400,
+     "yes_bid": {
+      "close_dollars": "0.3900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797048000,
+     "yes_bid": {
+      "close_dollars": "0.3900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797051600,
+     "yes_bid": {
+      "close_dollars": "0.3900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    },
+    {
+     "end_period_ts": 1797055200,
+     "yes_bid": {
+      "close_dollars": "0.3900"
+     },
+     "yes_ask": {
+      "close_dollars": "0.4100"
+     },
+     "price": {
+      "close_dollars": null
+     },
+     "volume_fp": "10.00",
+     "open_interest_fp": "50000.00"
+    }
+   ]
+  }
+ }
+}

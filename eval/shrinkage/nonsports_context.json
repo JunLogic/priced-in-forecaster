@@ -1,0 +1,105 @@
+{
+ "label": "TRAIN ONLY, descriptive (D-48): sports markets as context candidates / v1.1 spec inputs",
+ "k": 20,
+ "counts": {
+  "all": {
+   "tasks": 6000,
+   "candidates": 148216,
+   "sports_candidates": 2197,
+   "tasks_with_sports_candidate": 314,
+   "tasks_spec_uses_sports": 33
+  },
+  "ladder": {
+   "tasks": 1500,
+   "candidates": 41752,
+   "sports_candidates": 275,
+   "tasks_with_sports_candidate": 44,
+   "tasks_spec_uses_sports": 0
+  },
+  "siblings": {
+   "tasks": 1500,
+   "candidates": 46918,
+   "sports_candidates": 908,
+   "tasks_with_sports_candidate": 92,
+   "tasks_spec_uses_sports": 0
+  },
+  "isolated": {
+   "tasks": 1500,
+   "candidates": 29649,
+   "sports_candidates": 463,
+   "tasks_with_sports_candidate": 105,
+   "tasks_spec_uses_sports": 13
+  },
+  "hidden-event": {
+   "tasks": 1500,
+   "candidates": 29897,
+   "sports_candidates": 551,
+   "tasks_with_sports_candidate": 73,
+   "tasks_spec_uses_sports": 20
+  }
+ },
+ "opaque_category_titles": {
+  "yearly": {
+   "what-price-will-solana-hit-before-2027": "Will Solana reach $100 by December 31, 2026?"
+  },
+  "parent for derivative": {
+   "which-party-will-win-the-house-in-2026": "Will the Republican Party control the House after the 2026 Midterm elections?",
+   "us-strikes-iran-by": "US strikes Iran by March 15, 2026?",
+   "will-jesus-christ-return-before-2027": "Will Jesus Christ return before 2027?"
+  },
+  "rewards 200, 4.5, 50 deprec": {
+   "how-many-fed-rate-cuts-in-2026": "Will 6 Fed rate cuts happen in 2026?"
+  },
+  "culture": {
+   "elon-musk-of-tweets-may-2026": "Will Elon Musk post 1160-1199 tweets in May 2026?",
+   "next-james-bond-actor-398": "Jack Lowden announced as next James Bond?",
+   "top-spotify-artist-2026": "Will Drake be the top artist for 2026?",
+   "what-will-happen-before-gta-vi": "Trump out as President before GTA VI?",
+   "new-stranger-things-episode-released-by-wednesday": "New \"Stranger Things\" episode released by January 31? ",
+   "will-the-doge-1-lunar-mission-launch-before-2027": "Will the Doge-1 Lunar Mission launch by December 31, 2026?",
+   "gta-6-launch-postponed-again": "GTA 6 launch postponed again?",
+   "bachelorette-season-22-winner": "Will Doug Mason win The Bachelorette Season 22?"
+  },
+  "lighter": {
+   "what-price-will-lighter-hit-before-2027": "Will Lighter reach $3 before 2027?"
+  },
+  "aliens": {
+   "will-the-us-confirm-that-aliens-exist-before-2027": "Will the US confirm that aliens exist before 2027?"
+  },
+  "rewards 20, 4.5, 50": {
+   "measles-cases-in-us-in-2026": "Will there be at least 500 measles cases in the U.S. in 2026?",
+   "highest-grossing-movie-in-2026": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?"
+  },
+  "hfc": {
+   "china-x-taiwan-military-clash-before-2027": "China x Taiwan military clash before 2027?",
+   "china-x-japan-military-clash-before-2027": "China x Japan military clash before 2027?",
+   "xi-jinping-out-before-2027": "Xi Jinping out before 2027?"
+  },
+  "la": {
+   "los-angeles-mayoral-election-117": "Will Karen Bass win the 2026 Los Angeles mayoral election?"
+  },
+  "awards": {
+   "oscars-2027-best-picture-winner-20260727173620857": "Will Dune: Part Three win Best Picture at the 99th Academy Awards?"
+  },
+  "the odyssey": {
+   "which-movie-has-biggest-opening-weekend-in-2026": "Will Michael have the best domestic opening weekend in 2026?"
+  },
+  "fund": {
+   "what-will-be-in-a-us-iran-deal-in-2026-20260624150226501": "Will any Uranium Enrichment % Cap (1+ Year) be in a US-Iran deal in 2026?"
+  },
+  "music": {
+   "taylor-swift-pregnant-in-2025": "Taylor Swift pregnant by March 31?"
+  },
+  "transit": {
+   "strait-of-hormuz-traffic-returns-to-normal-by-end-of-june": "Strait of Hormuz traffic returns to normal by end of June?"
+  },
+  "20 (50) daily": {
+   "nothing-ever-happens-2026": "Nothing Ever Happens: 2026"
+  }
+ },
+ "pm_db_sha256": {
+  "before": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5",
+  "after": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5"
+ },
+ "seconds": 16.92596809999668
+}

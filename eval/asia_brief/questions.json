@@ -1,0 +1,147 @@
+{
+ "schema": "asia-brief-v1",
+ "written_at": "2026-12-23",
+ "about": "Ten yes/no questions for the Asia brief (C5). Written before any forecast was run. A question or its rules are not changed after a run; a rerun needs a named fault, logged in eval/asia_brief/RUNLOG.md.",
+ "questions": [
+  {
+   "slug": "taiwan-named-exercise",
+   "theme": "Taiwan Strait",
+   "short": "A new named military exercise around Taiwan by the end of June 2027",
+   "spec": {
+    "text": "Will China's military announce a new named exercise around Taiwan by 30 June 2027?",
+    "resolution_criteria": "YES if, between 24 December 2026 and 30 June 2027, the Eastern Theater Command of the People's Liberation Army or China's Ministry of National Defence publicly announces a military exercise around Taiwan and gives it a name, as it did with Joint Sword-2024A, Strait Thunder-2025A and Justice Mission-2025. NO otherwise. Settled by the official announcement, or by Reuters, AP, AFP or Taiwan's Central News Agency quoting it.",
+    "deadline": "2027-06-30",
+    "category": "geopolitics",
+    "edge_cases": ["Daily aircraft and ship activity, joint combat readiness patrols and exercises without a name do not count", "A later phase of an exercise named before 24 December 2026 does not count", "An exercise that is announced but then cancelled still counts"],
+    "search_terms": ["PLA exercise Taiwan Eastern Theater Command", "Taiwan China military drills", "Taiwan Strait warships aircraft"]
+   },
+   "settled_by": "The announcement by the PLA Eastern Theater Command or China's defence ministry"
+  },
+  {
+   "slug": "south-china-sea-code",
+   "theme": "South China Sea",
+   "short": "ASEAN and China conclude a South China Sea code of conduct in 2027",
+   "spec": {
+    "text": "Will ASEAN and China conclude the South China Sea code of conduct by 31 December 2027?",
+    "resolution_criteria": "YES if, by 31 December 2027, ASEAN and China sign or formally adopt the code of conduct for the South China Sea, or issue a joint statement saying that negotiations on its text are concluded. NO otherwise. Settled by the ASEAN Secretariat's website or the foreign ministry of China or of the ASEAN chair.",
+    "deadline": "2027-12-31",
+    "category": "geopolitics",
+    "edge_cases": ["Agreement on part of the text, a further reading, or a new target date does not count", "A code that is not legally binding counts if it is adopted by both sides", "A statement by one country alone does not count"],
+    "search_terms": ["ASEAN China code of conduct South China Sea", "South China Sea Philippines China", "Singapore ASEAN chair 2027"]
+   },
+   "settled_by": "A joint ASEAN-China statement on asean.org"
+  },
+  {
+   "slug": "china-growth-target-2027",
+   "theme": "China's economy",
+   "short": "China sets its 2027 growth target below 5%, with no 5% in it",
+   "spec": {
+    "text": "Will China's official economic growth target for 2027 be entirely below 5 percent?",
+    "resolution_criteria": "YES if the target for growth of gross domestic product in 2027, as given in the Government Work Report to the National People's Congress in March 2027, is a single figure below 5 percent (for example around 4.5 percent) or a range whose upper end is below 5 percent. NO if the figure or the upper end of the range is 5 percent or more (for example 4.5 to 5 percent, the target for 2026), or if no number is given by 31 March 2027. Settled by the text of the report as published by Xinhua.",
+    "deadline": "2027-03-31",
+    "category": "economics",
+    "edge_cases": ["'Around 4.5 percent' and '4.5 percent or higher' count as YES", "'Around 5 percent' and '4.5 to 5 percent' count as NO", "Targets of single provinces do not count"],
+    "search_terms": ["China 2027 GDP growth target", "China Central Economic Work Conference 2027", "China economy growth National People's Congress"]
+   },
+   "settled_by": "The Government Work Report, March 2027"
+  },
+  {
+   "slug": "central-military-commission",
+   "theme": "China's leadership",
+   "short": "China's top military body is back to seven or more members by the end of 2027",
+   "spec": {
+    "text": "Will the Communist Party of China's Central Military Commission have at least seven members on 31 December 2027?",
+    "resolution_criteria": "YES if on 31 December 2027 the Central Military Commission of the Communist Party of China has seven or more members, counting its chairman and vice chairmen, according to official announcements by Xinhua. NO if it has six or fewer. If the 21st Party Congress has been held and a new commission was announced, the list announced then counts, minus anyone officially removed since.",
+    "deadline": "2027-12-31",
+    "category": "politics",
+    "edge_cases": ["A member who is only rumoured to be under investigation still counts until the removal is officially announced", "The state commission of the same name does not count if the two differ", "If no new commission has been announced by the date, the members then in office count"],
+    "search_terms": ["Central Military Commission Xi Jinping general", "Zhang Shengmin Central Military Commission", "21st Party Congress 2027"]
+   },
+   "settled_by": "Xinhua's list of the commission after the 21st Party Congress"
+  },
+  {
+   "slug": "beef-quota-2027",
+   "theme": "China-Australia trade",
+   "short": "Australia's 2027 beef quota in China is used up by the end of May",
+   "spec": {
+    "text": "Will China announce by 31 May 2027 that Australia's beef quota for 2027 is used up?",
+    "resolution_criteria": "YES if, by 31 May 2027, China's Ministry of Commerce publicly announces that imports of beef from Australia have reached 100 percent of the country quota for 2027 under the beef safeguard (209,000 tonnes), or that the additional 55 percent tariff will apply to Australian beef for the rest of 2027. NO otherwise. Settled by the ministry's notice, or by Reuters, Bloomberg or Beef Central quoting it.",
+    "deadline": "2027-05-31",
+    "category": "economics",
+    "edge_cases": ["A notice that 80 percent of the quota is used does not count", "If the safeguard is dropped or the quota for Australia is raised, the question resolves NO unless the new quota is also announced as used up by the date", "Trade estimates without a Chinese notice do not count"],
+    "search_terms": ["Australian beef China quota", "China beef safeguard tariff 55%", "Australia China trade beef exports"]
+   },
+   "settled_by": "A notice by China's Ministry of Commerce"
+  },
+  {
+   "slug": "aukus-undersea-drones",
+   "theme": "AUKUS and defence",
+   "short": "The first AUKUS undersea drone project delivers something in 2027, as promised",
+   "spec": {
+    "text": "Will an AUKUS government announce by 31 December 2027 that the joint undersea drone project has made its first delivery?",
+    "resolution_criteria": "YES if, by 31 December 2027, the defence ministry or a defence minister of Australia, the United Kingdom or the United States publicly states that a payload or enabling system developed under the first AUKUS Pillar II Signature Project (for uncrewed undersea vehicles) has been delivered to, or has entered service with, the armed forces of at least one of the three countries. NO otherwise. Settled by an official statement, release or fact sheet.",
+    "deadline": "2027-12-31",
+    "category": "geopolitics",
+    "edge_cases": ["A trial, a demonstration, a contract or a prototype that stays with the maker does not count", "Delivery of an undersea vehicle that is not described as part of the signature project does not count", "A delivery made in 2027 but announced later does not count"],
+    "search_terms": ["AUKUS Pillar II uncrewed undersea vehicles", "AUKUS signature project undersea", "AUKUS Marles Hegseth"]
+   },
+   "settled_by": "A statement by one of the three defence ministries"
+  },
+  {
+   "slug": "solomon-islands-treaty",
+   "theme": "Pacific islands",
+   "short": "The Australia-Solomon Islands treaty is in force by the end of June 2027",
+   "spec": {
+    "text": "Will the treaty between Australia and Solomon Islands signed on 25 November 2026 be in force by 30 June 2027?",
+    "resolution_criteria": "YES if, by 30 June 2027, the government of Australia or of Solomon Islands publicly states that the treaty signed in Canberra on 25 November 2026 has entered into force. NO otherwise. Settled by a statement of either government or by the Australian Treaties Database.",
+    "deadline": "2027-06-30",
+    "category": "geopolitics",
+    "edge_cases": ["Approval by one parliament or cabinet alone does not count", "Provisional application of parts of the treaty does not count", "A changed treaty that replaces it counts only if it is in force by the date"],
+    "search_terms": ["Solomon Islands Australia treaty", "Solomon Islands parliament Wale", "Pacific security pact Australia China"]
+   },
+   "settled_by": "A statement of either government, or the Australian Treaties Database"
+  },
+  {
+   "slug": "xi-takaichi-meeting",
+   "theme": "Japan, Korea, India and the Quad",
+   "short": "Xi Jinping holds a formal meeting with Japan's prime minister by the end of 2027",
+   "spec": {
+    "text": "Will Xi Jinping hold a formal bilateral meeting with the prime minister of Japan by 31 December 2027?",
+    "resolution_criteria": "YES if, between 24 December 2026 and 31 December 2027, Xi Jinping and whoever is then prime minister of Japan hold a bilateral meeting in person that the foreign ministry of China or of Japan describes as a meeting or summit in a published readout. NO otherwise.",
+    "deadline": "2027-12-31",
+    "category": "geopolitics",
+    "edge_cases": ["A handshake, a short exchange before a session or a photo does not count", "A telephone or video call does not count", "A meeting with a successor of Sanae Takaichi counts"],
+    "search_terms": ["Xi Jinping Takaichi", "China Japan relations", "Japan prime minister Takaichi China Taiwan"]
+   },
+   "settled_by": "A published readout by either foreign ministry"
+  },
+  {
+   "slug": "rare-earth-controls",
+   "theme": "Critical minerals",
+   "short": "China's paused rare earth export controls take effect by the end of 2027",
+   "spec": {
+    "text": "Will China's suspended October 2025 rare earth export controls take effect by 31 December 2027?",
+    "resolution_criteria": "YES if, by 31 December 2027, any of the export control notices that China's Ministry of Commerce issued on 9 October 2025 and then suspended (numbers 55, 56, 57, 58, 61 and 62 of 2025) is in effect, because the suspension ended without being renewed or was withdrawn. NO if all of them are still suspended or have been cancelled. Settled by the ministry's notices.",
+    "deadline": "2027-12-31",
+    "category": "economics",
+    "edge_cases": ["The older controls of April 2025 on seven rare earths stay in force and do not count", "A new notice with another number does not count unless it puts one of the named notices into effect", "A gap of less than seven days between two suspensions does not count"],
+    "search_terms": ["China rare earth export controls suspension", "US China trade truce extension", "rare earths Ministry of Commerce"]
+   },
+   "settled_by": "Notices by China's Ministry of Commerce"
+  },
+  {
+   "slug": "blackwell-chips-china",
+   "theme": "Technology controls",
+   "short": "Washington allows a Blackwell-class Nvidia chip to be sold to China by the end of 2027",
+   "spec": {
+    "text": "Will the United States allow Nvidia to sell a Blackwell or newer AI chip to China by 31 December 2027?",
+    "resolution_criteria": "YES if, by 31 December 2027, the US government publicly announces, or Nvidia confirms, that a licence or a rule allows the export to buyers in mainland China of a data centre AI chip of Nvidia's Blackwell generation or a newer one, including a version with reduced performance such as the B30A. NO otherwise. Settled by the US Commerce Department, the White House or an Nvidia filing.",
+    "deadline": "2027-12-31",
+    "category": "companies",
+    "edge_cases": ["The H20 and H200, which are older, do not count", "Chips for gaming or for cars do not count", "Permission is enough: no chip has to be delivered, and it does not matter whether China lets it in"],
+    "search_terms": ["Nvidia China Blackwell export", "AI chip export controls China Commerce Department", "Nvidia H200 China"]
+   },
+   "settled_by": "The US Commerce Department, the White House or an Nvidia filing"
+  }
+ ]
+}

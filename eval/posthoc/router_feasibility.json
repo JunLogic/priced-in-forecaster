@@ -1,0 +1,527 @@
+{
+ "label": "POST-HOC, DESCRIPTIVE, not a gate; feasibility only, not a G3 candidate. Fit and threshold on val, evaluated once on dev; both are design sets (D-37).",
+ "features": [
+  "stratum=ladder",
+  "stratum=siblings",
+  "stratum=isolated",
+  "stratum=hidden-event",
+  "n_siblings",
+  "n_context",
+  "same_family_as_heuristic",
+  "crosses_events",
+  "n_inputs",
+  "abs_p_model_minus_p_heuristic",
+  "spec_valid"
+ ],
+ "label_definition": "y = (kl_heuristic - kl_model) > 1e-9",
+ "seed": 0,
+ "cv": "GroupKFold(5) by event on val (out-of-fold probabilities for the threshold)",
+ "bootstrap": {
+  "draws": 2000,
+  "seed": 0,
+  "cluster": "event"
+ },
+ "not_fitted": {
+  "grpo": "no GRPO val records (only dev, G2)"
+ },
+ "arms": {
+  "sft": {
+   "val_n": 800,
+   "val_positive_rate": 0.11,
+   "dev_positive_rate": 0.115,
+   "models": {
+    "logistic": {
+     "threshold": {
+      "threshold": Infinity,
+      "val_oof_gain": 0.0,
+      "val_oof_share_routed": 0.0
+     },
+     "val_auc_oof": 0.796667517875383,
+     "dev_auc": 0.845177781871776,
+     "val_auc_oof_disagreeing": {
+      "n": 242,
+      "positive_rate": 0.36363636363636365,
+      "auc": 0.5270808736717828
+     },
+     "dev_auc_disagreeing": {
+      "n": 214,
+      "positive_rate": 0.42990654205607476,
+      "auc": 0.5503831076265145
+     },
+     "val_in_sample_refit": {
+      "gain": 0.0,
+      "share_routed": 0.0
+     },
+     "dev": {
+      "router_vs_heuristic": {
+       "mean": 0.0,
+       "lo": 0.0,
+       "hi": 0.0,
+       "n": 800,
+       "clusters": 223
+      },
+      "share_routed": 0.0,
+      "n_routed": 0,
+      "routed_share_beats": null,
+      "routed_share_loses": null,
+      "always_model_vs_heuristic": {
+       "mean": -0.06376630734324348,
+       "lo": -0.11418723087981064,
+       "hi": -0.02033029051884335,
+       "n": 800,
+       "clusters": 223
+      },
+      "oracle_vs_heuristic": {
+       "mean": 0.030304002327145575,
+       "lo": 0.01452238665019263,
+       "hi": 0.048237730709237314,
+       "n": 800,
+       "clusters": 223
+      },
+      "by_stratum": {
+       "ladder": {
+        "router_vs_heuristic": {
+         "mean": 0.0,
+         "lo": 0.0,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 68
+        },
+        "share_routed": 0.0
+       },
+       "siblings": {
+        "router_vs_heuristic": {
+         "mean": 0.0,
+         "lo": 0.0,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 69
+        },
+        "share_routed": 0.0
+       },
+       "isolated": {
+        "router_vs_heuristic": {
+         "mean": 0.0,
+         "lo": 0.0,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 82
+        },
+        "share_routed": 0.0
+       },
+       "hidden-event": {
+        "router_vs_heuristic": {
+         "mean": 0.0,
+         "lo": 0.0,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 98
+        },
+        "share_routed": 0.0
+       }
+      }
+     },
+     "importance": {
+      "standardised_coefficient": {
+       "stratum=ladder": 0.05951926550127959,
+       "stratum=siblings": 0.23075974037448074,
+       "stratum=isolated": -0.3044248764734216,
+       "stratum=hidden-event": 0.014145870597662008,
+       "n_siblings": 0.2662643993763769,
+       "n_context": 0.2662643993763774,
+       "same_family_as_heuristic": -0.8538602163882083,
+       "crosses_events": 0.24279662654787473,
+       "n_inputs": 0.056599532103704366,
+       "abs_p_model_minus_p_heuristic": 0.084392578111574,
+       "spec_valid": 0.23816607547157298
+      },
+      "permutation_auc_drop_val": {
+       "stratum=ladder": 0.005824661644535228,
+       "stratum=siblings": 0.005383762129724195,
+       "stratum=isolated": 0.01286389172625128,
+       "stratum=hidden-event": 0.0004672337844739416,
+       "n_siblings": 0.020156888406537277,
+       "n_context": 0.020155292390194073,
+       "same_family_as_heuristic": 0.17711950970377938,
+       "crosses_events": 0.017450044688457605,
+       "n_inputs": 0.0031828555924412636,
+       "abs_p_model_minus_p_heuristic": 0.012183190755873357,
+       "spec_valid": 0.01033540283452502
+      }
+     }
+    },
+    "gbt": {
+     "threshold": {
+      "threshold": 0.7542549040853977,
+      "val_oof_gain": 0.0009401726018152458,
+      "val_oof_share_routed": 0.0025
+     },
+     "val_auc_oof": 0.9139667390194075,
+     "dev_auc": 0.9274364406779662,
+     "val_auc_oof_disagreeing": {
+      "n": 242,
+      "positive_rate": 0.36363636363636365,
+      "auc": 0.6025309917355373
+     },
+     "dev_auc_disagreeing": {
+      "n": 214,
+      "positive_rate": 0.42990654205607476,
+      "auc": 0.5788934426229507
+     },
+     "val_in_sample_refit": {
+      "gain": 3.866805696840285e-05,
+      "share_routed": 0.0025
+     },
+     "dev": {
+      "router_vs_heuristic": {
+       "mean": -0.0010581985454467687,
+       "lo": -0.003143358981736117,
+       "hi": 0.0,
+       "n": 800,
+       "clusters": 223
+      },
+      "share_routed": 0.00125,
+      "n_routed": 1,
+      "routed_share_beats": 0.0,
+      "routed_share_loses": 1.0,
+      "always_model_vs_heuristic": {
+       "mean": -0.06376630734324348,
+       "lo": -0.11418723087981064,
+       "hi": -0.02033029051884335,
+       "n": 800,
+       "clusters": 223
+      },
+      "oracle_vs_heuristic": {
+       "mean": 0.030304002327145575,
+       "lo": 0.01452238665019263,
+       "hi": 0.048237730709237314,
+       "n": 800,
+       "clusters": 223
+      },
+      "by_stratum": {
+       "ladder": {
+        "router_vs_heuristic": {
+         "mean": 0.0,
+         "lo": 0.0,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 68
+        },
+        "share_routed": 0.0
+       },
+       "siblings": {
+        "router_vs_heuristic": {
+         "mean": -0.004232794181787075,
+         "lo": -0.012270457595366284,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 69
+        },
+        "share_routed": 0.005
+       },
+       "isolated": {
+        "router_vs_heuristic": {
+         "mean": 0.0,
+         "lo": 0.0,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 82
+        },
+        "share_routed": 0.0
+       },
+       "hidden-event": {
+        "router_vs_heuristic": {
+         "mean": 0.0,
+         "lo": 0.0,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 98
+        },
+        "share_routed": 0.0
+       }
+      }
+     },
+     "importance": {
+      "impurity": {
+       "stratum=ladder": 0.027886360228567636,
+       "stratum=siblings": 0.0,
+       "stratum=isolated": 0.006220363650507742,
+       "stratum=hidden-event": 0.0010715912393456813,
+       "n_siblings": 0.008849562517908152,
+       "n_context": 0.0050276269240897365,
+       "same_family_as_heuristic": 0.0391805123770703,
+       "crosses_events": 0.0,
+       "n_inputs": 0.08126326556747172,
+       "abs_p_model_minus_p_heuristic": 0.8258705988058381,
+       "spec_valid": 0.0046301186892008335
+      },
+      "permutation_auc_drop_val": {
+       "stratum=ladder": 0.0031944267109294544,
+       "stratum=siblings": 0.0,
+       "stratum=isolated": 0.0009943181818181269,
+       "stratum=hidden-event": 0.00015720760980594828,
+       "n_siblings": 0.0014563649131766443,
+       "n_context": 0.0007864370531153797,
+       "same_family_as_heuristic": 0.011036054009192997,
+       "crosses_events": 0.0,
+       "n_inputs": 0.017381415985699644,
+       "abs_p_model_minus_p_heuristic": 0.3464169433094994,
+       "spec_valid": 0.0012253415474974215
+      }
+     }
+    }
+   }
+  },
+  "sft_pguard": {
+   "val_n": 800,
+   "val_positive_rate": 0.1025,
+   "dev_positive_rate": 0.10625,
+   "models": {
+    "logistic": {
+     "threshold": {
+      "threshold": 0.6817264566497264,
+      "val_oof_gain": 0.00016176450333268928,
+      "val_oof_share_routed": 0.015
+     },
+     "val_auc_oof": 0.7936255859773083,
+     "dev_auc": 0.8407980255039078,
+     "val_auc_oof_disagreeing": {
+      "n": 214,
+      "positive_rate": 0.38317757009345793,
+      "auc": 0.5549242424242424
+     },
+     "dev_auc_disagreeing": {
+      "n": 186,
+      "positive_rate": 0.45698924731182794,
+      "auc": 0.5337798485730927
+     },
+     "val_in_sample_refit": {
+      "gain": -0.003740785083855572,
+      "share_routed": 0.00625
+     },
+     "dev": {
+      "router_vs_heuristic": {
+       "mean": 0.00046519732028592944,
+       "lo": -0.002892984226861141,
+       "hi": 0.004459128914207996,
+       "n": 800,
+       "clusters": 223
+      },
+      "share_routed": 0.0025,
+      "n_routed": 2,
+      "routed_share_beats": 0.5,
+      "routed_share_loses": 0.5,
+      "always_model_vs_heuristic": {
+       "mean": -0.004267524419857982,
+       "lo": -0.029628642625929794,
+       "hi": 0.021850043982540052,
+       "n": 800,
+       "clusters": 223
+      },
+      "oracle_vs_heuristic": {
+       "mean": 0.028845409923860837,
+       "lo": 0.013368092851371596,
+       "hi": 0.047089209933509554,
+       "n": 800,
+       "clusters": 223
+      },
+      "by_stratum": {
+       "ladder": {
+        "router_vs_heuristic": {
+         "mean": 0.0,
+         "lo": 0.0,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 68
+        },
+        "share_routed": 0.0
+       },
+       "siblings": {
+        "router_vs_heuristic": {
+         "mean": 0.0018607892811437177,
+         "lo": -0.01024063108496873,
+         "hi": 0.01924801293735947,
+         "n": 200,
+         "clusters": 69
+        },
+        "share_routed": 0.01
+       },
+       "isolated": {
+        "router_vs_heuristic": {
+         "mean": 0.0,
+         "lo": 0.0,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 82
+        },
+        "share_routed": 0.0
+       },
+       "hidden-event": {
+        "router_vs_heuristic": {
+         "mean": 0.0,
+         "lo": 0.0,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 98
+        },
+        "share_routed": 0.0
+       }
+      }
+     },
+     "importance": {
+      "standardised_coefficient": {
+       "stratum=ladder": 0.14132504698138326,
+       "stratum=siblings": 0.3229001719123027,
+       "stratum=isolated": -0.39770726473078233,
+       "stratum=hidden-event": -0.066517954162903,
+       "n_siblings": 0.2411992003497123,
+       "n_context": 0.24119920034971368,
+       "same_family_as_heuristic": -0.8027184123783525,
+       "crosses_events": 0.5677932398395042,
+       "n_inputs": 0.2540244647563084,
+       "abs_p_model_minus_p_heuristic": 0.062458608301930216,
+       "spec_valid": 0.22249024433358147
+      },
+      "permutation_auc_drop_val": {
+       "stratum=ladder": 0.012641823493443931,
+       "stratum=siblings": 0.01925232692438354,
+       "stratum=isolated": 0.037356902642842686,
+       "stratum=hidden-event": 0.0020674808071201646,
+       "n_siblings": 0.022235291120320792,
+       "n_context": 0.022233592635369375,
+       "same_family_as_heuristic": 0.15585128065765347,
+       "crosses_events": 0.04567480807120058,
+       "n_inputs": 0.01792623479855975,
+       "abs_p_model_minus_p_heuristic": 0.01282313676200834,
+       "spec_valid": 0.009994734696650704
+      }
+     }
+    },
+    "gbt": {
+     "threshold": {
+      "threshold": 0.6687990435393532,
+      "val_oof_gain": 0.0034454569056700736,
+      "val_oof_share_routed": 0.015
+     },
+     "val_auc_oof": 0.9333939126299341,
+     "dev_auc": 0.9402714932126697,
+     "val_auc_oof_disagreeing": {
+      "n": 214,
+      "positive_rate": 0.38317757009345793,
+      "auc": 0.6377032520325203
+     },
+     "dev_auc_disagreeing": {
+      "n": 186,
+      "positive_rate": 0.45698924731182794,
+      "auc": 0.5771694816540478
+     },
+     "val_in_sample_refit": {
+      "gain": 0.004822705257552023,
+      "share_routed": 0.0225
+     },
+     "dev": {
+      "router_vs_heuristic": {
+       "mean": -0.0009786397819078652,
+       "lo": -0.0030798788894985476,
+       "hi": 0.0003033287232641697,
+       "n": 800,
+       "clusters": 223
+      },
+      "share_routed": 0.01,
+      "n_routed": 8,
+      "routed_share_beats": 0.5,
+      "routed_share_loses": 0.5,
+      "always_model_vs_heuristic": {
+       "mean": -0.004267524419857982,
+       "lo": -0.029628642625929794,
+       "hi": 0.021850043982540052,
+       "n": 800,
+       "clusters": 223
+      },
+      "oracle_vs_heuristic": {
+       "mean": 0.028845409923860837,
+       "lo": 0.013368092851371596,
+       "hi": 0.047089209933509554,
+       "n": 800,
+       "clusters": 223
+      },
+      "by_stratum": {
+       "ladder": {
+        "router_vs_heuristic": {
+         "mean": -0.00011203815754543876,
+         "lo": -0.0003389419790412368,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 68
+        },
+        "share_routed": 0.01
+       },
+       "siblings": {
+        "router_vs_heuristic": {
+         "mean": -0.004308973285704719,
+         "lo": -0.01230870465575244,
+         "hi": 0.0001444555582085563,
+         "n": 200,
+         "clusters": 69
+        },
+        "share_routed": 0.015
+       },
+       "isolated": {
+        "router_vs_heuristic": {
+         "mean": 0.0005064523156186975,
+         "lo": 0.0,
+         "hi": 0.0015118226444501023,
+         "n": 200,
+         "clusters": 82
+        },
+        "share_routed": 0.015
+       },
+       "hidden-event": {
+        "router_vs_heuristic": {
+         "mean": 0.0,
+         "lo": 0.0,
+         "hi": 0.0,
+         "n": 200,
+         "clusters": 98
+        },
+        "share_routed": 0.0
+       }
+      }
+     },
+     "importance": {
+      "impurity": {
+       "stratum=ladder": 0.037890607284196506,
+       "stratum=siblings": 0.0,
+       "stratum=isolated": 0.0,
+       "stratum=hidden-event": 0.0,
+       "n_siblings": 0.005433308714025304,
+       "n_context": 0.009061893688223438,
+       "same_family_as_heuristic": 0.03995711112092389,
+       "crosses_events": 0.02528690323593456,
+       "n_inputs": 0.0691127568394577,
+       "abs_p_model_minus_p_heuristic": 0.8094721046806759,
+       "spec_valid": 0.003785314436562749
+      },
+      "permutation_auc_drop_val": {
+       "stratum=ladder": 0.003924774101501449,
+       "stratum=siblings": 0.0,
+       "stratum=isolated": 0.0,
+       "stratum=hidden-event": 0.0,
+       "n_siblings": 0.0004309905564236105,
+       "n_context": 0.002614817582716156,
+       "same_family_as_heuristic": 0.006754025409334829,
+       "crosses_events": 0.002813540322032765,
+       "n_inputs": 0.007887764114409907,
+       "abs_p_model_minus_p_heuristic": 0.2981647870099871,
+       "spec_valid": 0.0009672871798355409
+      }
+     }
+    }
+   }
+  }
+ },
+ "pm_db_sha256": {
+  "before": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5",
+  "after": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5"
+ }
+}

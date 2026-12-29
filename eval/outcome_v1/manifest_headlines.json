@@ -1,0 +1,46 @@
+{
+ "version": "outcome-v1",
+ "headlines": true,
+ "code_commit": "d6d9a2e88e46e4f9cc79db00296e4336931a169e",
+ "built_from": {
+  "rows_train.jsonl": "f3885f3a701c41dfea4c90fd9c937e2c0da307fa16222499664ef7cfd2bb0f24",
+  "labels_train.jsonl": "a0793651e3f57403ba348c97bb7edaa59ff1097cc03cfbfb192d64887826561d",
+  "yardstick_train.jsonl": "57951ce70a4d9fc26159e1c13935fa5f1184d101aa175c6947b35e492532450e",
+  "rows_tune.jsonl": "7319eaab4e3a1dd2e66d0122d21aa6d47514d3e0aa4c289ce0929e980a5ae7bd",
+  "labels_tune.jsonl": "91a690ee7a21a1e600c21d60bd786f789100f2d0672e8bb98bc27d5f80371159",
+  "yardstick_tune.jsonl": "d21ed878253343d941247961eb3165675a206fbeafce251898a425669a054852",
+  "rows_test.jsonl": "74b7a8bb6199e1c6e4b46d0dd56e54e906eeed80bb1881dcbf62b4a39e91cd25",
+  "test_LOCKED/labels_test.jsonl": "a581e576144b7f970cacf38a8060571cd40039096e1829a2dd3e993d96ef4427",
+  "test_LOCKED/yardstick_test.jsonl": "9e3ba536efb98ed09086af35f76e412f76dd9e38a9038a43833cce816c50a3da"
+ },
+ "files_sha256": {
+  "rows_train.jsonl": "64967548fbf20358d3937ae647ceefa4d3784054b1d6430a07182c733c7f839a",
+  "rows_tune.jsonl": "c6166e7f4ed7824d9895aed72fb2bbd6d50df8a1df59e10860c3aa503ceb2a3a",
+  "rows_test.jsonl": "694daf1259d8d11840491adce2c8c22679127f7625f9d6816fffa1ca13246521",
+  "labels_train.jsonl": "a0793651e3f57403ba348c97bb7edaa59ff1097cc03cfbfb192d64887826561d",
+  "yardstick_train.jsonl": "57951ce70a4d9fc26159e1c13935fa5f1184d101aa175c6947b35e492532450e",
+  "labels_tune.jsonl": "91a690ee7a21a1e600c21d60bd786f789100f2d0672e8bb98bc27d5f80371159",
+  "yardstick_tune.jsonl": "d21ed878253343d941247961eb3165675a206fbeafce251898a425669a054852",
+  "test_LOCKED/labels_test.jsonl": "a581e576144b7f970cacf38a8060571cd40039096e1829a2dd3e993d96ef4427",
+  "test_LOCKED/yardstick_test.jsonl": "9e3ba536efb98ed09086af35f76e412f76dd9e38a9038a43833cce816c50a3da"
+ },
+ "news_cache.jsonl": "23cdb6dbc6c98deed9ad47d3fe20a763a358a6c5091d228a598be5efae104c5d",
+ "headlines_found": {
+  "train": {
+   "rows": 2716,
+   "rows since 6 Jan 2026": 1581,
+   "rows with a headline": 490
+  },
+  "tune": {
+   "rows": 350,
+   "rows since 6 Jan 2026": 350,
+   "rows with a headline": 96
+  },
+  "test": {
+   "rows": 823,
+   "rows since 6 Jan 2026": 823,
+   "rows with a headline": 222
+  }
+ },
+ "trimmed": {}
+}

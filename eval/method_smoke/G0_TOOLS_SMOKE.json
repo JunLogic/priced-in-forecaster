@@ -1,0 +1,169 @@
+{
+ "label": "SMOKE (n=10, 1 bank, < 20 clusters: no intervals, not a result)",
+ "bank": "20261212T082147Z",
+ "mode": "hidden_price",
+ "model": "qwen3:8b on the owner's ollama (inference only)",
+ "tool_api": "ollama native",
+ "tools": [
+  "base_rate",
+  "news_search (frozen GKG corpus)",
+  "kalshi_tool",
+  "fetch_url",
+  "python_calc",
+  "update_math"
+ ],
+ "m5-local-tools10 (runner-v0.5, context bug)": {
+  "batch": "m5-local-tools10",
+  "n_tasks": 10,
+  "runs_used": 19,
+  "outcomes": {
+   "l1_fail": 4,
+   "schema_fail": 3,
+   "valid": 3
+  },
+  "valid_record_rate": 0.7,
+  "l1_pass_rate": 0.3,
+  "l1_pass_first_ask_rate": 0.1,
+  "failed_l1_checks": {
+   "arithmetic": 3,
+   "base_rate_provenance": 1,
+   "coherence_declared": 1,
+   "large_update_sources": 1,
+   "schema": 3,
+   "sources_retrieved": 2
+  },
+  "tool_call_rate": 1.0,
+  "calls_per_task_by_tool": {
+   "WebFetch": 5.4,
+   "WebSearch": 1.9,
+   "base_rate": 1.5,
+   "kalshi_tool": 3.6,
+   "python_calc": 0.6,
+   "update_math": 0.2
+  },
+  "calls_per_task_median": 11.0,
+  "no_tool_call_rate": 0.0,
+  "unretrieved_source_rate": 0.1,
+  "base_rate_n_unseen_rate": 0.1,
+  "loop_detected_rate": 0.4,
+  "loop_stopped_rate": 0.1,
+  "cap_rate": 0.4,
+  "done_reasons": {
+   "length": 11,
+   "stop": 162
+  },
+  "median_wall_s_per_run": 109.1,
+  "median_wall_s_per_task": 109.05000000000001,
+  "leaks": {
+   "n_records": 7,
+   "n_flagged": 1
+  },
+  "kl_hidden_price": {
+   "n_unflagged": 6,
+   "agent": {
+    "mean": 0.1597,
+    "median": 0.05,
+    "trimmed5": 0.1597
+   },
+   "stratum_base_rate": {
+    "mean": 0.3705,
+    "median": 0.2801,
+    "trimmed5": 0.3705
+   },
+   "uniform": {
+    "mean": 0.2837,
+    "median": 0.2543,
+    "trimmed5": 0.2837
+   },
+   "own_base_rate": {
+    "mean": 0.2563,
+    "median": 0.2111,
+    "trimmed5": 0.2563
+   }
+  }
+ },
+ "m5-local-tools10b (runner-v0.6)": {
+  "batch": "m5-local-tools10b",
+  "n_tasks": 10,
+  "runs_used": 20,
+  "outcomes": {
+   "l1_fail": 9,
+   "valid": 1
+  },
+  "valid_record_rate": 1.0,
+  "l1_pass_rate": 0.1,
+  "l1_pass_first_ask_rate": 0.0,
+  "failed_l1_checks": {
+   "arithmetic": 2,
+   "base_rate_provenance": 6,
+   "coherence_declared": 1,
+   "large_update_sources": 2,
+   "source_dates": 1,
+   "sources_retrieved": 6
+  },
+  "tool_call_rate": 1.0,
+  "calls_per_task_by_tool": {
+   "WebFetch": 3.2,
+   "WebSearch": 1.2,
+   "base_rate": 1.1,
+   "kalshi_tool": 3.7,
+   "python_calc": 0.3,
+   "update_math": 0.1
+  },
+  "calls_per_task_median": 10.0,
+  "no_tool_call_rate": 0.0,
+  "unretrieved_source_rate": 0.3,
+  "base_rate_n_unseen_rate": 0.6,
+  "loop_detected_rate": 0.5,
+  "loop_stopped_rate": 0.1,
+  "cap_rate": 0.0,
+  "done_reasons": {
+   "length": 2,
+   "stop": 132
+  },
+  "median_wall_s_per_run": 85.8,
+  "median_wall_s_per_task": 85.80000000000001,
+  "leaks": {
+   "n_records": 10,
+   "n_flagged": 1
+  },
+  "kl_hidden_price": {
+   "n_unflagged": 9,
+   "agent": {
+    "mean": 0.2731,
+    "median": 0.0643,
+    "trimmed5": 0.2731
+   },
+   "stratum_base_rate": {
+    "mean": 0.3293,
+    "median": 0.2619,
+    "trimmed5": 0.3293
+   },
+   "uniform": {
+    "mean": 0.2305,
+    "median": 0.2294,
+    "trimmed5": 0.2305
+   },
+   "own_base_rate": {
+    "mean": 0.4302,
+    "median": 0.1742,
+    "trimmed5": 0.4302
+   }
+  }
+ },
+ "reference": {
+  "m5-local-smoke10 (no tools, runner-v0.3, method-v0.2 L1)": {
+   "kl_mean": 0.459,
+   "kl_median": 0.261,
+   "tool_calls": 0,
+   "stratum_base_rate_mean": 0.303,
+   "flat_0.5_mean": 0.227
+  },
+  "m5-frontier sonnet (9 unflagged)": {
+   "kl_mean": 0.078,
+   "kl_median": 0.071,
+   "stratum_base_rate_mean": 0.29,
+   "flat_0.5_mean": 0.273
+  }
+ }
+}

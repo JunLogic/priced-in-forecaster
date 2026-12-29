@@ -1,0 +1,40 @@
+[
+  {
+    "id": "700001",
+    "question": "Will the Coalition form government after the 2026 Victorian state election?",
+    "slug": "coalition-govt-victoria-2026",
+    "description": "Resolves YES if the Liberal-National Coalition forms government following the 2026 Victorian state election. FIXTURE: illustrative, not a real market.",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"0.39\", \"0.61\"]",
+    "clobTokenIds": "[\"111\", \"222\"]",
+    "bestBid": 0.38,
+    "bestAsk": 0.40,
+    "lastTradePrice": 0.39,
+    "volumeNum": 50000,
+    "startDateIso": "2026-01-15T00:00:00Z",
+    "endDateIso": "2026-12-31T00:00:00Z",
+    "closed": false,
+    "active": true,
+    "events": [{"id": "9001", "slug": "victoria-2026"}]
+  },
+  {
+    "id": "700002",
+    "question": "Will the Fed cut rates at the December meeting?",
+    "slug": "fed-cut-december",
+    "description": "FIXTURE: resolved example.",
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"1\", \"0\"]",
+    "clobTokenIds": "[\"333\", \"444\"]",
+    "startDate": "2025-09-01T00:00:00Z",
+    "endDate": "2025-12-11T00:00:00Z",
+    "closedTime": "2025-12-11 19:05:00+00",
+    "closed": true
+  },
+  {
+    "id": "700003",
+    "question": "Who will win the election?",
+    "outcomes": "[\"Alice\", \"Bob\", \"Carol\"]",
+    "outcomePrices": "[\"0.5\", \"0.3\", \"0.2\"]",
+    "closed": false
+  }
+]

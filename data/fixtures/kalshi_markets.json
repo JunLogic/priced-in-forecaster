@@ -1,0 +1,34 @@
+{
+  "markets": [
+    {
+      "ticker": "KXFEDDECISION-26DEC-H25",
+      "event_ticker": "KXFEDDECISION-26DEC",
+      "series_ticker": "KXFEDDECISION",
+      "title": "Fed decision in December 2026",
+      "yes_sub_title": "Hike 25bps",
+      "rules_primary": "FIXTURE: resolves Yes if the FOMC raises the upper bound by 25bps.",
+      "open_time": "2026-06-01T14:00:00Z",
+      "close_time": "2026-12-09T18:55:00Z",
+      "status": "active",
+      "result": "",
+      "yes_bid_dollars": "0.0600",
+      "yes_ask_dollars": "0.0800",
+      "last_price_dollars": "0.0700",
+      "volume_fp": "123456.00"
+    },
+    {
+      "ticker": "OLDSTYLE-25",
+      "event_ticker": "OLDSTYLE-25",
+      "title": "Legacy cents payload",
+      "open_time": "2025-01-01T00:00:00Z",
+      "close_time": "2025-06-01T00:00:00Z",
+      "status": "finalized",
+      "result": "no",
+      "yes_bid": 12,
+      "yes_ask": 15,
+      "last_price": 13,
+      "volume": 900
+    }
+  ],
+  "cursor": ""
+}

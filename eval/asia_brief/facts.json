@@ -1,0 +1,274 @@
+{
+ "schema": "asia-brief-facts-v1",
+ "checked_on": "2026-12-25",
+ "about": "Found by hand with web searches on 23 December 2026, for the reader; read again and two added or updated on 25 December. The AI model did not see them. 'read': page = we opened the page; excerpt = we saw only the search engine's excerpt of it.",
+ "betting_odds": "No search showed betting odds on any of the ten questions.",
+ "questions": {
+  "taiwan-named-exercise": {
+   "facts": [
+    {
+     "text": "Taiwan's defence ministry said it was closely monitoring the possibility of large drills in the usual November to December season. By that date China had held no large encirclement exercise in 2026. It had held at least one a year from 2022 to 2025.",
+     "source": "Focus Taiwan (Central News Agency)",
+     "date": "2026-10-15",
+     "url": "https://focustaiwan.tw/politics/202610150010",
+     "read": "page"
+    },
+    {
+     "text": "The last named exercise, Justice Mission 2025, began on 29 December 2025, days after a record US arms sale to Taiwan. It was the sixth round of large drills since 2022.",
+     "source": "Al Jazeera",
+     "date": "2025-12-30",
+     "url": "https://aljazeera.com/news/2025/12/30/how-are-chinas-new-war-games-around-taiwan-different-from-earlier-drills",
+     "read": "page"
+    }
+   ],
+   "unknown": [
+    "We found no report of a named exercise in 2026, but our search for late December was thin. One could begin while you read this."
+   ]
+  },
+  "south-china-sea-code": {
+   "facts": [
+    {
+     "text": "ASEAN and China did not finish the code by their target of end 2026. About 80 percent of the draft is agreed provisionally. Whether it will be legally binding is still open.",
+     "source": "Al Jazeera",
+     "date": "2026-11-16",
+     "url": "https://aljazeera.com/news/2026/11/16/asean-china-fall-short-of-agreeing-on-south-china-sea-code",
+     "read": "page"
+    },
+    {
+     "text": "An analyst said that the remaining differences, such as the area covered, need major concessions. Talks have run for over two decades. Singapore takes over the ASEAN chair in 2027.",
+     "source": "Interaksyon / Philstar",
+     "date": "2026-11-15",
+     "url": "https://interaksyon.philstar.com/politics-issues/2026/11/15/321908/asean-china-failed-conclude-south-china-sea-code-of-conduct/",
+     "read": "page"
+    },
+    {
+     "text": "China's Premier Li Qiang committed to an early conclusion of the code, according to the Philippine foreign minister.",
+     "source": "The Jakarta Post",
+     "date": "2026-11-16",
+     "url": "https://www.thejakartapost.com/world/2026/11/16/china-commits-to-early-conclusion-of-south-china-sea-code-philippines-says",
+     "read": "excerpt"
+    }
+   ],
+   "unknown": [
+    "How much of the last 20 percent is wording, and how much is the real dispute."
+   ]
+  },
+  "china-growth-target-2027": {
+   "facts": [
+    {
+     "text": "China set its 2026 target at 4.5 to 5 percent, down from around 5 percent the year before.",
+     "source": "Al Jazeera",
+     "date": "2026-03-05",
+     "url": "https://www.aljazeera.com/news/2026/3/5/china-economic-growth-target-set-below-5-for-the-first-time-at-key-meeting",
+     "read": "page"
+    },
+    {
+     "text": "Officials estimate that the economy grew by about 4.6 percent in 2026, near the bottom of that range.",
+     "source": "Global Times (Chinese state media)",
+     "date": "2026-12-14",
+     "url": "https://www.globaltimes.cn/page/202612/1376238.shtml",
+     "read": "page"
+    }
+   ],
+   "unknown": [
+    "The leadership normally settles the number in December, but it is only published in March. Officials may already know the answer."
+   ]
+  },
+  "central-military-commission": {
+   "facts": [
+    {
+     "text": "The commission still has only two active members, Xi Jinping and Zhang Shengmin. The plenum in October 2026 added nobody.",
+     "source": "The Jamestown Foundation",
+     "date": "2026-11-03",
+     "url": "https://jamestown.org/fifth-plenum-breaks-personnel-records/",
+     "read": "page"
+    },
+    {
+     "text": "It had seven members before a series of top officers fell.",
+     "source": "Kyunghyang Shinmun",
+     "date": "2026-10-29",
+     "url": "https://www.khan.co.kr/en/article/202610292153027",
+     "read": "page"
+    },
+    {
+     "text": "The 21st Party Congress will be held in Beijing in the second half of 2027.",
+     "source": "China Daily",
+     "date": "2026-10-30",
+     "url": "https://www.chinadailyhk.com/article/641966",
+     "read": "page"
+    }
+   ],
+   "unknown": [
+    "Whether Xi Jinping wants a commission of the old size at all. The size is not fixed in public rules that we know of."
+   ]
+  },
+  "beef-quota-2027": {
+   "facts": [
+    {
+     "text": "In 2026 the quota of 205,000 tonnes was used up on 18 June. An extra 55 percent tariff followed.",
+     "source": "Bloomberg",
+     "date": "2026-06-19",
+     "url": "https://news.bloomberglaw.com/international-trade/australian-beef-exports-face-55-china-tariff-as-quota-reached",
+     "read": "page"
+    },
+    {
+     "text": "The quota for 2027 is 209,000 tonnes and starts on 1 January.",
+     "source": "Trade and Investment Queensland",
+     "date": "2026-06-25",
+     "url": "https://www.tiq.qld.gov.au/news-and-events/insights-hub/articles/china-announced-safeguard-measures-on-beef-imports",
+     "read": "excerpt"
+    },
+    {
+     "text": "Trade press expected the 2027 quota to fill faster than in 2026, because beef shut out of the old quota arrives from 1 January.",
+     "source": "Beef Central",
+     "date": "2026-06-16",
+     "url": "https://www.beefcentral.com/?p=248733",
+     "read": "page"
+    },
+    {
+     "text": "Beef has been stored in bond to be released without the tariff from 1 January. Shipments to China in November were more than twice those of October.",
+     "source": "Beef Central",
+     "date": "2026-12-03",
+     "url": "https://www.beefcentral.com/?p=252191",
+     "read": "page"
+    }
+   ],
+   "unknown": [
+    "How much beef is waiting in bonded stores. A large stock would use up the quota faster than in 2026."
+   ]
+  },
+  "aukus-undersea-drones": {
+   "facts": [
+    {
+     "text": "The three defence ministers announced the project, with “delivery starting in 2027”.",
+     "source": "UK government, joint statement",
+     "date": "2026-05-30",
+     "url": "https://www.gov.uk/government/publications/aukus-defence-ministerial-joint-statement-30-may-2026/aukus-defence-ministerial-joint-statement-30-may-2026",
+     "read": "page"
+    },
+    {
+     "text": "First, each country develops its own payloads that the others can also fit. Jointly developed payloads come later.",
+     "source": "UK government, project fact sheet",
+     "date": "2026-05-30",
+     "url": "https://www.gov.uk/government/publications/aukus-defence-ministerial-joint-statement-30-may-2026/aukus-pillar-ii-fact-sheet-uncrewed-undersea-vehicles-payloads-and-enabling-systems",
+     "read": "page"
+    }
+   ],
+   "unknown": [
+    "Whether the governments would say so in public if something was delivered. Our rule needs a public statement."
+   ]
+  },
+  "solomon-islands-treaty": {
+   "facts": [
+    {
+     "text": "The treaty was signed in Canberra on 25 November 2026. It rules out foreign military bases and makes Australia the primary security partner.",
+     "source": "Al Jazeera",
+     "date": "2026-11-25",
+     "url": "https://aljazeera.com/news/2026/11/25/solomon-islands-signs-security-deal-with-australia",
+     "read": "page"
+    },
+    {
+     "text": "Prime Minister Matthew Wale plans to bring legislation to parliament in January or February to put the treaty into Solomon Islands law.",
+     "source": "The Defense Post",
+     "date": "2026-11-26",
+     "url": "https://thedefensepost.com/2026/11/26/australia-solomon-islands-treaty/amp/",
+     "read": "page"
+    },
+    {
+     "text": "Mr Wale adjourned parliament in September after an attempt to bring down his government.",
+     "source": "The Korea Herald",
+     "date": "2026-11-25",
+     "url": "https://www.koreaherald.com/article/10948949",
+     "read": "page"
+    },
+    {
+     "text": "A similar treaty with Vanuatu, signed on 29 June 2026, was announced to be in force on 27 November, about five months later.",
+     "source": "Prime Minister of Australia",
+     "date": "2026-11-27",
+     "url": "https://www.pm.gov.au/media/entry-force-landmark-vanuatu-australia-nakamal-agreement",
+     "read": "page"
+    }
+   ],
+   "unknown": [
+    "Whether Mr Wale's majority holds until the vote."
+   ]
+  },
+  "xi-takaichi-meeting": {
+   "facts": [
+    {
+     "text": "They have met formally once, for about 30 minutes on 31 October 2025 in Gyeongju, South Korea, before the row over Taiwan began.",
+     "source": "Prime Minister's Office of Japan",
+     "date": "2025-10-31",
+     "url": "https://japan.kantei.go.jp/104/diplomatic/202510/31china.html",
+     "read": "page"
+    },
+    {
+     "text": "Xi Jinping and Sanae Takaichi spoke for about 90 seconds at the G20 in Miami, their longest exchange since the row over Taiwan began in November 2025.",
+     "source": "The Star",
+     "date": "2026-12-18",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/xi-jinping-and-japans-sanae-takaichi-speak-for-90-seconds-in-rare-encounter-at-g20-summit",
+     "read": "page"
+    },
+    {
+     "text": "At the APEC summit in Shenzhen there was only a handshake. One Japanese official said that better ties could take several years. Ms Takaichi faces a party leadership vote next autumn.",
+     "source": "Asia News Network",
+     "date": "2026-11-20",
+     "url": "https://asianews.network/?p=315994",
+     "read": "page"
+    }
+   ],
+   "unknown": [
+    "Who will be prime minister of Japan at the end of 2027. A new one might get a meeting sooner."
+   ]
+  },
+  "rare-earth-controls": {
+   "facts": [
+    {
+     "text": "China extended the pause on six export control notices of October 2025 by two months, to 10 January 2027.",
+     "source": "Shanghai Metals Market",
+     "date": "2026-11-09",
+     "url": "https://news.metal.com/newscontent/CNTOCBN4QTSC2L3BEOVBYILPAZVOOIHVV6INVPY-china-extends-suspension-of-additional-rare-earth-export-controls-until-january-2027",
+     "read": "page"
+    },
+    {
+     "text": "The US says that the trade truce with China was then extended by six months, to 10 July 2027. We have not seen a Chinese notice that moves the rare earth pause to that date.",
+     "source": "Arkansas Democrat-Gazette",
+     "date": "2026-12-24",
+     "url": "https://www.arkansasonline.com/news/2026/dec/24/china-us-trade-truce-sees-extension/",
+     "read": "excerpt"
+    }
+   ],
+   "unknown": [
+    "How long the next extension will be. A chain of short extensions gives many chances for one to fail."
+   ]
+  },
+  "blackwell-chips-china": {
+   "facts": [
+    {
+     "text": "The US House passed a chip export bill by 331 to 0, after the Senate. It now goes to the president. Representative Gregory Meeks says that it bans the sale of Blackwell chips to China.",
+     "source": "The Philadelphia Inquirer",
+     "date": "2026-12-21",
+     "url": "https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html",
+     "read": "page"
+    },
+    {
+     "text": "The White House did not say at once whether the president will sign the bill.",
+     "source": "Devdiscourse",
+     "date": "2026-12-22",
+     "url": "https://www.devdiscourse.com/article/international/4024218-us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump",
+     "read": "page"
+    },
+    {
+     "text": "In January 2026 Washington opened the way for the older H200 chip, case by case.",
+     "source": "US Commerce Department (BIS)",
+     "date": "2026-01-13",
+     "url": "https://bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
+     "read": "page"
+    }
+   ],
+   "unknown": [
+    "Whether the bill becomes law, and whether it leaves the president a way around the ban. We did not read its text."
+   ]
+  }
+ }
+}

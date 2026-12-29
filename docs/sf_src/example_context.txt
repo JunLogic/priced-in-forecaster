@@ -1,0 +1,20 @@
+AS-OF DATE: 2026-09-03
+PREDICT: the TARGET's price on 2026-09-03 + 7 days. The target's own price is HIDDEN.
+TARGET: Israel x Iran ceasefire continues through October 31?
+TARGET CLOSES: 2026-10-31
+TARGET RULES: This market will resolve to "Yes" if a state of ceasefire remains in effect between Israel and Iran through the listed date, 11:59 PM...
+
+MARKETS YOU MAY USE (id | title | price now | 7-day change | closes | same event as target?):
+polymarket:3399458 | Israel x Iran ceasefire continues through September 30? | 0.820 | -0.055 | 2026-09-30 | SAME-EVENT
+polymarket:3399468 | Israel x Iran ceasefire continues through December 31? | 0.605 | -0.130 | 2026-12-31 | SAME-EVENT
+polymarket:3902370 | Israel x Iran ceasefire continues through November 30? | 0.635 | n/a | 2026-11-30 | SAME-EVENT
+polymarket:3731290 | US ceasefire against Iran continues through October 31? | 0.695 | -0.040 | 2026-10-31 | -
+polymarket:3700196 | US ceasefire against Iran continues through September 30? | 0.775 | -0.040 | 2026-09-30 | -
+polymarket:3700195 | US ceasefire against Iran continues through September 15? | 0.895 | +0.020 | 2026-09-15 | -
+polymarket:2264327 | Russia x Ukraine ceasefire by October 31, 2026? | 0.065 | -0.020 | 2026-10-31 | -
+polymarket:2264328 | Russia x Ukraine ceasefire by December 31, 2026? | 0.155 | -0.020 | 2026-12-31 | -
+polymarket:2243896 | Russia x Ukraine ceasefire agreement by October 31, 2026? | 0.085 | -0.030 | 2026-11-01 | -
+polymarket:2412374 | Will Iran recognize Israel by December 31? | 0.043 | -0.001 | 2027-01-01 | -
+polymarket:3399450 | Iran leadership change by October 31? | 0.055 | -0.010 | 2026-11-01 | -
+
+[hidden truth: 0.765]

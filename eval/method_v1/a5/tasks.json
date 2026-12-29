@@ -1,0 +1,453 @@
+{
+ "snapshot_id": "20261222T173006Z",
+ "as_of": "2026-12-22T17:30:06Z",
+ "seed": "a5-20261223b",
+ "n": 20,
+ "quotas": {
+  "politics": 7,
+  "geopolitics": 7,
+  "economics": 6
+ },
+ "tasks": [
+  {
+   "task_id": "bench:KXWIMARIJUANA-28JAN01",
+   "ticker": "KXWIMARIJUANA-28JAN01",
+   "event_ticker": "KXWIMARIJUANA-28JAN01",
+   "series_ticker": "KXWIMARIJUANA",
+   "title": "Will Wisconsin legalize recreational marijuana before 2028?",
+   "outcome": "Yes",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 374.27,
+   "related": {
+    "siblings": 0,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXWIMARIJUANA"
+  },
+  {
+   "task_id": "bench:KXHUANGREFERRAL-27",
+   "ticker": "KXHUANGREFERRAL-27",
+   "event_ticker": "KXHUANGREFERRAL-27",
+   "series_ticker": "KXHUANGREFERRAL",
+   "title": "Will Congress criminally refer Jensen Huang to DOJ before Jul 1, 2027?",
+   "outcome": "Before Jul 1, 2027",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-06-30",
+   "days_to_deadline": 190.27,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXHUANGREFERRAL"
+  },
+  {
+   "task_id": "bench:KXEFTA2CHALLENGE-27-27FEB01",
+   "ticker": "KXEFTA2CHALLENGE-27-27FEB01",
+   "event_ticker": "KXEFTA2CHALLENGE-27",
+   "series_ticker": "KXEFTA2CHALLENGE",
+   "title": "Will the Trump administration challenge EFTA II in court before Feb 1, 2027?",
+   "outcome": "Before Feb 1, 2027",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-01-31",
+   "days_to_deadline": 40.27,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXEFTA2CHALLENGE"
+  },
+  {
+   "task_id": "bench:KXPRESRUN-27APR01-RDES",
+   "ticker": "KXPRESRUN-27APR01-RDES",
+   "event_ticker": "KXPRESRUN-27APR01",
+   "series_ticker": "KXPRESRUN",
+   "title": "Will Ron DeSantis announce a 2028 presidential run before Apr 1, 2027?",
+   "outcome": "Ron DeSantis",
+   "topic": "politics",
+   "category": "elections",
+   "stratum": "thin",
+   "deadline": "2027-03-31",
+   "days_to_deadline": 99.27,
+   "related": {
+    "siblings": 29,
+    "series": 165,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXPRESRUN"
+  },
+  {
+   "task_id": "bench:KXNATLEMERGENCY-26AUG-JAN01",
+   "ticker": "KXNATLEMERGENCY-26AUG-JAN01",
+   "event_ticker": "KXNATLEMERGENCY-26AUG",
+   "series_ticker": "KXNATLEMERGENCY",
+   "title": "Will Donald Trump issue any executive action on declaring a national emergency before Jan 1, 2027?",
+   "outcome": "Before Jan 1, 2027",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "middle",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 9.27,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXNATLEMERGENCY"
+  },
+  {
+   "task_id": "bench:KXGUATEMALAPRES-27JUN27-NBRA",
+   "ticker": "KXGUATEMALAPRES-27JUN27-NBRA",
+   "event_ticker": "KXGUATEMALAPRES-27JUN27",
+   "series_ticker": "KXGUATEMALAPRES",
+   "title": "Will Neto Bran win the 2027 Guatemalan presidential election?",
+   "outcome": "Neto Bran",
+   "topic": "politics",
+   "category": "elections",
+   "stratum": "thin",
+   "deadline": "2027-06-27",
+   "days_to_deadline": 187.27,
+   "related": {
+    "siblings": 13,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXGUATEMALAPRES"
+  },
+  {
+   "task_id": "bench:KXHEGSETHTRIAL-27-27APR01",
+   "ticker": "KXHEGSETHTRIAL-27-27APR01",
+   "event_ticker": "KXHEGSETHTRIAL-27",
+   "series_ticker": "KXHEGSETHTRIAL",
+   "title": "Will it be reported by any of the Source Agencies that the U.S. Senate has begun an impeachment trial of Pete Hegseth before Apr 1, 2027?",
+   "outcome": "Before Apr 1, 2027",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-03-31",
+   "days_to_deadline": 99.27,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXHEGSETHTRIAL"
+  },
+  {
+   "task_id": "bench:KXCANEUASSOC-29-28JAN01",
+   "ticker": "KXCANEUASSOC-29-28JAN01",
+   "event_ticker": "KXCANEUASSOC-29",
+   "series_ticker": "KXCANEUASSOC",
+   "title": "Will it be reported by any of the Source Agencies that Canada and the European Union sign or formally adopt an agreement establishing Canada as an EU associate member or an equivalent new formal institutional status before Jan 1, 2028?",
+   "outcome": "Before 2028",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 374.27,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXCANEUASSOC"
+  },
+  {
+   "task_id": "bench:KXFARAGEOUTREFORM-26JUL-JAN01",
+   "ticker": "KXFARAGEOUTREFORM-26JUL-JAN01",
+   "event_ticker": "KXFARAGEOUTREFORM-26JUL",
+   "series_ticker": "KXFARAGEOUTREFORM",
+   "title": "Will Nigel Farage be out as Leader of Reform UK before Jan 1, 2027?",
+   "outcome": "Before Jan 1, 2027",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 9.27,
+   "related": {
+    "siblings": 0,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXFARAGEOUTREFORM"
+  },
+  {
+   "task_id": "bench:KXMORENASEATS-27JUN06-AL200",
+   "ticker": "KXMORENASEATS-27JUN06-AL200",
+   "event_ticker": "KXMORENASEATS-27JUN06",
+   "series_ticker": "KXMORENASEATS",
+   "title": "Will Morena win at least 200 seats in the 2027 Mexican Chamber of Deputies election?",
+   "outcome": "At least 200",
+   "topic": "geopolitics",
+   "category": "elections",
+   "stratum": "thin",
+   "deadline": "2027-06-06",
+   "days_to_deadline": 166.27,
+   "related": {
+    "siblings": 8,
+    "series": 0,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXMORENASEATS"
+  },
+  {
+   "task_id": "bench:KXEISENKOTOUT-26DEC-27OCT01",
+   "ticker": "KXEISENKOTOUT-26DEC-27OCT01",
+   "event_ticker": "KXEISENKOTOUT-26DEC",
+   "series_ticker": "KXEISENKOTOUT",
+   "title": "Will Gadi Eisenkot be out as Prime Minister of Israel before Oct 1, 2027?",
+   "outcome": "Before Oct 1, 2027",
+   "topic": "geopolitics",
+   "category": "elections",
+   "stratum": "thin",
+   "deadline": "2027-09-30",
+   "days_to_deadline": 282.27,
+   "related": {
+    "siblings": 4,
+    "series": 0,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXEISENKOTOUT"
+  },
+  {
+   "task_id": "bench:KXHORMUZWEEKLY-26DEC27-T15",
+   "ticker": "KXHORMUZWEEKLY-26DEC27-T15",
+   "event_ticker": "KXHORMUZWEEKLY-26DEC27",
+   "series_ticker": "KXHORMUZWEEKLY",
+   "title": "Will there be more than 15 transit calls through the Strait of Hormuz from Dec 21, 2026 to Dec 27, 2026?",
+   "outcome": "Above 15",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2026-12-27",
+   "days_to_deadline": 5.27,
+   "related": {
+    "siblings": 17,
+    "series": 0,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXHORMUZWEEKLY"
+  },
+  {
+   "task_id": "bench:KXUKBYELECTION-28-27JUL01",
+   "ticker": "KXUKBYELECTION-28-27JUL01",
+   "event_ticker": "KXUKBYELECTION-28",
+   "series_ticker": "KXUKBYELECTION",
+   "title": "Will it be reported by Clerk of the Crown in Chancery and the Clerk of the Crown for Northern Ireland that a writ for a UK parliamentary by-election is issued by the relevant Clerk of the Crown before Jul 1, 2027?",
+   "outcome": "Before Jul 1, 2027",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-06-30",
+   "days_to_deadline": 190.27,
+   "related": {
+    "siblings": 3,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXUKBYELECTION"
+  },
+  {
+   "task_id": "bench:KXUKCHAGOS-28JAN01-27AUG01",
+   "ticker": "KXUKCHAGOS-28JAN01-27AUG01",
+   "event_ticker": "KXUKCHAGOS-28JAN01",
+   "series_ticker": "KXUKCHAGOS",
+   "title": "Will the UK agree to or announce a decision not to transfer sovereignty over Diego Garcia to Mauritius before Aug 1, 2027?",
+   "outcome": "Before Aug 1, 2027",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-07-31",
+   "days_to_deadline": 221.27,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXUKCHAGOS"
+  },
+  {
+   "task_id": "bench:KXSBUXSAR-27JAN02-T5.08",
+   "ticker": "KXSBUXSAR-27JAN02-T5.08",
+   "event_ticker": "KXSBUXSAR-27JAN02",
+   "series_ticker": "KXSBUXSAR",
+   "title": "Will the average U.S. price of a Starbucks Grande Strawberry A\u00e7a\u00ed Refresher for December 2026 be at least $5.08?",
+   "outcome": "At least $5.08",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2027-01-02",
+   "days_to_deadline": 11.27,
+   "related": {
+    "siblings": 5,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXSBUXSAR"
+  },
+  {
+   "task_id": "bench:KXREMITREC-29JAN01-T950",
+   "ticker": "KXREMITREC-29JAN01-T950",
+   "event_ticker": "KXREMITREC-29JAN01",
+   "series_ticker": "KXREMITREC",
+   "title": "Will global personal remittances received in 2026 be above $950 billion?",
+   "outcome": "Above $950 billion",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 9.27,
+   "related": {
+    "siblings": 7,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXREMITREC"
+  },
+  {
+   "task_id": "bench:KXMANUCON-27FEB01-T160",
+   "ticker": "KXMANUCON-27FEB01-T160",
+   "event_ticker": "KXMANUCON-27FEB01",
+   "series_ticker": "KXMANUCON",
+   "title": "Will Total Construction Spending: Manufacturing in the United States for December 2026 be above $160 billion?",
+   "outcome": "Above $160 billion",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2027-02-01",
+   "days_to_deadline": 41.27,
+   "related": {
+    "siblings": 9,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXMANUCON"
+  },
+  {
+   "task_id": "bench:KXPLTRGUIDREVA-FY27-T12P3B",
+   "ticker": "KXPLTRGUIDREVA-FY27-T12P3B",
+   "event_ticker": "KXPLTRGUIDREVA-FY27",
+   "series_ticker": "KXPLTRGUIDREVA",
+   "title": "Palantir revenue guidance \u00b7 Above $12.3 billion",
+   "outcome": "Above $12.3 billion",
+   "topic": "economics",
+   "category": "companies",
+   "stratum": "thin",
+   "deadline": "2027-03-31",
+   "days_to_deadline": 99.27,
+   "related": {
+    "siblings": 15,
+    "series": 0,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXPLTRGUIDREVA"
+  },
+  {
+   "task_id": "bench:KXSCFI-26DEC25-B3749.995",
+   "ticker": "KXSCFI-26DEC25-B3749.995",
+   "event_ticker": "KXSCFI-26DEC25",
+   "series_ticker": "KXSCFI",
+   "title": "Will Shanghai Containerized Freight Index composite index for the final publication designated for calendar year 2026 be between 3,500 and 3,999.99?",
+   "outcome": "3,500 to 3,999.99",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2026-12-25",
+   "days_to_deadline": 3.27,
+   "related": {
+    "siblings": 8,
+    "series": 4,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXSCFI"
+  },
+  {
+   "task_id": "bench:KXHOLIDAYRETAIL-27JAN08-T350000",
+   "ticker": "KXHOLIDAYRETAIL-27JAN08-T350000",
+   "event_ticker": "KXHOLIDAYRETAIL-27JAN08",
+   "series_ticker": "KXHOLIDAYRETAIL",
+   "title": "Will U.S. holiday-season net retail jobs added for September\u2013December 2026 be above 350,000?",
+   "outcome": "Above 350,000 jobs",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 9.27,
+   "related": {
+    "siblings": 6,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXHOLIDAYRETAIL"
+  }
+ ],
+ "funnel": {
+  "filter": {
+   "priced_in_scope": 42499,
+   "sports_fallback": 51,
+   "d54_excluded": 3046,
+   "out_of_band": 7901,
+   "wording_links_market_site": 0,
+   "kept": 31501,
+   "sports_reasons": {
+    "ticker": 34,
+    "keyword:mls": 1,
+    "keyword:football": 1,
+    "keyword:golf": 15
+   }
+  },
+  "eligibility": {
+   "not_thin_or_middle": 26876,
+   "market_derived": 1258,
+   "excluded_pilot_m5": 1179,
+   "deadline": 1081,
+   "no_related": 73,
+   "twin_of_excluded": 172
+  },
+  "eligible": 862,
+  "sealed_or_named": 0,
+  "eligible_series_per_topic": {
+   "politics": 177,
+   "geopolitics": 71,
+   "economics": 103
+  }
+ },
+ "exclusions": {
+  "events": 717,
+  "series": 347,
+  "tickers": 355,
+  "sources": [
+   "method-pilot-launch:eval/method_v1/pilot/pilot_pull_1_20261212T192911Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/pilot_pull_2_20261213T010830Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/pilot_pull_3_20261217T133053Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/live/pilot_pull_1_20261220T010005Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/pilot_drop_m5.json",
+   "bank:skill-bench-1",
+   "bank:skill-bench-2",
+   "demo:_superseded_d1_home_sales_before_bound_rule",
+   "demo:albanese-next-pm",
+   "demo:d1_home_sales",
+   "demo:d2_mcconnell_veto",
+   "demo:d3_christie_run",
+   "demo:d4_ai_pareto_google",
+   "demo:d5_rba_february",
+   "demo:d6_australia_russia_sanctions",
+   "demo:d7_natural_gas_4usd",
+   "demo:darwin-port",
+   "demo:local_d1_home_sales",
+   "demo:local_d5_rba_february",
+   "track:batch-20261221"
+  ],
+  "ref": "method-pilot-launch",
+  "sha256": "124ff156c9a22de443f9d7932dbb84660969c2bde86129fee70b03368057d9b3"
+ }
+}

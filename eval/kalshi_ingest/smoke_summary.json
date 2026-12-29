@@ -1,0 +1,357 @@
+{
+ "db": "E:\\priced-in-pc\\kalshi_smoke.db",
+ "prices_range": {
+  "min": 0.01,
+  "max": 0.99,
+  "rows": 1647,
+  "out_of_range": 0
+ },
+ "sealed_check": "PASS",
+ "price_check": "PASS",
+ "raw_cache_scan": {
+  "files": 116,
+  "files_with_violations": 0,
+  "examples": []
+ },
+ "max_candle_ts": 1796014800,
+ "max_candle_ts_lt_seal": true,
+ "marketstore": {
+  "count": {
+   "markets": 50,
+   "prices": 1647,
+   "resolved": 35
+  },
+  "price_rows_checked": 1647,
+  "mismatch": 0,
+  "sealed_markets": 15,
+  "sealed_outcome_visible_in_resolved_markets": 0,
+  "venues": [
+   "kalshi"
+  ],
+  "series_is_event_ticker": true
+ },
+ "hand_check": [
+  {
+   "market": "kalshi:KXCABOUT-26MAR-SWIL",
+   "title": "Will Susie Wiles be the next person to leave the Trump Cabinet?",
+   "route": "historical",
+   "sealed": false,
+   "outcome": 0,
+   "raw_file": "historical_candles",
+   "raw_request": "historical/markets/KXCABOUT-26MAR-SWIL/candlesticks?end_ts=1775238894&period_interval=1440",
+   "raw_candles": 24,
+   "db_prices": 24,
+   "mismatches": 0,
+   "max_raw_end_ts": 1775188800,
+   "days": [
+    {
+     "day_end": "2026-03-11 04:00",
+     "raw_bid": 0.01,
+     "raw_ask": 0.05,
+     "raw_trade": null,
+     "db_price": 0.03,
+     "recomputed": 0.030000000000000002
+    },
+    {
+     "day_end": "2026-03-17 04:00",
+     "raw_bid": 0.15,
+     "raw_ask": 0.17,
+     "raw_trade": 0.17,
+     "db_price": 0.16,
+     "recomputed": 0.16
+    },
+    {
+     "day_end": "2026-03-23 04:00",
+     "raw_bid": 0.0,
+     "raw_ask": 0.02,
+     "raw_trade": 0.01,
+     "db_price": 0.01,
+     "recomputed": 0.01
+    },
+    {
+     "day_end": "2026-03-29 04:00",
+     "raw_bid": 0.02,
+     "raw_ask": 0.03,
+     "raw_trade": 0.02,
+     "db_price": 0.025,
+     "recomputed": 0.025
+    }
+   ]
+  },
+  {
+   "market": "kalshi:KXRAINSNYC-26SEP26-27SEP26-T3",
+   "title": "How much will it rain in New York City in September 26\u201327, 2026? \u2014 Above 3 inche",
+   "route": "historical",
+   "sealed": false,
+   "outcome": 0,
+   "raw_file": "historical_candles",
+   "raw_request": "historical/markets/KXRAINSNYC-26SEP26-27SEP26-T3/candlesticks?end_ts=1790657940&period_int",
+   "raw_candles": 5,
+   "db_prices": 4,
+   "mismatches": 0,
+   "max_raw_end_ts": 1790654400,
+   "days": [
+    {
+     "day_end": "2026-09-25 04:00",
+     "raw_bid": 0.04,
+     "raw_ask": 0.49,
+     "raw_trade": null,
+     "db_price": null,
+     "recomputed": null
+    },
+    {
+     "day_end": "2026-09-26 04:00",
+     "raw_bid": 0.48,
+     "raw_ask": 0.75,
+     "raw_trade": 0.76,
+     "db_price": 0.76,
+     "recomputed": 0.76
+    },
+    {
+     "day_end": "2026-09-27 04:00",
+     "raw_bid": 0.38,
+     "raw_ask": 0.82,
+     "raw_trade": 0.38,
+     "db_price": 0.38,
+     "recomputed": 0.38
+    },
+    {
+     "day_end": "2026-09-28 04:00",
+     "raw_bid": 0.0,
+     "raw_ask": 0.2,
+     "raw_trade": 0.01,
+     "db_price": 0.01,
+     "recomputed": 0.01
+    },
+    {
+     "day_end": "2026-09-29 04:00",
+     "raw_bid": 0.0,
+     "raw_ask": 1.0,
+     "raw_trade": null,
+     "db_price": 0.01,
+     "recomputed": 0.01
+    }
+   ]
+  },
+  {
+   "market": "kalshi:KXTBCRUNCHWRAP-26NOV02-T6.72",
+   "title": "Will the average U.S. price of a Taco Bell Crunchwrap Supreme for October 2026 b",
+   "route": "live",
+   "sealed": false,
+   "outcome": 0,
+   "raw_file": "batch_candles",
+   "raw_request": "markets/candlesticks?end_ts=1796083199&market_tickers=KXCBDECISIONCANADA-26DEC-C26%2CKXCBD",
+   "raw_candles": 23,
+   "db_prices": 23,
+   "mismatches": 0,
+   "max_raw_end_ts": 1793595600,
+   "days": [
+    {
+     "day_end": "2026-10-03 04:00",
+     "raw_bid": 0.49,
+     "raw_ask": 0.5,
+     "raw_trade": null,
+     "db_price": 0.495,
+     "recomputed": 0.495
+    },
+    {
+     "day_end": "2026-10-09 04:00",
+     "raw_bid": 0.06,
+     "raw_ask": 0.98,
+     "raw_trade": null,
+     "db_price": 0.56,
+     "recomputed": 0.56
+    },
+    {
+     "day_end": "2026-10-17 04:00",
+     "raw_bid": 0.47,
+     "raw_ask": 0.56,
+     "raw_trade": 0.56,
+     "db_price": 0.515,
+     "recomputed": 0.515
+    },
+    {
+     "day_end": "2026-10-25 04:00",
+     "raw_bid": 0.01,
+     "raw_ask": 0.99,
+     "raw_trade": null,
+     "db_price": 0.65,
+     "recomputed": 0.65
+    },
+    {
+     "day_end": "2026-10-30 04:00",
+     "raw_bid": 0.09,
+     "raw_ask": 0.99,
+     "raw_trade": 0.95,
+     "db_price": 0.95,
+     "recomputed": 0.95
+    }
+   ]
+  },
+  {
+   "market": "kalshi:KXCBDECISIONCANADA-26OCT-C25",
+   "title": "Will Bank of Canada cut rates by 25bps at their October 2026 meeting? \u2014 Cut 25bp",
+   "route": "live",
+   "sealed": false,
+   "outcome": 0,
+   "raw_file": "batch_candles",
+   "raw_request": "markets/candlesticks?end_ts=1796083199&market_tickers=KXCBDECISIONCANADA-26DEC-C26%2CKXCBD",
+   "raw_candles": 285,
+   "db_prices": 243,
+   "mismatches": 0,
+   "max_raw_end_ts": 1793246400,
+   "days": [
+    {
+     "day_end": "2025-10-14 04:00",
+     "raw_bid": 0.13,
+     "raw_ask": 0.21,
+     "raw_trade": null,
+     "db_price": 0.17,
+     "recomputed": 0.16999999999999998
+    },
+    {
+     "day_end": "2025-12-24 05:00",
+     "raw_bid": 0.15,
+     "raw_ask": 0.24,
+     "raw_trade": null,
+     "db_price": 0.195,
+     "recomputed": 0.195
+    },
+    {
+     "day_end": "2026-03-27 04:00",
+     "raw_bid": 0.14,
+     "raw_ask": 0.24,
+     "raw_trade": null,
+     "db_price": 0.19,
+     "recomputed": 0.19
+    },
+    {
+     "day_end": "2026-08-09 04:00",
+     "raw_bid": 0.03,
+     "raw_ask": 0.05,
+     "raw_trade": 0.06,
+     "db_price": 0.04,
+     "recomputed": 0.04
+    },
+    {
+     "day_end": "2026-10-29 04:00",
+     "raw_bid": 0.0,
+     "raw_ask": 1.0,
+     "raw_trade": 0.01,
+     "db_price": 0.01,
+     "recomputed": 0.01
+    }
+   ]
+  },
+  {
+   "market": "kalshi:KXSTATELEGAR-28NOV07ARH020-R",
+   "title": "Will the Republican Party win the 2028 Arkansas House District 20 election? \u2014 Re",
+   "route": "live",
+   "sealed": true,
+   "outcome": null,
+   "raw_file": "batch_candles",
+   "raw_request": "markets/candlesticks?end_ts=1796083199&market_tickers=KXCBDECISIONCANADA-26DEC-C26%2CKXCBD",
+   "raw_candles": 30,
+   "db_prices": 28,
+   "mismatches": 0,
+   "max_raw_end_ts": 1796014800,
+   "days": [
+    {
+     "day_end": "2026-10-31 04:00",
+     "raw_bid": 0.01,
+     "raw_ask": 0.99,
+     "raw_trade": null,
+     "db_price": null,
+     "recomputed": null
+    },
+    {
+     "day_end": "2026-11-08 05:00",
+     "raw_bid": 0.01,
+     "raw_ask": 0.06,
+     "raw_trade": null,
+     "db_price": 0.035,
+     "recomputed": 0.034999999999999996
+    },
+    {
+     "day_end": "2026-11-15 05:00",
+     "raw_bid": 0.01,
+     "raw_ask": 0.06,
+     "raw_trade": null,
+     "db_price": 0.035,
+     "recomputed": 0.034999999999999996
+    },
+    {
+     "day_end": "2026-11-22 05:00",
+     "raw_bid": 0.01,
+     "raw_ask": 0.06,
+     "raw_trade": null,
+     "db_price": 0.035,
+     "recomputed": 0.034999999999999996
+    },
+    {
+     "day_end": "2026-11-29 05:00",
+     "raw_bid": 0.01,
+     "raw_ask": 0.06,
+     "raw_trade": null,
+     "db_price": 0.035,
+     "recomputed": 0.034999999999999996
+    }
+   ]
+  }
+ ],
+ "hand_check_pass": true,
+ "ingest": {
+  "markets_by_split": {
+   "dev": 2,
+   "gap": 3,
+   "nov": 9,
+   "sealed": 15,
+   "train": 17,
+   "val": 4
+  },
+  "markets_sealed": 15,
+  "markets_needing_candles": 43,
+  "candle_status_by_route": [
+   [
+    "batch",
+    "ok",
+    23
+   ],
+   [
+    "historical",
+    "ok",
+    20
+   ]
+  ],
+  "price_rule_sources": {
+   "last": 151,
+   "last_carried": 226,
+   "mid": 1270,
+   "none": 556
+  },
+  "settlement_results": {
+   "no": 24,
+   "yes": 11
+  },
+  "events_mutually_exclusive": 20,
+  "requests": {
+   "requests": 147,
+   "ok": 116,
+   "cache_hits": 33,
+   "n429": 0,
+   "n5xx": 0,
+   "net_err": 0,
+   "n404": 0,
+   "n400": 31,
+   "bytes": 30001282,
+   "rate_halvings": 0
+  },
+  "sha256": "114B00D139BEDCC71BA6E83F79E3ED925679B4E67838B19E350201B4B1E8F731",
+  "sample_pools": {
+   "historical": 2277,
+   "sealed": 2957,
+   "live_settled": 1957
+  }
+ },
+ "pass": true
+}

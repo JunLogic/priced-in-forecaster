@@ -1,0 +1,636 @@
+{
+ "scorer_version": "score-v0.2",
+ "method_version": "method-v0.2",
+ "mode": "hidden_price",
+ "now": "2026-12-12T14:32:49Z",
+ "n_targets": 104,
+ "boots": 2000,
+ "seed": 20261207,
+ "sign": "diff = loss(agent) - loss(baseline); negative = the agent is better",
+ "primary_statistic": "mean (with the cluster-bootstrap interval)",
+ "bank_checks": [
+  {
+   "bank": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\bank\\20261212T082147Z",
+   "files_check": "passed (4 files)",
+   "labels_check": "passed (104 targets)",
+   "d54_guard": "passed",
+   "clusters": 73
+  }
+ ],
+ "clusters_from": "cluster_id",
+ "leak_scan": "used",
+ "arms": {
+  "local:qwen3:8b": {
+   "hidden_price": {
+    "target": "price_at_as_of",
+    "primary_loss": "kl",
+    "headline_baseline": "stratum_base_rate",
+    "pool": {
+     "liquid": {
+      "n": 40,
+      "median": 0.2175,
+      "mean": 0.3677125
+     }
+    },
+    "primary": {
+     "n_records": 10,
+     "n_events": 10,
+     "n_clusters": 10,
+     "label": "SMOKE (n clusters < 20): no interval, no claim",
+     "n_trimmed_each_end": 0,
+     "n_clipped": {
+      "q": 1,
+      "y": 0,
+      "stratum_base_rate": 0,
+      "uniform": 0,
+      "own_base_rate": 0
+     },
+     "losses": {
+      "kl": {
+       "agent_mean": 0.4590783799463729,
+       "agent_median": 0.26142528927537795,
+       "agent_trimmed_mean": 0.4590783799463729,
+       "agent_top1_share": 0.29879038235450545,
+       "vs": {
+        "stratum_base_rate": {
+         "baseline_mean": 0.3033104449936247,
+         "baseline_median": 0.24097846326260763,
+         "baseline_trimmed_mean": 0.3033104449936247,
+         "baseline_top1_share": 0.28207603816222787,
+         "diff": 0.15576793495274827,
+         "diff_median": 0.10706428389795344,
+         "diff_trimmed_mean": 0.15576793495274827,
+         "diff_top1_share": 0.28060833341065494,
+         "diff_without_top1": 0.041902179527103275,
+         "top1_record": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|local:qwen3:8b",
+         "ci95": null
+        },
+        "uniform": {
+         "baseline_mean": 0.2267188510474775,
+         "baseline_median": 0.2110827488811462,
+         "baseline_trimmed_mean": 0.2267188510474775,
+         "baseline_top1_share": 0.2417648967772661,
+         "diff": 0.23235952889889547,
+         "diff_median": 0.02894849474018557,
+         "diff_trimmed_mean": 0.23235952889889547,
+         "diff_top1_share": 0.2956639177583247,
+         "diff_without_top1": 0.11193302822396294,
+         "top1_record": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|local:qwen3:8b",
+         "ci95": null
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.5204809148053048,
+         "baseline_median": 0.4830656057590201,
+         "baseline_trimmed_mean": 0.5204809148053048,
+         "baseline_top1_share": 0.26354127648690806,
+         "diff": -0.061402534858931844,
+         "diff_median": 0.0,
+         "diff_trimmed_mean": -0.061402534858931844,
+         "diff_top1_share": 0.7357650014895364,
+         "diff_without_top1": -0.018027443007765057,
+         "top1_record": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|local:qwen3:8b",
+         "ci95": null
+        }
+       }
+      },
+      "brier": {
+       "agent_mean": 0.16698416436877497,
+       "agent_median": 0.11351558399980499,
+       "agent_trimmed_mean": 0.16698416436877497,
+       "agent_top1_share": 0.2809996994467951,
+       "vs": {
+        "stratum_base_rate": {
+         "baseline_mean": 0.13579327578680334,
+         "baseline_median": 0.10654395940170938,
+         "baseline_trimmed_mean": 0.13579327578680334,
+         "baseline_top1_share": 0.27062547838748,
+         "diff": 0.03119088858197163,
+         "diff_median": 0.04453083129077265,
+         "diff_trimmed_mean": 0.03119088858197163,
+         "diff_top1_share": 0.23475772531289227,
+         "diff_without_top1": 0.07540162359418257,
+         "top1_record": "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z|local:qwen3:8b",
+         "ci95": null
+        },
+        "uniform": {
+         "baseline_mean": 0.098992125,
+         "baseline_median": 0.0978125,
+         "baseline_trimmed_mean": 0.098992125,
+         "baseline_top1_share": 0.22030944380676745,
+         "diff": 0.06799203936877497,
+         "diff_median": 0.013749999999999998,
+         "diff_trimmed_mean": 0.06799203936877497,
+         "diff_top1_share": 0.2114202958897894,
+         "diff_without_top1": 0.0358800437430833,
+         "top1_record": "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z|local:qwen3:8b",
+         "ci95": null
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.193467125,
+         "baseline_median": 0.22026612499999998,
+         "baseline_trimmed_mean": 0.193467125,
+         "baseline_top1_share": 0.24253474589029014,
+         "diff": -0.026482960631225023,
+         "diff_median": 0.0,
+         "diff_trimmed_mean": -0.026482960631225023,
+         "diff_top1_share": 0.8251572965853918,
+         "diff_without_top1": -0.005144836034651133,
+         "top1_record": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|local:qwen3:8b",
+         "ci95": null
+        }
+       }
+      }
+     }
+    },
+    "slices": {
+     "flagged": {
+      "n_records": 0,
+      "n_events": 0,
+      "n_clusters": 0,
+      "label": "SMOKE (n clusters < 20): no interval, no claim",
+      "n_trimmed_each_end": 0,
+      "n_clipped": {
+       "q": 0,
+       "y": 0,
+       "stratum_base_rate": 0,
+       "uniform": 0,
+       "own_base_rate": 0
+      },
+      "losses": {}
+     },
+     "all": {
+      "n_records": 10,
+      "n_events": 10,
+      "n_clusters": 10,
+      "label": "SMOKE (n clusters < 20): no interval, no claim",
+      "n_trimmed_each_end": 0,
+      "n_clipped": {
+       "q": 1,
+       "y": 0,
+       "stratum_base_rate": 0,
+       "uniform": 0,
+       "own_base_rate": 0
+      },
+      "losses": {
+       "kl": {
+        "agent_mean": 0.4590783799463729,
+        "agent_median": 0.26142528927537795,
+        "agent_trimmed_mean": 0.4590783799463729,
+        "agent_top1_share": 0.29879038235450545,
+        "vs": {
+         "stratum_base_rate": {
+          "baseline_mean": 0.3033104449936247,
+          "baseline_median": 0.24097846326260763,
+          "baseline_trimmed_mean": 0.3033104449936247,
+          "baseline_top1_share": 0.28207603816222787,
+          "diff": 0.15576793495274827,
+          "diff_median": 0.10706428389795344,
+          "diff_trimmed_mean": 0.15576793495274827,
+          "diff_top1_share": 0.28060833341065494,
+          "diff_without_top1": 0.041902179527103275,
+          "top1_record": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|local:qwen3:8b",
+          "ci95": null
+         },
+         "uniform": {
+          "baseline_mean": 0.2267188510474775,
+          "baseline_median": 0.2110827488811462,
+          "baseline_trimmed_mean": 0.2267188510474775,
+          "baseline_top1_share": 0.2417648967772661,
+          "diff": 0.23235952889889547,
+          "diff_median": 0.02894849474018557,
+          "diff_trimmed_mean": 0.23235952889889547,
+          "diff_top1_share": 0.2956639177583247,
+          "diff_without_top1": 0.11193302822396294,
+          "top1_record": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|local:qwen3:8b",
+          "ci95": null
+         },
+         "own_base_rate": {
+          "baseline_mean": 0.5204809148053048,
+          "baseline_median": 0.4830656057590201,
+          "baseline_trimmed_mean": 0.5204809148053048,
+          "baseline_top1_share": 0.26354127648690806,
+          "diff": -0.061402534858931844,
+          "diff_median": 0.0,
+          "diff_trimmed_mean": -0.061402534858931844,
+          "diff_top1_share": 0.7357650014895364,
+          "diff_without_top1": -0.018027443007765057,
+          "top1_record": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|local:qwen3:8b",
+          "ci95": null
+         }
+        }
+       },
+       "brier": {
+        "agent_mean": 0.16698416436877497,
+        "agent_median": 0.11351558399980499,
+        "agent_trimmed_mean": 0.16698416436877497,
+        "agent_top1_share": 0.2809996994467951,
+        "vs": {
+         "stratum_base_rate": {
+          "baseline_mean": 0.13579327578680334,
+          "baseline_median": 0.10654395940170938,
+          "baseline_trimmed_mean": 0.13579327578680334,
+          "baseline_top1_share": 0.27062547838748,
+          "diff": 0.03119088858197163,
+          "diff_median": 0.04453083129077265,
+          "diff_trimmed_mean": 0.03119088858197163,
+          "diff_top1_share": 0.23475772531289227,
+          "diff_without_top1": 0.07540162359418257,
+          "top1_record": "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z|local:qwen3:8b",
+          "ci95": null
+         },
+         "uniform": {
+          "baseline_mean": 0.098992125,
+          "baseline_median": 0.0978125,
+          "baseline_trimmed_mean": 0.098992125,
+          "baseline_top1_share": 0.22030944380676745,
+          "diff": 0.06799203936877497,
+          "diff_median": 0.013749999999999998,
+          "diff_trimmed_mean": 0.06799203936877497,
+          "diff_top1_share": 0.2114202958897894,
+          "diff_without_top1": 0.0358800437430833,
+          "top1_record": "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z|local:qwen3:8b",
+          "ci95": null
+         },
+         "own_base_rate": {
+          "baseline_mean": 0.193467125,
+          "baseline_median": 0.22026612499999998,
+          "baseline_trimmed_mean": 0.193467125,
+          "baseline_top1_share": 0.24253474589029014,
+          "diff": -0.026482960631225023,
+          "diff_median": 0.0,
+          "diff_trimmed_mean": -0.026482960631225023,
+          "diff_top1_share": 0.8251572965853918,
+          "diff_without_top1": -0.005144836034651133,
+          "top1_record": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|local:qwen3:8b",
+          "ci95": null
+         }
+        }
+       }
+      }
+     }
+    },
+    "left_out": {
+     "other_mode": 0,
+     "no_target": [],
+     "pending": [],
+     "replaced_by_later_record": []
+    },
+    "rows": [
+     {
+      "record_id": "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z|local:qwen3:8b",
+      "task_id": "hidden_price:kalshi:KX2028RRUN-28-JVAN:20261212T082147Z",
+      "ticker": "KX2028RRUN-28-JVAN",
+      "event": "KX2028RRUN-28",
+      "cluster": "cluster:KX2028RRUN-28",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.835,
+      "q": 0.15,
+      "q_raw": 0.15,
+      "baselines": {
+       "stratum_base_rate": 0.342328947368421,
+       "uniform": 0.5,
+       "own_base_rate": 0.15
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 1.163042025208767,
+        "stratum_base_rate": 0.5163804760150352,
+        "uniform": 0.24527839502186838,
+        "own_base_rate": 1.163042025208767
+       },
+       "brier": {
+        "agent": 0.46922499999999995,
+        "stratum_base_rate": 0.24272476610110805,
+        "uniform": 0.11222499999999998,
+        "own_base_rate": 0.46922499999999995
+       }
+      }
+     },
+     {
+      "record_id": "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z|local:qwen3:8b",
+      "task_id": "hidden_price:kalshi:KXGDPYEAR-26-B2.3:20261212T082147Z",
+      "ticker": "KXGDPYEAR-26-B2.3",
+      "event": "KXGDPYEAR-26",
+      "cluster": "cluster:KXGDPYEAR-26",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.6865,
+      "q": 0.25,
+      "q_raw": 0.25,
+      "baselines": {
+       "stratum_base_rate": 0.3595384615384615,
+       "uniform": 0.5,
+       "own_base_rate": 0.25
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.4200069026284886,
+        "stratum_base_rate": 0.2200567747332282,
+        "uniform": 0.0712746745659957,
+        "own_base_rate": 0.4200069026284886
+       },
+       "brier": {
+        "agent": 0.19053225,
+        "stratum_base_rate": 0.10690384763313614,
+        "uniform": 0.03478225,
+        "own_base_rate": 0.19053225
+       }
+      }
+     },
+     {
+      "record_id": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z|local:qwen3:8b",
+      "task_id": "hidden_price:kalshi:KXIMPEACH-29-JAN20:20261212T082147Z",
+      "ticker": "KXIMPEACH-29-JAN20",
+      "event": "KXIMPEACH-29",
+      "cluster": "cluster:KXIMPEACH-29",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.665,
+      "q": 0.05,
+      "q_raw": 0.05,
+      "baselines": {
+       "stratum_base_rate": 0.36008974358974355,
+       "uniform": 0.5,
+       "own_base_rate": 0.05
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 1.3716820467486368,
+        "stratum_base_rate": 0.19112231296508386,
+        "uniform": 0.05548401177534856,
+        "own_base_rate": 1.3716820467486368
+       },
+       "brier": {
+        "agent": 0.378225,
+        "stratum_base_rate": 0.09297026446416835,
+        "uniform": 0.027225000000000013,
+        "own_base_rate": 0.378225
+       }
+      }
+     },
+     {
+      "record_id": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z|local:qwen3:8b",
+      "task_id": "hidden_price:kalshi:KXLLM1-26DEC31-GOOG:20261212T082147Z",
+      "ticker": "KXLLM1-26DEC31-GOOG",
+      "event": "KXLLM1-26DEC31",
+      "cluster": "cluster:KXLLM1-26DEC31",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.855,
+      "q": 0.6639531,
+      "q_raw": 0.6639531,
+      "baselines": {
+       "stratum_base_rate": 0.362157894736842,
+       "uniform": 0.5,
+       "own_base_rate": 0.35
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.09434594737011859,
+        "stratum_base_rate": 0.5196663391348029,
+        "uniform": 0.27921005016972156,
+        "own_base_rate": 0.5461243088895515
+       },
+       "brier": {
+        "agent": 0.036498917999610005,
+        "stratum_base_rate": 0.24289334072022167,
+        "uniform": 0.126025,
+        "own_base_rate": 0.255025
+       }
+      }
+     },
+     {
+      "record_id": "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z|local:qwen3:8b",
+      "task_id": "hidden_price:kalshi:KXSCREWWORMCOUNT-27JAN01-A0:20261212T082147Z",
+      "ticker": "KXSCREWWORMCOUNT-27JAN01-A0",
+      "event": "KXSCREWWORMCOUNT-27JAN01",
+      "cluster": "cluster:KXSCREWWORMCOUNT-27JAN01",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.05,
+      "q": 0.55,
+      "q_raw": 0.55,
+      "baselines": {
+       "stratum_base_rate": 0.37585897435897425,
+       "uniform": 0.5,
+       "own_base_rate": 0.55
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.5899589180987915,
+        "stratum_base_rate": 0.2982218072029609,
+        "uniform": 0.4946319372140727,
+        "own_base_rate": 0.5899589180987915
+       },
+       "brier": {
+        "agent": 0.25,
+        "stratum_base_rate": 0.10618407117028264,
+        "uniform": 0.2025,
+        "own_base_rate": 0.25
+       }
+      }
+     },
+     {
+      "record_id": "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z|local:qwen3:8b",
+      "task_id": "hidden_price:kalshi:KXSPACEXMARS-30:20261212T082147Z",
+      "ticker": "KXSPACEXMARS-30",
+      "event": "KXSPACEXMARS-30",
+      "cluster": "cluster:KXSPACEXMARS-30",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.2,
+      "q": 0.15,
+      "q_raw": 0.15,
+      "baselines": {
+       "stratum_base_rate": 0.3720128205128205,
+       "uniform": 0.5,
+       "own_base_rate": 0.15
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.009036717037208417,
+        "stratum_base_rate": 0.06955139081487897,
+        "uniform": 0.19274475702175753,
+        "own_base_rate": 0.009036717037208417
+       },
+       "brier": {
+        "agent": 0.002500000000000002,
+        "stratum_base_rate": 0.029588410420775788,
+        "uniform": 0.09,
+        "own_base_rate": 0.002500000000000002
+       }
+      }
+     },
+     {
+      "record_id": "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z|local:qwen3:8b",
+      "task_id": "hidden_price:kalshi:KXSTARSHIPDOCK-28:20261212T082147Z",
+      "ticker": "KXSTARSHIPDOCK-28",
+      "event": "KXSTARSHIPDOCK-28",
+      "cluster": "cluster:KXSTARSHIPDOCK-28",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.715,
+      "q": 0.15,
+      "q_raw": 0.15,
+      "baselines": {
+       "stratum_base_rate": 0.3588076923076922,
+       "uniform": 0.5,
+       "own_base_rate": 0.15
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.8051448395209148,
+        "stratum_base_rate": 0.26190015179198706,
+        "uniform": 0.09553333598058913,
+        "own_base_rate": 0.8051448395209148
+       },
+       "brier": {
+        "agent": 0.3192249999999999,
+        "stratum_base_rate": 0.12687296005917165,
+        "uniform": 0.04622499999999999,
+        "own_base_rate": 0.3192249999999999
+       }
+      }
+     },
+     {
+      "record_id": "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z|local:qwen3:8b",
+      "task_id": "hidden_price:kalshi:KXTRUMPADMINLEAVE-26JUN-SCHE:20261212T082147Z",
+      "ticker": "KXTRUMPADMINLEAVE-26JUN-SCHE",
+      "event": "KXTRUMPADMINLEAVE-26DEC31",
+      "cluster": "cluster:KXTRUMPADMINLEAVE-26DEC31",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.335,
+      "q": 0.25,
+      "q_raw": 0.25,
+      "baselines": {
+       "stratum_base_rate": 0.377328947368421,
+       "uniform": 0.5,
+       "own_base_rate": 0.25
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.01805402037100093,
+        "stratum_base_rate": 0.0038755804703544394,
+        "uniform": 0.05548401177534859,
+        "own_base_rate": 0.01805402037100093
+       },
+       "brier": {
+        "agent": 0.007225000000000003,
+        "stratum_base_rate": 0.0017917397853185523,
+        "uniform": 0.027224999999999992,
+        "own_base_rate": 0.007225000000000003
+       }
+      }
+     },
+     {
+      "record_id": "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z|local:qwen3:8b",
+      "task_id": "hidden_price:kalshi:KXTRUMPREMOVE-28JAN01:20261212T082147Z",
+      "ticker": "KXTRUMPREMOVE-28JAN01",
+      "event": "KXTRUMPREMOVE",
+      "cluster": "cluster:KXTRUMPREMOVE",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.175,
+      "q": 0.05,
+      "q_raw": 0.05,
+      "baselines": {
+       "stratum_base_rate": 0.3762763157894736,
+       "uniform": 0.5,
+       "own_base_rate": 0.05
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.10284367592226733,
+        "stratum_base_rate": 0.09676353023767528,
+        "uniform": 0.2294207407405349,
+        "own_base_rate": 0.10284367592226733
+       },
+       "brier": {
+        "agent": 0.015624999999999997,
+        "stratum_base_rate": 0.04051215529778392,
+        "uniform": 0.10562500000000001,
+        "own_base_rate": 0.015624999999999997
+       }
+      }
+     },
+     {
+      "record_id": "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z|local:qwen3:8b",
+      "task_id": "hidden_price:kalshi:KXVENEZUELALEADER-26DEC31-NMAD:20261212T082147Z",
+      "ticker": "KXVENEZUELALEADER-26DEC31-NMAD",
+      "event": "KXVENEZUELALEADER-26DEC31",
+      "cluster": "cluster:KXVENEZUELALEADER-26DEC31",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.967,
+      "q": 0.9950263391854837,
+      "q_raw": 0.9950263391854837,
+      "baselines": {
+       "stratum_base_rate": 0.36078947368421044,
+       "uniform": 0.5,
+       "own_base_rate": 0.75
+      },
+      "clipped": [
+       "q"
+      ],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.01666870655753531,
+        "stratum_base_rate": 0.8555660865702399,
+        "uniform": 0.5481265962095376,
+        "own_base_rate": 0.17891569362742082
+       },
+       "brier": {
+        "agent": 0.0007854756881397789,
+        "stratum_base_rate": 0.36749120221606657,
+        "uniform": 0.21808899999999998,
+        "own_base_rate": 0.047088999999999985
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "invalid_records": []
+}

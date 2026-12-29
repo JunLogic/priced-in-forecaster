@@ -1,0 +1,561 @@
+{
+ "version": "outcome-v1",
+ "headlines": false,
+ "code_commit": "7cd06395b3e6a95f4b33639727318fcb1e6e0ec1",
+ "files_sha256": {
+  "rows_train.jsonl": "f3885f3a701c41dfea4c90fd9c937e2c0da307fa16222499664ef7cfd2bb0f24",
+  "labels_train.jsonl": "a0793651e3f57403ba348c97bb7edaa59ff1097cc03cfbfb192d64887826561d",
+  "yardstick_train.jsonl": "57951ce70a4d9fc26159e1c13935fa5f1184d101aa175c6947b35e492532450e",
+  "rows_tune.jsonl": "7319eaab4e3a1dd2e66d0122d21aa6d47514d3e0aa4c289ce0929e980a5ae7bd",
+  "labels_tune.jsonl": "91a690ee7a21a1e600c21d60bd786f789100f2d0672e8bb98bc27d5f80371159",
+  "yardstick_tune.jsonl": "d21ed878253343d941247961eb3165675a206fbeafce251898a425669a054852",
+  "rows_test.jsonl": "74b7a8bb6199e1c6e4b46d0dd56e54e906eeed80bb1881dcbf62b4a39e91cd25",
+  "test_LOCKED/labels_test.jsonl": "a581e576144b7f970cacf38a8060571cd40039096e1829a2dd3e993d96ef4427",
+  "test_LOCKED/yardstick_test.jsonl": "9e3ba536efb98ed09086af35f76e412f76dd9e38a9038a43833cce816c50a3da"
+ },
+ "inputs": {
+  "kalshi.db": "552fbee6cb1f8400a6b0d66e5150abc504c5765191d9c835b0c832967ab65106",
+  "pm.db": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5",
+  "election_dates.csv": "fc0c056f8b7a55e27c39968b0dc10ab64753800fbd174810b791b0535d612868",
+  "vocabulary": "706261f835b5c10a81a2204f77142f0387f1d9b7d36c5215522fc3cae6197843"
+ },
+ "sizes": {
+  "train": {
+   "events": 875,
+   "clusters": 588,
+   "rows": 2716,
+   "markets": 1373,
+   "events_by_topic": {
+    "companies": 76,
+    "economics": 96,
+    "elections": 174,
+    "markets": 122,
+    "other": 20,
+    "politics": 263,
+    "science": 19,
+    "weather": 15,
+    "world": 90
+   },
+   "clusters_by_topic": {
+    "companies": 72,
+    "economics": 43,
+    "elections": 68,
+    "markets": 58,
+    "other": 20,
+    "politics": 230,
+    "science": 14,
+    "weather": 6,
+    "world": 85
+   },
+   "events_by_month": {
+    "2025-09": 48,
+    "2025-10": 58,
+    "2025-11": 55,
+    "2025-12": 192,
+    "2026-01": 52,
+    "2026-02": 51,
+    "2026-03": 84,
+    "2026-04": 87,
+    "2026-05": 101,
+    "2026-06": 147
+   },
+   "events_by_venue": {
+    "kalshi": 798,
+    "polymarket": 77
+   },
+   "events_about_world_affairs": 125,
+   "rows_by_horizon": {
+    "1-7": 1242,
+    "31-60": 560,
+    "8-30": 914
+   }
+  },
+  "tune": {
+   "events": 213,
+   "clusters": 154,
+   "rows": 350,
+   "markets": 214,
+   "events_by_topic": {
+    "companies": 21,
+    "economics": 33,
+    "elections": 33,
+    "markets": 30,
+    "politics": 79,
+    "science": 8,
+    "weather": 9
+   },
+   "clusters_by_topic": {
+    "companies": 21,
+    "economics": 16,
+    "elections": 22,
+    "markets": 13,
+    "politics": 72,
+    "science": 6,
+    "weather": 4
+   },
+   "events_by_month": {
+    "2026-07": 89,
+    "2026-08": 124
+   },
+   "events_by_venue": {
+    "kalshi": 213
+   },
+   "events_about_world_affairs": 10,
+   "rows_by_horizon": {
+    "1-7": 201,
+    "31-60": 35,
+    "8-30": 114
+   }
+  },
+  "test": {
+   "events": 460,
+   "clusters": 309,
+   "rows": 823,
+   "markets": 463,
+   "events_by_topic": {
+    "companies": 46,
+    "economics": 51,
+    "elections": 92,
+    "markets": 69,
+    "politics": 161,
+    "science": 18,
+    "weather": 23
+   },
+   "clusters_by_topic": {
+    "companies": 44,
+    "economics": 29,
+    "elections": 41,
+    "markets": 24,
+    "politics": 145,
+    "science": 17,
+    "weather": 9
+   },
+   "events_by_month": {
+    "2026-09": 143,
+    "2026-10": 175,
+    "2026-11": 142
+   },
+   "events_by_venue": {
+    "kalshi": 460
+   },
+   "events_about_world_affairs": 31,
+   "rows_by_horizon": {
+    "1-7": 424,
+    "31-60": 130,
+    "8-30": 269
+   }
+  }
+ },
+ "steps": {
+  "loaded": {
+   "events in kalshi.db": 162498,
+   "events in series that never open a day ahead": 130809,
+   "markets in pm.db": 10798
+  },
+  "linked to an excluded event": {
+   "same person or race": 942,
+   "twin": 3786,
+   "same situation": 1361
+  },
+  "stages": {
+   "usable rows": {
+    "train": 1397,
+    "test": 2276,
+    "tune": 665
+   },
+   "after the series rule": {
+    "train": 934,
+    "test": 646,
+    "tune": 328
+   },
+   "after the cluster rule": {
+    "train": 918,
+    "test": 646,
+    "tune": 315
+   },
+   "after the caps": {
+    "train": 875,
+    "test": 460,
+    "tune": 213
+   }
+  }
+ },
+ "dropped": {
+  "D-54": {
+   "events": 3851,
+   "by_split": {
+    "None": 3851
+   },
+   "by_topic": {
+    "companies": 585,
+    "economics": 947,
+    "elections": 823,
+    "markets": 430,
+    "other": 6,
+    "politics": 287,
+    "science": 289,
+    "weather": 453,
+    "world": 31
+   }
+  },
+  "linked to an excluded event": {
+   "events": 6089,
+   "by_split": {
+    "None": 6089
+   },
+   "by_topic": {
+    "companies": 69,
+    "economics": 321,
+    "elections": 1685,
+    "markets": 2543,
+    "other": 13,
+    "politics": 341,
+    "science": 668,
+    "weather": 418,
+    "world": 31
+   }
+  },
+  "deadline or opening does not fit a split": {
+   "events": 14529,
+   "by_split": {
+    "None": 14529
+   },
+   "by_topic": {
+    "companies": 348,
+    "economics": 379,
+    "elections": 6265,
+    "markets": 6536,
+    "other": 10,
+    "politics": 685,
+    "science": 77,
+    "weather": 180,
+    "world": 49
+   }
+  },
+  "no longer open on any planned date": {
+   "events": 250,
+   "by_split": {
+    "test": 104,
+    "train": 99,
+    "tune": 47
+   },
+   "by_topic": {
+    "companies": 48,
+    "economics": 5,
+    "elections": 41,
+    "markets": 4,
+    "other": 3,
+    "politics": 107,
+    "science": 12,
+    "weather": 22,
+    "world": 8
+   }
+  },
+  "relative date without a date": {
+   "events": 945,
+   "by_split": {
+    "None": 945
+   },
+   "by_topic": {
+    "companies": 8,
+    "economics": 884,
+    "elections": 2,
+    "other": 1,
+    "politics": 19,
+    "science": 31
+   }
+  },
+  "not settled yes or no by the split's limit": {
+   "events": 1086,
+   "by_split": {
+    "test": 1053,
+    "train": 23,
+    "tune": 10
+   },
+   "by_topic": {
+    "companies": 5,
+    "economics": 12,
+    "elections": 972,
+    "markets": 20,
+    "politics": 51,
+    "science": 5,
+    "weather": 20,
+    "world": 1
+   }
+  },
+  "older TUNE events": {
+   "events": 203,
+   "by_split": {
+    "None": 203
+   },
+   "by_topic": {
+    "companies": 22,
+    "economics": 44,
+    "elections": 57,
+    "markets": 2,
+    "politics": 56,
+    "science": 14,
+    "weather": 8
+   }
+  },
+  "pilot candidates": {
+   "events": 72,
+   "by_split": {
+    "None": 72
+   },
+   "by_topic": {
+    "companies": 12,
+    "economics": 8,
+    "elections": 16,
+    "markets": 2,
+    "politics": 23,
+    "science": 8,
+    "weather": 2,
+    "world": 1
+   }
+  },
+  "wording speaks of a settlement": {
+   "events": 54,
+   "by_split": {
+    "None": 54
+   },
+   "by_topic": {
+    "companies": 3,
+    "economics": 8,
+    "elections": 27,
+    "science": 16
+   }
+  },
+  "sports": {
+   "events": 39,
+   "by_split": {
+    "None": 39
+   },
+   "by_topic": {
+    "companies": 14,
+    "economics": 1,
+    "elections": 1,
+    "other": 5,
+    "politics": 18
+   }
+  },
+  "no stated deadline": {
+   "events": 467,
+   "by_split": {
+    "None": 467
+   },
+   "by_topic": {
+    "companies": 1,
+    "elections": 466
+   }
+  },
+  "recurring series: one event a month (D-49)": {
+   "events": 2392,
+   "by_split": {
+    "test": 1625,
+    "train": 443,
+    "tune": 324
+   },
+   "by_topic": {
+    "economics": 75,
+    "elections": 1105,
+    "markets": 805,
+    "politics": 301,
+    "science": 60,
+    "weather": 46
+   }
+  },
+  "other series: at most four events a month": {
+   "events": 38,
+   "by_split": {
+    "test": 5,
+    "train": 20,
+    "tune": 13
+   },
+   "by_topic": {
+    "elections": 37,
+    "politics": 1
+   }
+  },
+  "cluster also in a later split": {
+   "events": 29,
+   "by_split": {
+    "train": 16,
+    "tune": 13
+   },
+   "by_topic": {
+    "elections": 4,
+    "politics": 25
+   }
+  },
+  "cluster cap (2%)": {
+   "events": 132,
+   "by_split": {
+    "test": 77,
+    "train": 12,
+    "tune": 43
+   },
+   "by_topic": {
+    "economics": 12,
+    "elections": 94,
+    "markets": 23,
+    "weather": 3
+   }
+  },
+  "topic cap (elections 20%)": {
+   "events": 59,
+   "by_split": {
+    "test": 28,
+    "train": 31
+   },
+   "by_topic": {
+    "elections": 59
+   }
+  },
+  "topic cap (companies 10%)": {
+   "events": 106,
+   "by_split": {
+    "test": 48,
+    "tune": 58
+   },
+   "by_topic": {
+    "companies": 106
+   }
+  },
+  "topic cap (weather 5%)": {
+   "events": 3,
+   "by_split": {
+    "test": 2,
+    "tune": 1
+   },
+   "by_topic": {
+    "weather": 3
+   }
+  },
+  "topic cap (markets 15%)": {
+   "events": 31,
+   "by_split": {
+    "test": 31
+   },
+   "by_topic": {
+    "markets": 31
+   }
+  }
+ },
+ "dropped_because_not_settled_in_time": [
+  {
+   "split": "test",
+   "topic": "companies",
+   "events": 2
+  },
+  {
+   "split": "test",
+   "topic": "economics",
+   "events": 10
+  },
+  {
+   "split": "test",
+   "topic": "elections",
+   "events": 961
+  },
+  {
+   "split": "test",
+   "topic": "markets",
+   "events": 10
+  },
+  {
+   "split": "test",
+   "topic": "politics",
+   "events": 46
+  },
+  {
+   "split": "test",
+   "topic": "science",
+   "events": 5
+  },
+  {
+   "split": "test",
+   "topic": "weather",
+   "events": 19
+  },
+  {
+   "split": "train",
+   "topic": "economics",
+   "events": 2
+  },
+  {
+   "split": "train",
+   "topic": "elections",
+   "events": 9
+  },
+  {
+   "split": "train",
+   "topic": "markets",
+   "events": 9
+  },
+  {
+   "split": "train",
+   "topic": "politics",
+   "events": 2
+  },
+  {
+   "split": "train",
+   "topic": "world",
+   "events": 1
+  },
+  {
+   "split": "tune",
+   "topic": "companies",
+   "events": 3
+  },
+  {
+   "split": "tune",
+   "topic": "elections",
+   "events": 2
+  },
+  {
+   "split": "tune",
+   "topic": "markets",
+   "events": 1
+  },
+  {
+   "split": "tune",
+   "topic": "politics",
+   "events": 3
+  },
+  {
+   "split": "tune",
+   "topic": "weather",
+   "events": 1
+  }
+ ],
+ "yes_rate_rows": {
+  "train": 0.2761,
+  "tune": 0.2429
+ },
+ "yes_rate_primary": {
+  "train": 0.2663,
+  "tune": 0.277
+ },
+ "with": {
+  "train": {
+   "earlier results": 580,
+   "series rate": 463,
+   "related markets": 1730,
+   "own market price": 2182
+  },
+  "tune": {
+   "earlier results": 105,
+   "series rate": 96,
+   "related markets": 242,
+   "own market price": 259
+  },
+  "test": {
+   "earlier results": 233,
+   "series rate": 203,
+   "related markets": 711,
+   "own market price": null
+  }
+ },
+ "trimmed": {}
+}

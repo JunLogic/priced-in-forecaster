@@ -1,0 +1,12 @@
+{
+ "tasks": 6000,
+ "m0_m1_mismatches_vs_spike_preds": 0,
+ "spike_preds_found": 6000,
+ "variant_counts": {
+  "ladder": 13476,
+  "partition": 12000
+ },
+ "wall_seconds": 29.2,
+ "pm_db_sha256_before": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5",
+ "pm_db_sha256_after": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5"
+}

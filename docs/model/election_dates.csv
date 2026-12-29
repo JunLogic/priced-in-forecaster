@@ -1,0 +1,101 @@
+country,state,kind,date,known_from,match,source_url
+US,,general,2026-11-03,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,,general,2025-11-04,,,https://en.wikipedia.org/wiki/2025_United_States_elections
+US,Alabama,primary,2026-08-11,2026-05-18,\bAL-0?[1267]\b,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Louisiana,primary,2026-05-16,,Louisiana.*Senate|LA Senate,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Louisiana,runoff,2026-06-27,,Louisiana.*Senate|LA Senate,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,South Carolina,special primary,2026-08-11,2026-07-16,South Carolina.*special|SC.*special,https://scvotes.gov/u-s-senate-special-republican-party-filing-primary/
+US,South Carolina,special runoff,2026-08-25,2026-08-12,South Carolina Senate GOP runoff,https://scvotes.gov/early-voting-for-u-s-senate-special-republican-primary-runoff-begins-august-19/
+US,Wisconsin,court,2026-04-07,,Wisconsin Supreme Court|Chris Taylor win in Wisconsin,https://en.wikipedia.org/wiki/2026_Wisconsin_Supreme_Court_election
+US,Virginia,referendum,2026-04-21,2026-03-22,Virginia redistricting,https://en.wikipedia.org/wiki/2026_Virginia_redistricting_amendment
+US,California,primary,2026-06-02,,Los Angeles mayoral election.*(?:first|1st) round|Los Angeles City Council District,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Alabama,primary,2026-05-19,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Alabama,runoff,2026-06-16,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Alaska,primary,2026-08-18,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Arizona,primary,2026-07-21,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Arkansas,primary,2026-03-03,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Arkansas,runoff,2026-03-31,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,California,primary,2026-06-02,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Colorado,primary,2026-06-30,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Connecticut,primary,2026-08-11,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Delaware,primary,2026-09-15,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,District of Columbia,primary,2026-06-16,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Florida,primary,2026-08-18,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Georgia,primary,2026-05-19,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Georgia,runoff,2026-06-16,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Guam,primary,2026-08-01,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Hawaii,primary,2026-08-08,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Idaho,primary,2026-05-19,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Illinois,primary,2026-03-17,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Indiana,primary,2026-05-05,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Iowa,primary,2026-06-02,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Kansas,primary,2026-08-04,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Kentucky,primary,2026-05-19,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Maine,primary,2026-06-09,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Maryland,primary,2026-06-23,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Massachusetts,primary,2026-09-01,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Michigan,primary,2026-08-04,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Minnesota,primary,2026-08-11,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Mississippi,primary,2026-03-10,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Mississippi,runoff,2026-04-07,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Missouri,primary,2026-08-04,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Montana,primary,2026-06-02,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Nebraska,primary,2026-05-12,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Nevada,primary,2026-06-09,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,New Hampshire,primary,2026-09-08,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,New Jersey,primary,2026-06-02,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,New Mexico,primary,2026-06-02,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,New York,primary,2026-06-23,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,North Carolina,primary,2026-03-03,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,North Carolina,runoff,2026-05-12,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,North Dakota,primary,2026-06-09,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Ohio,primary,2026-05-05,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Oklahoma,primary,2026-06-16,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Oklahoma,runoff,2026-08-25,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Oregon,primary,2026-05-19,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Pennsylvania,primary,2026-05-19,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Rhode Island,primary,2026-09-09,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,South Carolina,primary,2026-06-09,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,South Carolina,runoff,2026-06-23,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,South Dakota,primary,2026-06-02,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,South Dakota,runoff,2026-07-28,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Tennessee,primary,2026-08-06,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Texas,primary,2026-03-03,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Texas,runoff,2026-05-26,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Utah,primary,2026-06-23,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Vermont,primary,2026-08-11,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Virginia,primary,2026-08-04,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Washington,primary,2026-08-04,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,West Virginia,primary,2026-05-12,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Wisconsin,primary,2026-08-11,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+US,Wyoming,primary,2026-08-18,,,https://www.fec.gov/resources/cms-content/documents/2026pdates.pdf
+Costa Rica,,national,2026-02-01,,Costa Rica,https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+Japan,,national,2026-02-08,2026-01-20,Japan(?:ese)?\b.*(?:election|snap),https://en.wikipedia.org/wiki/2026_Japanese_general_election
+Thailand,,national,2026-02-08,2025-12-15,Thailand after,https://en.wikipedia.org/wiki/2026_Thai_general_election
+Bangladesh,,referendum,2026-02-12,2026-01-13,July Charter,https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+Colombia,,national,2026-03-08,,Colombia (?:Chamber|Senate),https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+Slovenia,,national,2026-03-22,2025-12-22,Slovenia,https://en.wikipedia.org/wiki/2026_Slovenian_parliamentary_election
+Italy,,referendum,2026-03-23,2026-02-20,Italy's judicial,https://en.wikipedia.org/wiki/2026_Italian_constitutional_referendum
+Denmark,,national,2026-03-24,2026-02-26,Denmark|Danish,https://en.wikipedia.org/wiki/2026_Danish_general_election
+Faroe Islands,,national,2026-03-26,2026-02-25,Faroe,https://en.wikipedia.org/wiki/2026_Faroese_general_election
+Hungary,,national,2026-04-12,2026-01-13,Hungary,https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election
+Peru,,national,2026-04-12,,Peruvian Chamber|Peru(?:vian)? (?:Congress|Senate),https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+Canada,,party,2026-04-12,2026-01-22,CAQ leadership,https://en.wikipedia.org/wiki/2026_Coalition_Avenir_Québec_leadership_election
+Australia,,by-election,2026-05-09,2026-03-05,Farrer,https://en.wikipedia.org/wiki/2026_Farrer_by-election
+Colombia,,national,2026-05-31,,Colombia.*president,https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+Armenia,,national,2026-06-07,,Armenia,https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+Peru,,national,2026-06-07,2026-04-20,Peru Presidential,https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+Switzerland,,referendum,2026-06-14,,10 million population cap,https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+United Kingdom,,by-election,2026-06-18,2026-05-19,Makerfield,https://en.wikipedia.org/wiki/2026_Makerfield_by-election
+United Kingdom,,by-election,2026-07-30,2026-06-30,Greater Manchester mayoral,https://elections.democracyclub.org.uk/elections/mayor.greater-manchester-ca.by.2026-07-30/
+United Kingdom,,by-election,2026-08-13,2026-07-10,Clacton,https://www.itv.com/news/anglia/2026-07-10/date-confirmed-for-clacton-by-election-after-farage-mp-resignation
+Zambia,,national,2026-08-13,,Zambia,https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+Sweden,,national,2026-09-13,,Sweden|Swedish,https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+Latvia,,national,2026-10-03,,Latvia,https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+Brazil,,national,2026-10-04,,Brazil(?:ian)?.*(?:1st|first) round,https://en.wikipedia.org/wiki/2026_national_electoral_calendar
+Canada,,provincial,2026-10-05,,Quebec after,https://en.wikipedia.org/wiki/List_of_elections_in_2026
+Canada,,referendum,2026-10-19,2026-03-31,Alberta Separation|Alberta.*referendum,https://en.wikipedia.org/wiki/2026_Alberta_referendum
+Israel,,national,2026-10-27,2026-07-17,Israeli legislative,https://en.wikipedia.org/wiki/2026_Israeli_legislative_election
+New Zealand,,national,2026-11-07,2026-01-21,New Zealand general,https://en.wikipedia.org/wiki/2026_New_Zealand_general_election
+Australia,,state,2026-11-28,,Victoria after,https://en.wikipedia.org/wiki/List_of_elections_in_2026
+Taiwan,,local,2026-11-28,,Taipei mayor,https://en.wikipedia.org/wiki/List_of_elections_in_2026

@@ -1,0 +1,28 @@
+{
+ "schema": "asia-brief-v1",
+ "written_at": "2026-12-23",
+ "about": "Darwin Port, word for word the question of DEMO/forecasts_v04/darwin-port/record.json, asked again with the newest forecaster. Rules: RUNLOG.md, 'Third run'.",
+ "questions": [
+  {
+   "slug": "darwin-port",
+   "spec": {
+    "text": "Will the Australian Government formally move to end Landbridge's lease of Darwin Port by 31 December 2027?",
+    "resolution_criteria": "YES if, by 31 December 2027, the Commonwealth introduces legislation to acquire or terminate Landbridge's Darwin Port lease, issues a formal compulsory acquisition or termination notice, or signs a binding agreement for the lease to pass to the Commonwealth or an Australian owner. Statements of intent, reviews and non-binding talks do not count. NO otherwise.",
+    "deadline": "2027-12-31",
+    "category": "geopolitics",
+    "edge_cases": [
+     "A sale by Landbridge to a private Australian buyer under a binding agreement counts",
+     "Northern Territory (not Commonwealth) action alone may not count unless the Commonwealth is party",
+     "Draft legislation released for consultation but not introduced in Parliament does not count",
+     "A non-binding MOU or heads of agreement does not count",
+     "Legislation introduced but not passed still counts"
+    ],
+    "search_terms": [
+     "Darwin Port lease Landbridge",
+     "Landbridge arbitration Australia",
+     "Albanese Darwin Port"
+    ]
+   }
+  }
+ ]
+}

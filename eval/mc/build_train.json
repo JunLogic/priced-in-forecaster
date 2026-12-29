@@ -1,0 +1,59 @@
+{
+ "split": "train",
+ "tasks": 6000,
+ "dates": 416,
+ "events": 314,
+ "embedding": {
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "cached": true
+ },
+ "m1_fallbacks": 2,
+ "m1_families": {
+  "copy": 3547,
+  "ladder": 1500,
+  "partition": 953
+ },
+ "panel_cells_read": 27352024,
+ "step0_cold_start": {
+  "isolated": {
+   "tasks": 1500,
+   "target_rows": 0,
+   "target_price_cells": 0,
+   "tasks_with_same_title_row": 0,
+   "rows_total": 2450580,
+   "extra_rows_total": 97201,
+   "tasks_with_same_event_row": 0
+  },
+  "ladder": {
+   "tasks": 1500,
+   "target_rows": 0,
+   "target_price_cells": 0,
+   "tasks_with_same_title_row": 0,
+   "rows_total": 2711816,
+   "extra_rows_total": 111599,
+   "tasks_with_same_event_row": 1500
+  },
+  "siblings": {
+   "tasks": 1500,
+   "target_rows": 0,
+   "target_price_cells": 0,
+   "tasks_with_same_title_row": 16,
+   "rows_total": 2583311,
+   "extra_rows_total": 111988,
+   "tasks_with_same_event_row": 1500
+  },
+  "hidden-event": {
+   "tasks": 1500,
+   "target_rows": 0,
+   "target_price_cells": 0,
+   "tasks_with_same_title_row": 4,
+   "rows_total": 2614822,
+   "extra_rows_total": 105995,
+   "tasks_with_same_event_row": 0
+  }
+ },
+ "wall_seconds": 400.0,
+ "cpu_seconds": 549.4,
+ "pm_db_sha256_before": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5",
+ "pm_db_sha256_after": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5"
+}

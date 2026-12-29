@@ -1,0 +1,1014 @@
+{
+ "note": "DESCRIPTIVE ONLY, not a gate. Train window only (D-32); val/dev/Nov/Dec not opened.",
+ "check": "2b labeller quality",
+ "sample_seed": 20261130,
+ "bootstrap": {
+  "seed": 0,
+  "draws": 2000,
+  "cluster": "task"
+ },
+ "labeller": {
+  "llm": "ollama:qwen3:4b",
+  "temperature": 0.0,
+  "llm_seed": 0,
+  "think": false,
+  "parse": "parse_llm (rules fallback)",
+  "label": "label_candidates"
+ },
+ "n_tasks": 300,
+ "by_stratum": {
+  "ladder": 75,
+  "siblings": 75,
+  "isolated": 75,
+  "hidden-event": 75
+ },
+ "n_pairs": 10778,
+ "truth_counts": {
+  "same": 297,
+  "unknown": 5575,
+  "implied-by": 147,
+  "implies": 236,
+  "unrelated": 4522,
+  "complement": 1
+ },
+ "dropped_not_listed": 54,
+ "ungrouped_pairs": 1057,
+ "llm_sec_per_task": 4.95,
+ "modes": {
+  "llm": {
+   "question_kinds": {
+    "by_deadline": 209,
+    "threshold": 57,
+    "exact": 17,
+    "bucket": 10,
+    "complement": 4,
+    "at_date": 3
+   },
+   "label_source": {
+    "llm": 300
+   },
+   "llm_errors": 0,
+   "label_counts": {
+    "related": 3553,
+    "unrelated": 6043,
+    "same": 648,
+    "implies": 250,
+    "implied-by": 147,
+    "complement": 30,
+    "exclusive": 107
+   },
+   "raw_relation_counts": {
+    "related": 3553,
+    "unrelated": 6043,
+    "exact": 648,
+    "same_event_other_deadline": 88,
+    "same_event_other_threshold": 309,
+    "complement": 30,
+    "exclusive_sibling": 107
+   },
+   "confusion": {
+    "matrix": {
+     "same": {
+      "same": 250,
+      "complement": 1,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 10,
+      "related": 36,
+      "unrelated": 0
+     },
+     "complement": {
+      "same": 1,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 0,
+      "unrelated": 0
+     },
+     "implies": {
+      "same": 0,
+      "complement": 0,
+      "implies": 212,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 24,
+      "unrelated": 0
+     },
+     "implied-by": {
+      "same": 0,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 128,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 19,
+      "unrelated": 0
+     },
+     "unrelated": {
+      "same": 0,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 375,
+      "unrelated": 4147
+     }
+    },
+    "per_class": {
+     "same": {
+      "precision": 0.996,
+      "recall": 0.842,
+      "n_true": 297,
+      "n_pred": 251
+     },
+     "complement": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "n_true": 1,
+      "n_pred": 1
+     },
+     "implies": {
+      "precision": 1.0,
+      "recall": 0.898,
+      "n_true": 236,
+      "n_pred": 212
+     },
+     "implied-by": {
+      "precision": 1.0,
+      "recall": 0.871,
+      "n_true": 147,
+      "n_pred": 128
+     },
+     "unrelated": {
+      "precision": 1.0,
+      "recall": 0.917,
+      "n_true": 4522,
+      "n_pred": 4147
+     }
+    },
+    "n_known": 5203,
+    "n_unknown": 5575
+   },
+   "confusion_excluding_self": {
+    "matrix": {
+     "same": {
+      "same": 1,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 0,
+      "unrelated": 0
+     },
+     "complement": {
+      "same": 1,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 0,
+      "unrelated": 0
+     },
+     "implies": {
+      "same": 0,
+      "complement": 0,
+      "implies": 212,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 24,
+      "unrelated": 0
+     },
+     "implied-by": {
+      "same": 0,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 128,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 19,
+      "unrelated": 0
+     },
+     "unrelated": {
+      "same": 0,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 375,
+      "unrelated": 4147
+     }
+    },
+    "per_class": {
+     "same": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "n_true": 1,
+      "n_pred": 2
+     },
+     "complement": {
+      "precision": null,
+      "recall": 0.0,
+      "n_true": 1,
+      "n_pred": 0
+     },
+     "implies": {
+      "precision": 1.0,
+      "recall": 0.898,
+      "n_true": 236,
+      "n_pred": 212
+     },
+     "implied-by": {
+      "precision": 1.0,
+      "recall": 0.871,
+      "n_true": 147,
+      "n_pred": 128
+     },
+     "unrelated": {
+      "precision": 1.0,
+      "recall": 0.917,
+      "n_true": 4522,
+      "n_pred": 4147
+     }
+    },
+    "n_known": 4907,
+    "n_unknown": 5575
+   },
+   "self_probe": {
+    "n": 296,
+    "labels": {
+     "related": 36,
+     "same": 249,
+     "exclusive": 10,
+     "complement": 1
+    },
+    "pct_complement": 0.34,
+    "pct_not_same": 15.88
+   },
+   "same_question_pairs": {
+    "n": 1,
+    "labels": {
+     "same": 1
+    }
+   },
+   "self_complement_rate": {
+    "n": 297,
+    "complement": 1,
+    "pct": 0.34
+   },
+   "same_on_other_question": {
+    "n": 398,
+    "n_labelled_same_non_self": 399,
+    "by_truth": {
+     "unknown": 397,
+     "complement": 1
+    },
+    "examples": [
+     {
+      "target": "Ukraine recognizes Russian sovereignty over its territory by December 31, 2026?",
+      "market": "Will Ukraine agree to cede territory to Russia before 2027?",
+      "same_event": false,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Jared Kushner attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Mohammad Bagher Ghalibaf attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will J.D. Vance attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Ishaq Dar attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Rafael Grossi attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Masoud Pezeshkian attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Donald Trump attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Majid Takht-Ravanchi attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Marco Rubio attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Kazem Gharibabadi attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Nick Stewart attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     }
+    ]
+   },
+   "coherence_labelled": {
+    "implies": {
+     "pairs": 250,
+     "pairs_with_dates": 250,
+     "dates": 10700,
+     "pct_dates_violating": 1.3271028037383177,
+     "ci95": [
+      0.5492656265477007,
+      2.268508837092835
+     ],
+     "pct_pairs_any_violation": 9.2
+    },
+    "implied-by": {
+     "pairs": 147,
+     "pairs_with_dates": 147,
+     "dates": 5180,
+     "pct_dates_violating": 4.478764478764479,
+     "ci95": [
+      0.8417463905092633,
+      10.611854252168854
+     ],
+     "pct_pairs_any_violation": 13.6
+    },
+    "both": {
+     "pairs": 397,
+     "pairs_with_dates": 397,
+     "dates": 15880,
+     "pct_dates_violating": 2.3551637279596975,
+     "ci95": [
+      0.8552854972437114,
+      4.6745763602046235
+     ],
+     "pct_pairs_any_violation": 10.8
+    }
+   },
+   "comovement": {
+    "complement": {
+     "n_pairs": 29,
+     "n_tasks": 6,
+     "mean_corr": -0.03771721930392813,
+     "ci95": [
+      -0.1178334147193653,
+      0.4553596887344622
+     ],
+     "n_labelled": 30
+    },
+    "unrelated": {
+     "n_pairs": 4290,
+     "n_tasks": 207,
+     "mean_corr": 0.01622546296584106,
+     "ci95": [
+      0.008191748065645179,
+      0.023556232917811
+     ],
+     "n_labelled": 6043
+    },
+    "same": {
+     "n_pairs": 532,
+     "n_tasks": 202,
+     "mean_corr": 0.44525845005167514,
+     "ci95": [
+      0.36059072829836103,
+      0.564491471256342
+     ],
+     "n_labelled": 648
+    },
+    "implies": {
+     "n_pairs": 178,
+     "n_tasks": 49,
+     "mean_corr": 0.28945996504469756,
+     "ci95": [
+      0.21045382875882412,
+      0.37448967066400335
+     ],
+     "n_labelled": 250
+    },
+    "implied-by": {
+     "n_pairs": 74,
+     "n_tasks": 34,
+     "mean_corr": 0.35184216697834164,
+     "ci95": [
+      0.26131088827308807,
+      0.4561501142877976
+     ],
+     "n_labelled": 147
+    },
+    "exclusive": {
+     "n_pairs": 69,
+     "n_tasks": 8,
+     "mean_corr": 0.2742164045216724,
+     "ci95": [
+      0.20797706035858537,
+      0.3505812553355654
+     ],
+     "n_labelled": 107
+    },
+    "related": {
+     "n_pairs": 2815,
+     "n_tasks": 191,
+     "mean_corr": 0.04415005371392388,
+     "ci95": [
+      0.024050141854639787,
+      0.06660664984589845
+     ],
+     "n_labelled": 3553
+    }
+   },
+   "comovement_excl_self_same": {
+    "complement": {
+     "n_pairs": 28,
+     "n_tasks": 5,
+     "mean_corr": -0.07477854856478271,
+     "ci95": [
+      -0.15691095904872407,
+      0.1045969488417137
+     ],
+     "n_labelled": 30
+    },
+    "unrelated": {
+     "n_pairs": 4290,
+     "n_tasks": 207,
+     "mean_corr": 0.01622546296584106,
+     "ci95": [
+      0.008191748065645179,
+      0.023556232917811
+     ],
+     "n_labelled": 6043
+    }
+   }
+  },
+  "rules": {
+   "question_kinds": {
+    "by_deadline": 188,
+    "threshold": 57,
+    "exact": 38,
+    "bucket": 10,
+    "complement": 4,
+    "at_date": 3
+   },
+   "label_source": {
+    "rules": 300
+   },
+   "llm_errors": 0,
+   "label_counts": {
+    "related": 3397,
+    "unrelated": 6057,
+    "same": 692,
+    "implies": 264,
+    "implied-by": 206,
+    "complement": 31,
+    "exclusive": 107,
+    "rung?": 24
+   },
+   "raw_relation_counts": {
+    "related": 3397,
+    "unrelated": 6057,
+    "exact": 692,
+    "same_event_other_deadline": 185,
+    "same_event_other_threshold": 309,
+    "complement": 31,
+    "exclusive_sibling": 107
+   },
+   "confusion": {
+    "matrix": {
+     "same": {
+      "same": 268,
+      "complement": 1,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 10,
+      "related": 18,
+      "unrelated": 0
+     },
+     "complement": {
+      "same": 1,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 0,
+      "unrelated": 0
+     },
+     "implies": {
+      "same": 0,
+      "complement": 0,
+      "implies": 220,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 16,
+      "unrelated": 0
+     },
+     "implied-by": {
+      "same": 0,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 132,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 15,
+      "unrelated": 0
+     },
+     "unrelated": {
+      "same": 0,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 375,
+      "unrelated": 4147
+     }
+    },
+    "per_class": {
+     "same": {
+      "precision": 0.996,
+      "recall": 0.902,
+      "n_true": 297,
+      "n_pred": 269
+     },
+     "complement": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "n_true": 1,
+      "n_pred": 1
+     },
+     "implies": {
+      "precision": 1.0,
+      "recall": 0.932,
+      "n_true": 236,
+      "n_pred": 220
+     },
+     "implied-by": {
+      "precision": 1.0,
+      "recall": 0.898,
+      "n_true": 147,
+      "n_pred": 132
+     },
+     "unrelated": {
+      "precision": 1.0,
+      "recall": 0.917,
+      "n_true": 4522,
+      "n_pred": 4147
+     }
+    },
+    "n_known": 5203,
+    "n_unknown": 5575
+   },
+   "confusion_excluding_self": {
+    "matrix": {
+     "same": {
+      "same": 1,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 0,
+      "unrelated": 0
+     },
+     "complement": {
+      "same": 1,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 0,
+      "unrelated": 0
+     },
+     "implies": {
+      "same": 0,
+      "complement": 0,
+      "implies": 220,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 16,
+      "unrelated": 0
+     },
+     "implied-by": {
+      "same": 0,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 132,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 15,
+      "unrelated": 0
+     },
+     "unrelated": {
+      "same": 0,
+      "complement": 0,
+      "implies": 0,
+      "implied-by": 0,
+      "rung?": 0,
+      "exclusive": 0,
+      "related": 375,
+      "unrelated": 4147
+     }
+    },
+    "per_class": {
+     "same": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "n_true": 1,
+      "n_pred": 2
+     },
+     "complement": {
+      "precision": null,
+      "recall": 0.0,
+      "n_true": 1,
+      "n_pred": 0
+     },
+     "implies": {
+      "precision": 1.0,
+      "recall": 0.932,
+      "n_true": 236,
+      "n_pred": 220
+     },
+     "implied-by": {
+      "precision": 1.0,
+      "recall": 0.898,
+      "n_true": 147,
+      "n_pred": 132
+     },
+     "unrelated": {
+      "precision": 1.0,
+      "recall": 0.917,
+      "n_true": 4522,
+      "n_pred": 4147
+     }
+    },
+    "n_known": 4907,
+    "n_unknown": 5575
+   },
+   "self_probe": {
+    "n": 296,
+    "labels": {
+     "related": 18,
+     "same": 267,
+     "exclusive": 10,
+     "complement": 1
+    },
+    "pct_complement": 0.34,
+    "pct_not_same": 9.8
+   },
+   "same_question_pairs": {
+    "n": 1,
+    "labels": {
+     "same": 1
+    }
+   },
+   "self_complement_rate": {
+    "n": 297,
+    "complement": 1,
+    "pct": 0.34
+   },
+   "same_on_other_question": {
+    "n": 424,
+    "n_labelled_same_non_self": 425,
+    "by_truth": {
+     "unknown": 423,
+     "complement": 1
+    },
+    "examples": [
+     {
+      "target": "Ukraine election called by December 31, 2026?",
+      "market": "Ukraine election held by December 31, 2026?",
+      "same_event": false,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Jared Kushner attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Mohammad Bagher Ghalibaf attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will J.D. Vance attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Ishaq Dar attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Rafael Grossi attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Masoud Pezeshkian attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Donald Trump attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Majid Takht-Ravanchi attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Marco Rubio attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Kazem Gharibabadi attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     },
+     {
+      "target": "Will Steve Witkoff attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "market": "Will Nick Stewart attend a US x Iran diplomatic meeting by December 31, 2026?",
+      "same_event": true,
+      "truth": "unknown"
+     }
+    ]
+   },
+   "coherence_labelled": {
+    "implies": {
+     "pairs": 264,
+     "pairs_with_dates": 264,
+     "dates": 11401,
+     "pct_dates_violating": 1.3419875449521972,
+     "ci95": [
+      0.5512768368854098,
+      2.3697762689543946
+     ],
+     "pct_pairs_any_violation": 9.1
+    },
+    "implied-by": {
+     "pairs": 206,
+     "pairs_with_dates": 206,
+     "dates": 7439,
+     "pct_dates_violating": 24.23712864632343,
+     "ci95": [
+      4.178115789677185,
+      41.29444063432367
+     ],
+     "pct_pairs_any_violation": 32.5
+    },
+    "both": {
+     "pairs": 470,
+     "pairs_with_dates": 470,
+     "dates": 18840,
+     "pct_dates_violating": 10.382165605095542,
+     "ci95": [
+      2.2512108658940218,
+      20.619148895876673
+     ],
+     "pct_pairs_any_violation": 19.4
+    }
+   },
+   "comovement": {
+    "complement": {
+     "n_pairs": 30,
+     "n_tasks": 7,
+     "mean_corr": -0.058311626956875515,
+     "ci95": [
+      -0.17099547671336396,
+      0.28563964316500307
+     ],
+     "n_labelled": 31
+    },
+    "unrelated": {
+     "n_pairs": 4303,
+     "n_tasks": 207,
+     "mean_corr": 0.016003999633869097,
+     "ci95": [
+      0.007956374506166437,
+      0.02333398192771799
+     ],
+     "n_labelled": 6057
+    },
+    "same": {
+     "n_pairs": 570,
+     "n_tasks": 219,
+     "mean_corr": 0.4518949533035308,
+     "ci95": [
+      0.3717763111893502,
+      0.5562006382308226
+     ],
+     "n_labelled": 692
+    },
+    "implies": {
+     "n_pairs": 188,
+     "n_tasks": 56,
+     "mean_corr": 0.2958629842443868,
+     "ci95": [
+      0.21904967674900708,
+      0.375641784575373
+     ],
+     "n_labelled": 264
+    },
+    "implied-by": {
+     "n_pairs": 118,
+     "n_tasks": 39,
+     "mean_corr": 0.25357185689726225,
+     "ci95": [
+      0.1736092830177586,
+      0.3715724788036325
+     ],
+     "n_labelled": 206
+    },
+    "exclusive": {
+     "n_pairs": 69,
+     "n_tasks": 8,
+     "mean_corr": 0.2742164045216724,
+     "ci95": [
+      0.20797706035858537,
+      0.3505812553355654
+     ],
+     "n_labelled": 107
+    },
+    "related": {
+     "n_pairs": 2704,
+     "n_tasks": 184,
+     "mean_corr": 0.035921355857006364,
+     "ci95": [
+      0.015157804135340871,
+      0.058412752553393406
+     ],
+     "n_labelled": 3397
+    }
+   },
+   "comovement_excl_self_same": {
+    "complement": {
+     "n_pairs": 29,
+     "n_tasks": 6,
+     "mean_corr": -0.09480513133469881,
+     "ci95": [
+      -0.26779835597809537,
+      0.025254834013855088
+     ],
+     "n_labelled": 31
+    },
+    "unrelated": {
+     "n_pairs": 4303,
+     "n_tasks": 207,
+     "mean_corr": 0.016003999633869097,
+     "ci95": [
+      0.007956374506166437,
+      0.02333398192771799
+     ],
+     "n_labelled": 6057
+    }
+   }
+  }
+ },
+ "structural_reference": {
+  "coherence_truth": {
+   "implies": {
+    "pairs": 236,
+    "pairs_with_dates": 236,
+    "dates": 8658,
+    "pct_dates_violating": 1.3398013398013398,
+    "ci95": [
+     0.5197404545051095,
+     2.3054082147441544
+    ],
+    "pct_pairs_any_violation": 8.9
+   },
+   "implied-by": {
+    "pairs": 147,
+    "pairs_with_dates": 147,
+    "dates": 4098,
+    "pct_dates_violating": 6.124938994631528,
+    "ci95": [
+     1.2092369587038945,
+     12.780834760886258
+    ],
+    "pct_pairs_any_violation": 15.0
+   },
+   "both": {
+    "pairs": 383,
+    "pairs_with_dates": 383,
+    "dates": 12756,
+    "pct_dates_violating": 2.877077453747256,
+    "ci95": [
+     0.9330680678193138,
+     5.493614981394441
+    ],
+    "pct_pairs_any_violation": 11.2
+   }
+  },
+  "comovement_truth": {
+   "complement": {
+    "n_pairs": 1,
+    "n_tasks": 1,
+    "mean_corr": -0.7832273921102444,
+    "ci95": [
+     -0.7832273921102444,
+     -0.7832273921102444
+    ],
+    "n_labelled": 1
+   },
+   "unrelated": {
+    "n_pairs": 3323,
+    "n_tasks": 187,
+    "mean_corr": 0.02064324376827348,
+    "ci95": [
+     0.010743806478498909,
+     0.030232487757593903
+    ],
+    "n_labelled": 4522
+   },
+   "same": {
+    "n_pairs": 1,
+    "n_tasks": 1,
+    "mean_corr": 0.20969230984653908,
+    "ci95": [
+     0.20969230984653908,
+     0.20969230984653908
+    ],
+    "n_labelled": 1
+   },
+   "implies": {
+    "n_pairs": 163,
+    "n_tasks": 52,
+    "mean_corr": 0.3328496556326571,
+    "ci95": [
+     0.24728898229014593,
+     0.41662531127137664
+    ],
+    "n_labelled": 236
+   },
+   "implied-by": {
+    "n_pairs": 74,
+    "n_tasks": 36,
+    "mean_corr": 0.3726343953079687,
+    "ci95": [
+     0.2754095783350411,
+     0.4818319119130899
+    ],
+    "n_labelled": 147
+   }
+  }
+ },
+ "pm_db_sha256_before": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5",
+ "pm_db_sha256_after": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5",
+ "elapsed_s": 1502.3
+}

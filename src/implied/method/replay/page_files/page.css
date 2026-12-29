@@ -1,0 +1,40 @@
+*,*::before,*::after{box-sizing:border-box}
+:root{--bg:#fff;--ink:#16181b;--dim:#5a6068;--rule:#cfd3d8;--accent:#1f5c99;--band:#1f5c9926;--fog:#16181b0a;--mark:#fff3c4;
+--display:"Iowan Old Style","Sitka Banner","Sitka Text","Palatino Linotype",Palatino,Georgia,serif;--text:Charter,"Bitstream Charter","Sitka Text",Cambria,Georgia,serif;--ui:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+@media screen and (prefers-color-scheme:dark){:root{--bg:#131519;--ink:#e9e7e2;--dim:#a2a7ae;--rule:#3a3f46;--accent:#8fbbe8;--band:#8fbbe830;--fog:#e9e7e20d;--mark:#4a4120}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.55 var(--text);font-variant-numeric:lining-nums;overflow-wrap:break-word}
+main{max-width:1080px;margin:0 auto;padding:28px 40px 80px}
+h1,h2,h3,p,ul,ol,figure,fieldset{margin:0;padding:0} ul,ol{list-style:none} fieldset{border:0;min-width:0} legend{padding:0}
+h1,h2,h3{text-wrap:balance} p,li{text-wrap:pretty}
+a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:var(--dim)} a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--ink);border-radius:3px;padding:.45em .95em;cursor:pointer;min-height:44px} button:hover{background:var(--fog)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.top{border-top:6px solid var(--ink);padding-top:12px}
+.dateline{font:14px/1.4 var(--ui);color:var(--dim);display:flex;justify-content:space-between;gap:.3em 1em;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-bottom:9px}
+h1{font:600 clamp(40px,6.4vw,74px)/1.08 var(--display);letter-spacing:-.015em;margin:40px 0 22px}
+.lead{display:grid;grid-template-columns:1.6fr 1fr;gap:20px 48px;margin-bottom:40px;align-items:start} .lead p+p{margin-top:.8em}
+.replay{border-left:4px solid var(--accent);padding-left:.9em;font-size:.92em} .lead .short{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:14px;margin:0;font-size:.95em}
+h2{font:600 clamp(28px,3.6vw,40px)/1.14 var(--display);letter-spacing:-.01em;border-top:3px solid var(--ink);padding-top:13px;margin:64px 0 22px}
+.pick{font-family:var(--ui);border-top:1px solid var(--ink)} .pick legend{font-size:15px;font-weight:600;padding-bottom:8px}
+.pick label{display:grid;grid-template-columns:22px 1fr auto;gap:0 12px;align-items:baseline;padding:10px 4px;border-bottom:1px solid var(--rule);cursor:pointer;font-size:17px;line-height:1.35} .pick label:hover{background:var(--fog)}
+.pick input{accent-color:var(--accent);width:17px;height:17px;margin:0;align-self:center} .pick label:has(:checked){font-weight:600} .pick span:last-child{color:var(--dim);font-size:14px;font-weight:400;white-space:nowrap}
+.scene{margin-top:44px} .scene h3{font:600 clamp(26px,3.3vw,37px)/1.16 var(--display);letter-spacing:-.01em;max-width:24em} .about{margin-top:.5em;max-width:40em}
+details{font-size:.92em;margin-top:.7em} summary{cursor:pointer;font:15px/1.5 var(--ui);width:fit-content;text-decoration:underline;text-underline-offset:.2em;padding:.3em 0} details p{margin-top:.5em;max-width:42em}
+.chart{margin-top:22px} svg{display:block;width:100%;height:auto;font-family:var(--ui)} svg text{fill:var(--dim);font-size:13px} svg .lab{font-size:16px;font-weight:600}
+.lab.o,.o text{fill:var(--accent)} svg .lab.m{fill:var(--ink)}
+.controls{display:grid;grid-template-columns:auto 1fr auto;gap:10px 18px;align-items:center;font-family:var(--ui);font-size:16px;margin-top:8px} .controls input{width:100%;height:44px;accent-color:var(--accent);margin:0;cursor:pointer}
+.now{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:14px 32px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:16px 0;margin:18px 0 26px;align-items:end}
+.now span{display:block;font:14px/1.4 var(--ui);color:var(--dim)} .now b{font:600 clamp(34px,5vw,56px)/1.05 var(--display);font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.02em} .now .d b{font-size:clamp(25px,3.2vw,36px);letter-spacing:-.01em} .now .o b{color:var(--accent)}
+.known{display:grid;grid-template-columns:1.6fr 1fr;gap:28px 48px;align-items:start} h4{font:600 15px/1.4 var(--ui);margin:0 0 8px}
+.news li{padding:9px 0;border-bottom:1px solid var(--rule);line-height:1.4} .news small,.other small{display:block;font:14px/1.45 var(--ui);color:var(--dim)} .news a{text-decoration-color:transparent} .news a:hover{text-decoration-color:currentColor}
+.news .used{border-left:4px solid var(--accent);padding-left:12px} .news .used small b{color:var(--accent);font-weight:600}
+.other p+h4,.other ul+h4{margin-top:22px} .other li{padding:5px 0;line-height:1.4;font-size:.92em} .other .said{font-size:.95em}
+.test{border-left:4px double var(--ink);border-left-width:7px;padding:.1em 0 .1em .9em;margin:0 0 26px;max-width:44em;font-size:.95em}
+.end{margin-top:34px;border-top:1px solid var(--ink);padding-top:18px} .end .verdict{font:600 clamp(26px,3.3vw,36px)/1.2 var(--display)} .end p+p{margin-top:.6em;max-width:42em}
+[hidden]{display:none!important}
+.wide{overflow-x:auto} table{border-collapse:collapse;width:100%;font:16px/1.4 var(--ui);font-variant-numeric:lining-nums tabular-nums} th,td{text-align:right;padding:9px 0 9px 18px;border-bottom:1px solid var(--rule);vertical-align:baseline} th:first-child,td:first-child{text-align:left;padding-left:0;font-weight:400} thead th{font-weight:600;border-bottom:1px solid var(--ink)} tfoot td,tfoot th{border-top:1px solid var(--ink);border-bottom:0;font-weight:600!important}
+.prose{max-width:41em} .prose p+p,.prose p+ul,.prose ul+p{margin-top:.8em} .prose ul{list-style:disc;padding-left:1.2em} .prose li+li{margin-top:.35em} .note{font:14px/1.5 var(--ui);color:var(--dim);margin-top:10px;max-width:60em}
+@media screen and (max-width:760px){body{font-size:18px} main{padding:18px 18px 60px} .lead,.known{grid-template-columns:1fr} h1{margin:28px 0 18px} h2{margin-top:52px} .controls{grid-template-columns:1fr 1fr} .controls .sl{grid-column:1/-1;grid-row:1} .controls button{width:100%}
+.now{grid-template-columns:1fr 1fr} .now .d{grid-column:1/-1} .pick label{grid-template-columns:22px 1fr} .pick span:last-child{grid-column:2;white-space:normal} table{font-size:15px} th,td{padding-left:12px} .hide{display:none}}

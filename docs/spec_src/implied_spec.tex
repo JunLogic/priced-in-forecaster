@@ -1,0 +1,1029 @@
+\documentclass[11pt,a4paper]{article}
+% Compile with xelatex (twice).
+\usepackage[a4paper,top=2.3cm,bottom=2.4cm,left=2.4cm,right=2.4cm,headheight=14pt]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{unicode-math}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Inter}[Scale=0.88]
+\setmonofont{DejaVu Sans Mono}[Scale=0.80]
+\setmathfont{Latin Modern Math}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{booktabs,tabularx,longtable,array,multirow}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage{xurl}
+\usepackage[section]{placeins}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{ink}{HTML}{1F2937}
+\definecolor{accent}{HTML}{1D4ED8}
+\definecolor{muted}{HTML}{6B7280}
+\definecolor{rule}{HTML}{D1D5DB}
+\definecolor{okgreen}{HTML}{047857}
+\definecolor{warnamber}{HTML}{B45309}
+\definecolor{propgrey}{HTML}{6B7280}
+\definecolor{boxbg}{HTML}{F3F4F6}
+
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent}
+
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{ink}}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\bfseries\color{ink}}{\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.6em}{0.7em}
+\titlespacing*{\subsection}{0pt}{1.2em}{0.5em}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted} Implied: technical specification}
+\fancyhead[R]{\sffamily\footnotesize\color{muted} v\specversion\ \textbullet\ \specdate}
+\fancyfoot[C]{\sffamily\footnotesize\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rule}\leaders\hrule height \headrulewidth\hfill}}
+
+\setlist{itemsep=0.25em,topsep=0.4em,leftmargin=1.4em}
+\captionsetup{font={small,sf},labelfont={bf},labelsep=period}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2.5em}
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{R}[1]{>{\raggedright\arraybackslash}p{#1}}
+\urlstyle{tt}
+\newtheorem{proposition}{Proposition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\newcommand{\specversion}{1.0}
+\newcommand{\specdate}{27 October 2026}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\logit}{\operatorname{logit}}
+\newcommand{\KL}{\operatorname{KL}}
+\newcommand{\code}[1]{\texttt{#1}}
+
+% Status tags
+\newcommand{\impl}{\textsf{\small\textcolor{okgreen}{\textbf{[implemented]}}}}
+\newcommand{\proto}{\textsf{\small\textcolor{warnamber}{\textbf{[prototype]}}}}
+\newcommand{\prop}{\textsf{\small\textcolor{propgrey}{\textbf{[proposed]}}}}
+
+\newtcolorbox{keybox}[1][]{enhanced,breakable,colback=boxbg,colframe=boxbg,boxrule=0pt,arc=2pt,left=8pt,right=8pt,top=6pt,bottom=6pt,fontupper=\small,#1}
+\newtcolorbox{warnbox}[1][]{enhanced,breakable,colback=warnamber!6,colframe=warnamber!50,boxrule=0.4pt,arc=2pt,left=8pt,right=8pt,top=6pt,bottom=6pt,fontupper=\small,#1}
+
+\newcommand{\inprog}{\textsf{\small\textcolor{warnamber}{\textbf{[in progress]}}}}
+\input{status.tex}
+\lstdefinestyle{json}{basicstyle=\ttfamily\footnotesize,columns=fullflexible,breaklines=true,frame=single,rulecolor=\color{rule},backgroundcolor=\color{boxbg},xleftmargin=4pt,xrightmargin=4pt,showstringspaces=false}
+\lstdefinestyle{py}{language=Python,basicstyle=\ttfamily\footnotesize,columns=fullflexible,breaklines=true,frame=single,rulecolor=\color{rule},backgroundcolor=\color{boxbg},keywordstyle=\color{accent},commentstyle=\color{muted},stringstyle=\color{okgreen},showstringspaces=false}
+
+\begin{document}
+
+%-------------------------------------------------------------------- Title
+\begin{titlepage}
+\vspace*{2.2cm}
+{\sffamily\color{muted}\small TECHNICAL SPECIFICATION \textbullet\ VERSION \specversion}\par
+\vspace{0.6cm}
+{\sffamily\bfseries\fontsize{34}{38}\selectfont\color{ink} Implied}\par
+\vspace{0.3cm}
+{\sffamily\Large\color{ink} A market-implied inference engine for natural-language\\ probability and expected-value questions}\par
+\vspace{1.2cm}
+\begin{minipage}{0.86\textwidth}
+\large
+Given a question such as ``What is the probability that X happens before Y?'', the system finds the
+prediction-market and financial-market prices that bear on it, combines them with exact
+probability logic where the relationship is exact, and with an explicit, uncertainty-aware
+structural model where it is not. It reports what the markets \emph{force} (bounds), what a
+stated model \emph{adds} (a distribution, not a single number), and how each input moves the
+answer. A later phase learns the combination rules from resolved outcomes.
+\end{minipage}
+\vfill
+{\sffamily\small\color{ink}
+\begin{tabular}{@{}ll@{}}
+Author & Arjun Kapoor \\
+Date & \specdate \\
+Status & Draft for implementers, collaborators and reviewers \\
+Code & \code{implied} Python package (accompanying ZIP)
+\end{tabular}}
+\par\vspace{0.8cm}
+{\footnotesize\color{muted} All market prices in worked examples are illustrative placeholders unless a source is cited.
+Nothing in this document is investment advice.}
+\end{titlepage}
+
+%-------------------------------------------------------------------- Exec summary
+\section*{Executive summary}
+\addcontentsline{toc}{section}{Executive summary}
+
+\textbf{What it is.} A pipeline that takes a natural-language question, rewrites it as a
+resolvable event, retrieves related markets (Polymarket, Kalshi, rates futures, options), and
+infers the event's probability or expectation from their prices.
+
+\textbf{The core mathematical idea.} Every coherent belief is a probability distribution over
+the ``possible worlds'' consistent with hard logic. Market prices constrain that distribution
+linearly. Three regimes follow:
+\begin{enumerate}
+\item \textbf{Identified (exact).} The target's indicator is a linear combination of priced
+indicators on every feasible world, so its probability is the same linear combination of prices
+(Proposition~\ref{prop:ident}). This is the precise form of a decomposition like
+$(+1)\Prob(A) + (-1)\Prob(B)$, and the weights are also a replicating portfolio.
+\item \textbf{Partially identified.} The markets force an interval $[L, U]$, computed by two
+linear programs. Their duals are the cheapest super- and sub-replicating portfolios
+(Proposition~\ref{prop:dual}).
+\item \textbf{Structural.} Inside $[L,U]$ a point estimate needs a model. We use the minimal
+honest one: an explicit conditional model for the target given drivers, minimally adjusted
+(an I-projection) to agree with every market price, with Monte Carlo over price and parameter
+uncertainty. Output: a distribution over the probability, its variance split, and per-input
+sensitivities.
+\end{enumerate}
+
+\textbf{What the critique found} (Section~\ref{sec:critique}). The weakest assumptions in
+the original concept are: (i) that ``exact'' decompositions are exact. Resolution wording
+almost always differs, so they are usually bounds. (ii) That market prices are
+probabilities. They are risk-neutral, carry-distorted, spread-limited and measurably
+miscalibrated by domain and horizon. (iii) That an LLM's weights can be trained on the user's
+own questions. Bespoke questions rarely resolve, so learning must happen on resolved markets
+used as proxy targets. (iv) That one number helps policymakers. The defensible product is a
+decomposition they can interrogate and override.
+
+\textbf{What is built.} A tested Python package implementing the exact layer (logic parser,
+world spaces, coherence and bounds LPs, exact decomposition, maximum entropy / I-projection),
+price-to-probability adjustments (spread, carry band, logit recalibration, FedWatch,
+Breeden--Litzenberger), structural Monte Carlo inference, data adapters, retrieval, an
+LLM-agnostic planner, and an evaluation harness with leakage controls. Section~\ref{sec:status}
+lists exactly what is implemented versus proposed.
+
+\textbf{The result that would matter.} An out-of-sample demonstration that (a) LLM-selected
+inputs carry more predictive information than similarity search, and (b) the full estimate
+beats copying the nearest market. The harness for both is specified in
+Section~\ref{sec:eval} and implemented in the package.
+
+\newpage
+\setcounter{tocdepth}{2}
+\tableofcontents
+\newpage
+
+%==================================================================== 1
+\section{Problem statement and scope}\label{sec:problem}
+
+\subsection{The question being answered}
+A user asks for $\Prob(T)$ or $\E[Y]$ for some real-world target, as of time $t$. The
+system answers using only information that is (a) priced in a market at or before $t$, and
+(b) explicitly stated modelling assumptions. Every number in the answer must be traceable to
+a price, a logical constraint, or a named assumption with an uncertainty.
+
+\subsection{Design principles}
+\begin{enumerate}[label=\textbf{P\arabic*.}]
+\item \textbf{Operationalise before estimating.} A target without a resolution criterion has no
+ground truth and cannot be scored. The first step rewrites the question into a resolvable event
+(source, deadline, edge cases) or refuses with an explanation.
+\item \textbf{Bounds before points.} Always report what the markets force, $[L,U]$, separately
+from what the model adds. A point estimate outside $[L,U]$ is a bug. A wide $[L,U]$ is
+information, not failure.
+\item \textbf{Separate discovery from combination.} Finding relevant inputs (where LLMs are
+strong) and specifying the combination function (where they are weaker) are distinct stages,
+evaluated separately.
+\item \textbf{Prices are evidence, not probabilities.} Each price becomes an interval reflecting
+spread, fees, carry, liquidity, staleness and known calibration biases before it enters the
+inference.
+\item \textbf{Leakage-free evaluation by construction.} All queries are as-of a timestamp. LLM
+components are evaluated only on events resolving after their training cutoff.
+\item \textbf{Auditability.} Every answer ships with its plan (atoms, constraints, drivers,
+parameters), the prices used, and the solver outputs, so a reviewer can reproduce it.
+\end{enumerate}
+
+\subsection{Non-goals (for now)}
+Trade execution; real-time order-book arbitrage; questions with no plausibly priced upstream
+drivers (the system should say so rather than guess); personalised financial advice.
+
+%==================================================================== 2
+\section{System overview}\label{sec:overview}
+Figure~\ref{fig:pipeline} shows the seven stages and Table~\ref{tab:stages} gives each stage's
+contract. The online path (solid arrows) answers a question in seconds. The dashed paths feed the
+market store and close the learning loop: every answer is logged with its inputs so that,
+once outcomes resolve, recalibration, retrieval and driver weights can be re-fitted.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  node distance=0.42cm and 0.35cm,
+  stage/.style={draw=ink!70,rounded corners=2pt,fill=white,minimum width=2.55cm,minimum height=1.05cm,align=center,font=\sffamily\scriptsize,text width=2.45cm},
+  store/.style={draw=accent!70,fill=accent!6,rounded corners=2pt,minimum width=2.55cm,minimum height=0.9cm,align=center,font=\sffamily\scriptsize,text width=2.45cm},
+  arr/.style={-{Stealth[length=2.2mm]},draw=ink!70,thick}]
+\node[stage] (q) {\textbf{1. Question}\\natural language, as-of $t$};
+\node[stage,right=of q] (op) {\textbf{2. Operationalise}\\resolvable target $T$, horizon, type};
+\node[stage,right=of op] (ret) {\textbf{3. Retrieve}\\hybrid search over markets open at $t$};
+\node[stage,right=of ret] (plan) {\textbf{4. Plan}\\atoms, logic, drivers, priors (LLM/human)};
+\node[stage,below=1.0cm of plan] (price) {\textbf{5. Price}\\quotes $\to$ intervals; recalibrate; $\Q$-flags};
+\node[stage,left=of price] (exact) {\textbf{6a. Exact layer}\\coherence LP, bounds LP, decomposition};
+\node[stage,left=of exact] (struct) {\textbf{6b. Structural}\\I-projection, Monte Carlo, sensitivities};
+\node[stage,left=of struct] (rep) {\textbf{7. Report}\\bounds, distribution, drivers, audit trail};
+\node[store,below=0.9cm of exact] (db) {Market store\\(as-of queries)};
+\node[store,below=0.9cm of struct] (log) {Prediction log\\(for evaluation \& learning)};
+\node[store,below=0.9cm of price] (src) {Sources: Polymarket, Kalshi, futures, options};
+\draw[arr] (q)--(op); \draw[arr] (op)--(ret); \draw[arr] (ret)--(plan);
+\draw[arr] (plan)--(price); \draw[arr] (price)--(exact); \draw[arr] (exact)--(struct); \draw[arr] (struct)--(rep);
+\draw[arr] (src)--(db); \draw[arr,dashed] (db.north) to[out=90,in=-90] (ret.south);
+\draw[arr,dashed] (db)--(price); \draw[arr,dashed] (rep.south) |- (log.west);
+\draw[arr,dashed,draw=accent] (log.south) -- ++(0,-0.45) -| node[pos=0.25,below,font=\sffamily\scriptsize,text=accent]{learning loop: recalibration, driver weights, retrieval re-ranking} (src.south);
+\end{tikzpicture}
+\caption{End-to-end pipeline. Solid arrows: online inference path. Dashed: data and learning paths.}
+\label{fig:pipeline}
+\end{figure}
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\textwidth}{@{}l Y Y@{}}
+\toprule
+\textbf{Stage} & \textbf{Input $\to$ output} & \textbf{Main failure it guards against}\\
+\midrule
+Operationalise & question $\to$ resolvable target, horizon, kind (probability / expectation) & scoring an ill-posed question; definitional drift\\
+Retrieve & target text $\to$ $\sim$200 candidate markets open at $t$ & missing inputs; look-ahead (markets created after $t$)\\
+Plan & candidates $\to$ JSON plan: atoms, constraints, target formula or structural model & silent, confident, wrong decompositions (schema + verifier)\\
+Price & quotes $\to$ intervals $[\ell_i,u_i]$ with mids & treating prices as probabilities\\
+Exact layer & intervals + logic $\to$ coherence report, $[L,U]$, exact weights & incoherent inputs; overclaiming precision\\
+Structural & plan + intervals $\to$ distribution of $\Prob(T)$ & hidden assumptions; ignoring correlation\\
+Report & everything $\to$ human-readable answer + JSON audit & un-auditable numbers\\
+\bottomrule
+\end{tabularx}
+\caption{Stage contracts.}\label{tab:stages}
+\end{table}
+
+%==================================================================== 3
+\section{Data layer}\label{sec:data}
+
+\subsection{Sources}
+\begin{description}[style=nextline,leftmargin=1.2em,font=\sffamily\small\bfseries]
+\item[Polymarket] Gamma API (\url{https://gamma-api.polymarket.com}) for market and event
+metadata. Market objects carry JSON-encoded string fields such as \code{outcomes},
+\code{outcomePrices} and \code{clobTokenIds}, plus \code{bestBid}, \code{bestAsk},
+\code{lastTradePrice}, \code{liquidity} and ISO end dates. Listing is moving to cursor pagination
+(\code{next\_cursor} / \code{after\_cursor}). Price history comes from the CLOB endpoint
+\url{https://clob.polymarket.com/prices-history?market=<token_id>} with
+\code{startTs}, \code{endTs}, \code{interval} and \code{fidelity} (minutes), returning
+\code{\{history: [\{t, p\}]\}} \cite{pm-docs}.
+\item[Kalshi] REST v2 at \url{https://external-api.kalshi.com/trade-api/v2} (the older
+\url{api.elections.kalshi.com} host remains supported). Market data endpoints need no
+authentication. Prices are fixed-point dollar strings (\code{yes\_bid\_dollars},
+\code{yes\_ask\_dollars}, \code{last\_price\_dollars}), sizes are \code{*\_fp} strings, and the
+\code{result} field is \code{yes}, \code{no} or \code{scalar}. Daily candlesticks come from
+\url{/series/{s}/markets/{t}/candlesticks?period_interval=1440}. Markets settled before a
+historical cutoff move to \code{/historical/} endpoints \cite{kalshi-docs}.
+\item[Rates futures] 30-day Fed Funds futures (and analogues such as ASX 30-day interbank cash
+rate futures for the RBA) give policy-move distributions (Section~\ref{sec:fed}).
+\item[Options] Listed options on commodities, indices and FX give full risk-neutral distributions
+(Section~\ref{sec:bl}).
+\end{description}
+\begin{warnbox}
+APIs and field names change. Adapters must parse defensively (accept several field spellings,
+JSON-in-string fields, cents or dollars) and must be covered by fixture-based tests. The
+field names above were checked against the venues' documentation in October 2026.
+\end{warnbox}
+
+\subsection{Canonical schema}
+All venues normalise to four record types (SQLite in the MVP, DuckDB or Postgres later):
+\begin{description}[leftmargin=1.2em,font=\sffamily\small\bfseries]
+\item[Market] \code{id} (venue-prefixed), \code{venue}, \code{title}, \code{rules} (full
+resolution text), \code{category}, \code{open\_time}, \code{close\_time}, \code{resolve\_time},
+\code{outcome} $\in\{0,1,\varnothing\}$, \code{url}, \code{raw} (original JSON).
+\item[PricePoint] \code{market\_id}, \code{ts}, \code{bid}, \code{ask}, \code{price},
+\code{volume}. Always the YES side, in $[0,1]$.
+\item[Plan] the planner's JSON (Appendix~\ref{app:schema}), stored verbatim with its prompt version and model ID.
+\item[Prediction] \code{plan\_id}, \code{as\_of}, bounds, quantiles, central value, inputs used.
+This is the training and evaluation log.
+\end{description}
+
+\subsection{As-of semantics}
+Every read takes an \code{as\_of} timestamp $t$ and returns only markets with
+\code{open\_time} $\le t$ and prices with \code{ts} $\le t$. Resolution outcomes are invisible
+to inference code. This one rule, enforced in the store rather than by convention, removes the
+most common source of fake backtest performance.
+
+%==================================================================== 4
+\section{From prices to probability intervals}\label{sec:prices}
+
+A traded price is the outcome of a trading game, not a probability. Before any inference, each
+input becomes an interval $[\ell_i,u_i]$ with a central value $m_i$.
+
+\subsection{Spread and fees}
+The bid--ask band is a no-trade region: anyone whose probability lies strictly inside it has no
+profitable trade. The base interval is $[b,a]$, widened by taker fees.
+
+\subsection{Carry: why long-dated prices cannot be trusted at the tails}
+\begin{proposition}[Carry band]\label{prop:carry}
+Let a binary contract paying 1 at time $T$ have bid $b$, ask $a$ and per-contract fee $f$, and
+let marginal traders have continuously compounded opportunity cost $r$. Suppose traders act on
+any position whose expected gross return exceeds $e^{rT}$. Then the true probability $\pi$ is
+consistent with an undisturbed quote if and only if
+\[
+\max\!\bigl(0,\;1-(1-b+f)\,e^{rT}\bigr)\;\le\;\pi\;\le\;\min\!\bigl(1,\;(a+f)\,e^{rT}\bigr).
+\]
+\end{proposition}
+\begin{proof}
+Buying YES at $a+f$ returns $\pi/(a+f)$ in expectation. If that exceeds $e^{rT}$, traders lift
+the ask, so an undisturbed quote requires $\pi\le(a+f)e^{rT}$. Buying NO costs $1-b+f$ and
+returns $(1-\pi)/(1-b+f)$, so similarly $1-\pi\le(1-b+f)e^{rT}$.
+\end{proof}
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Quote (bid = ask), horizon, $r=4\%$ & consistent $\pi$ & width\\
+\midrule
+2\textcent, 1 week & $[0.0192,\,0.0200]$ & 0.1pp\\
+2\textcent, 2 years & $[0.0000,\,0.0217]$ & 2.2pp\\
+50\textcent, 2 years & $[0.4584,\,0.5416]$ & 8.3pp\\
+95\textcent, 1 year & $[0.9480,\,0.9888]$ & 4.1pp\\
+\bottomrule
+\end{tabular}
+\caption{Carry bands computed by \code{implied.pricing.carry\_band}. A 2\textcent{} contract two
+years out cannot distinguish ``impossible'' from ``2\%''.}
+\label{tab:carry}
+\end{table}
+
+Risk aversion and capital limits widen these bands further. Fully collateralised venues make the
+effect larger, not smaller, because the whole notional is locked up. If a venue pays interest or
+holding rewards on open positions, $r$ should be the \emph{net} opportunity cost. The engine applies
+the band to every input using that market's own time to close.
+
+\subsection{Liquidity and staleness}
+Thin books and old quotes are weak evidence. The MVP inflates the half-width by
+$\min(4,\sqrt{V_\text{ref}/V})$ for volume $V<V_\text{ref}$ and by
+$\min(4,2^{\text{age}/h})$ for a quote of a given age with half-life $h$. These are heuristics;
+Phase~3 replaces them with learned widths (Section~\ref{sec:learning}).
+
+\subsection{Calibration: domain- and horizon-dependent bias}
+Empirically, prices are informative but systematically biased, and the bias depends on context:
+\begin{itemize}
+\item Kalshi shows a clear favourite--longshot bias across more than 300,000 contracts: cheap
+contracts win less often than their price implies, especially for liquidity takers
+\cite{burgi2025}.
+\item A 2026 decomposition of about 327,000 Kalshi and Polymarket contracts finds calibration
+depends on domain, time to resolution and trade size. Political contracts are persistently
+\emph{underconfident} (prices too close to 50\textcent), and miscalibration grows with horizon
+\cite{le2026}.
+\item Earlier work found similar horizon effects on Intrade \cite{page2013}, and the
+classical analysis of when prices equal mean beliefs is \cite{manski2006,wolfers2006}.
+\end{itemize}
+The engine therefore applies a logit recalibration
+\[
+\Prob(\text{YES}\mid p,g)=\sigma\bigl(\alpha_g+\beta_g\logit p\bigr),
+\]
+with group $g=(\text{domain},\text{horizon bucket})$, fitted on resolved markets and partially
+pooled towards the global fit with weight $n_g/(n_g+k)$. $\beta>1$ extremises (corrects
+underconfidence). The default is the identity until fitted on the user's own data, and the
+fitted parameters are reported with every answer.
+
+\subsection{Risk-neutral versus real-world probabilities}
+Prices from futures and options are expectations under a risk-neutral measure $\Q$, not the
+real-world measure $\Prob$. For crash-type events $\Q$ typically overstates $\Prob$ because
+insurance carries a premium. Recovering $\Prob$ from $\Q$ needs strong assumptions
+\cite{ross2015}, and those assumptions are known to be misspecified in general
+\cite{borovicka2016}. The engine flags every $\Q$-derived input and, by default, widens its
+interval towards zero on the ``insured'' side (e.g.\ $[\,q/3,\,q\,]$ for a downside tail). This
+is a stated, adjustable assumption, not a correction. It presumes the flagged event is the adverse,
+insured tail; for other $\Q$ events the widening factor should be set to 1.
+
+%==================================================================== 5
+\section{Mathematical framework}\label{sec:math}
+
+\subsection{Atoms, worlds and constraints}
+\begin{definition}
+Let $a_1,\dots,a_n$ be \emph{atoms}: binary propositions, each either priced by a market or a
+latent variable (including the target). A \emph{world} is $\omega\in\{0,1\}^n$. Hard knowledge is
+a set $\Gamma$ of propositional formulas (e.g.\ $P\to W$, \code{exactly\_one}$(A,B,C)$). The
+\emph{feasible worlds} are $\Omega=\{\omega:\gamma(\omega)=1\ \forall\gamma\in\Gamma\}$. A belief
+is a distribution $p\in\Delta(\Omega)$.
+\end{definition}
+A priced event $E_i$ is a formula over atoms with interval $[\ell_i,u_i]$. Write
+$\ind_{E_i}\in\{0,1\}^{|\Omega|}$ for its indicator over feasible worlds. The \emph{coherent set}
+is the polytope
+\[
+\mathcal{C}=\Bigl\{p\in\Delta(\Omega):\ \ell_i\le\langle\ind_{E_i},p\rangle\le u_i,\ i=1,\dots,m\Bigr\}.
+\]
+
+\subsection{Coherence and minimal repair}
+By de Finetti's theorem, $\mathcal{C}=\varnothing$ exactly when a Dutch book exists: a combination
+of trades at quoted prices with guaranteed profit. Empirically such violations are common on
+Polymarket, both within multi-outcome markets and across logically dependent ones
+\cite{saguillo2025}. The engine solves
+\[
+v^\star=\min_{p\in\Delta(\Omega),\,s^\pm\ge0}\ \sum_i w_i(s_i^++s_i^-)\quad\text{s.t.}\quad
+\ell_i-s_i^-\le\langle\ind_{E_i},p\rangle\le u_i+s_i^+,
+\]
+where $w_i$ are confidence weights (higher for liquid markets). $v^\star>0$ measures the
+incoherence. The slack pattern says which quotes must move. Downstream inference uses the
+minimally relaxed system.
+
+\subsection{Identification bounds}
+For an unpriced target formula $T$,
+\[
+L=\min_{p\in\mathcal{C}}\langle\ind_T,p\rangle,\qquad U=\max_{p\in\mathcal{C}}\langle\ind_T,p\rangle.
+\]
+These are the tightest bounds implied by prices and logic alone, the probabilistic-logic problem
+of Boole as formalised by Hailperin \cite{hailperin1965} and Nilsson \cite{nilsson1986}.
+
+\begin{proposition}[Fréchet bounds are a special case]
+With two unconstrained atoms priced at $p_A,p_B$ and target $A\wedge B$, the LP returns
+$L=\max(0,p_A+p_B-1)$ and $U=\min(p_A,p_B)$.
+\end{proposition}
+\begin{proof}
+$\Omega$ has four worlds. With $x=\Prob(A\wedge B)$ the remaining masses are $p_A-x$, $p_B-x$ and
+$1-p_A-p_B+x$, all non-negative iff $\max(0,p_A+p_B-1)\le x\le\min(p_A,p_B)$.
+\end{proof}
+
+\begin{proposition}[Bounds are replication prices]\label{prop:dual}
+By LP duality, $U$ equals the cost of the cheapest portfolio of priced contracts (bought at
+$u_i$, sold at $\ell_i$) plus cash whose payoff is at least $\ind_T(\omega)$ in every feasible
+world. Symmetrically, $L$ is the best sub-replication.
+\end{proposition}
+\begin{proof}[Sketch]
+The dual of $\max\langle\ind_T,p\rangle$ over $\mathcal{C}$ has variables $c_0$ (for
+$\sum p=1$) and $y_i^\pm\ge0$, minimises $c_0+\sum_i(u_iy_i^+-\ell_iy_i^-)$, subject to
+$c_0+\sum_i(y_i^+-y_i^-)\ind_{E_i}(\omega)\ge\ind_T(\omega)$ for all $\omega\in\Omega$. Strong
+duality holds whenever $\mathcal{C}\neq\varnothing$.
+\end{proof}
+So the bounds have an economic reading that matters to traders: if someone quotes $T$ above $U$,
+selling it and holding the super-replicating portfolio is an arbitrage.
+
+\subsection{Exact decompositions: when ``(+1)P(A) + (\textminus 1)P(B)'' is right}
+\begin{proposition}[Generic identification]\label{prop:ident}
+If there exist $c_0,\dots,c_m$ with
+\[
+\ind_T(\omega)=c_0+\sum_{i=1}^m c_i\,\ind_{E_i}(\omega)\quad\text{for every }\omega\in\Omega,
+\]
+then $\Prob(T)=c_0+\sum_ic_i\Prob(E_i)$ for every coherent $p$. Conversely, if no such $c$
+exists, then for any price vector in the relative interior of the achievable set, $L<U$.
+\end{proposition}
+\begin{proof}
+Sufficiency: take expectations. Necessity: if $\ind_T\notin\operatorname{span}\{\ind,\ind_{E_1},\dots,\ind_{E_m}\}$,
+there is a direction $d$ orthogonal to $\ind$ and every $\ind_{E_i}$ with
+$\langle\ind_T,d\rangle\ne0$. At an interior $p$ (all $p_\omega>0$), $p\pm\varepsilon d$ stays in
+$\mathcal{C}$ for small $\varepsilon$ and moves $\Prob(T)$ in both directions.
+\end{proof}
+
+The implementation solves for $c$ by minimum-norm least squares over $\Omega$ and accepts it
+only if the residual is zero. The weights are simultaneously (i) the user's ``weighted
+decomposition'', (ii) a static replicating portfolio, and (iii) the sensitivity
+$\partial\Prob(T)/\partial\Prob(E_i)$. Boundary cases (e.g.\ $\Prob(A)=0$ forcing
+$\Prob(A\wedge B)=0$) can be identified without the span condition. The LP bounds catch those.
+
+\subsection{Point estimates inside the bounds: minimum cross-entropy}
+Bounds say what is forced. A point needs one more assumption, and we make the least committal
+one. Given a prior $q\in\Delta(\Omega)$ (uniform by default, or the structural model's joint),
+choose
+\[
+p^\star=\arg\min_{p}\ \KL(p\,\|\,q)\quad\text{s.t.}\quad\langle\ind_{E_i},p\rangle=\tilde m_i,
+\]
+where $\tilde m$ are the mids projected onto the coherent set (minimum weighted $L_1$ change).
+With uniform $q$ this is Jaynes' maximum entropy \cite{jaynes1957}. In general it is the
+\emph{I-projection} of the model onto the market constraints: the smallest change to the model
+that makes it agree with every price. The solution is an exponential tilt
+$p^\star_\omega\propto q_\omega\exp(\lambda^\top a_\omega)$, found by minimising the convex dual
+\[
+\min_\lambda\ \log\sum_\omega q_\omega e^{\lambda^\top a_\omega}-\lambda^\top\tilde m+\tfrac{\tau}{2}\|\lambda\|^2 .
+\]
+The small ridge $\tau$ (a Gaussian prior on $\lambda$, as in smoothed maximum-entropy models)
+keeps the problem well posed when $\tilde m$ lies on the boundary of the marginal polytope.
+Dudík, Lahaie and Pennock use the same exponential-family machinery to make combinatorial
+market makers tractable \cite{dudik2012}. Since $p^\star\in\mathcal{C}$, the point estimate always
+lies inside $[L,U]$.
+
+\subsection{Structural inference for non-identified targets}\label{sec:structural}
+When $[L,U]$ is wide, the answer is mostly model. The engine makes that model explicit and small:
+\begin{align*}
+\logit\Prob(T=1\mid d)&=\beta_0+\sum_{j}\beta_j d_j\;\Bigl(+\sum_{j<k}\gamma_{jk}d_jd_k\Bigr),\\
+\beta_j&\sim\mathcal{N}(\mu_j,s_j^2)\quad\text{(elicited mean and uncertainty)}.
+\end{align*}
+The driver joint distribution is maximum entropy subject to the drivers' market probabilities
+and, optionally, elicited pairwise dependence. A latent Gaussian-copula correlation $\rho_{jk}$
+converts to a joint probability $\Prob(d_j\wedge d_k)=\Phi_2(\Phi^{-1}(p_j),\Phi^{-1}(p_k);\rho_{jk})$.
+This avoids the double counting that arises when correlated drivers (a blockade and an invasion,
+a strait closure and a refinery strike) are treated as independent. The prior over worlds is the
+driver joint times the conditional model for $T$. It is then I-projected onto \emph{all} priced
+constraints, including any that mention $T$ directly.
+
+\textbf{Uncertainty} (``the probability of a probability''). Monte Carlo draws (a) each market
+probability from a logit-normal whose central 95\% interval matches $[\ell_i,u_i]$, and (b) each
+parameter from its elicited distribution. The output is the distribution of $\Prob(T)$, its
+quantiles, and a variance split between market and parameter uncertainty (estimated by switching
+each source off in turn). In both structural examples below more than 85\% of the variance comes
+from the parameters. That is the honest headline for most geopolitical questions.
+
+\textbf{Sensitivities and overrides.} Central finite differences give
+$\partial\Prob(T)/\partial\Prob(E_i)$ for each input. An analyst can override any input (``I
+think the blockade risk is 25\%, not 11\%'') and see the full distribution move. This is the
+feature that makes the tool useful to people with private information.
+
+\textbf{Expected values.} For a numeric target $Y$, the conditional model is
+$\E[Y\mid d]=\mu_0+\sum_j\delta_jd_j$ and $\E[Y]=\sum_\omega p^\star_\omega\,\E[Y\mid d(\omega)]$.
+Continuous drivers enter through their market-implied distributions
+(Section~\ref{sec:bl}).
+
+\subsection{Continuous inputs}
+\subsubsection{Policy rates from futures}\label{sec:fed}
+Following CME's FedWatch methodology \cite{cme-fedwatch}, the 30-day futures price $F_T$ implies
+an average effective rate $\bar r_T=100-F_T$. In a meeting month with $N$ days before and $M$
+days after the decision,
+$\bar r_T=\tfrac{N}{N+M}r_\text{start}+\tfrac{M}{N+M}r_\text{end}$. The expected change
+$\Delta=r_\text{end}-r_\text{start}$ in 25bp units, $\Delta/0.25=k+f$, is split as
+$\Prob(k\text{ steps})=1-f$, $\Prob(k+1\text{ steps})=f$. Multi-meeting paths convolve per-meeting
+distributions. The implementation reproduces CME's published example exactly: September 2022
+with $\bar r=2.5525$, $r_\text{end}=3.0600$, $N=21$, $M=9$ gives $r_\text{start}=2.335$,
+$\Delta=72.5$bp, and $\Prob(50\text{bp})=0.10$, $\Prob(75\text{bp})=0.90$. Chaining November's
+node gives cumulative $\{100:0.081,\ 125:0.751,\ 150:0.167\}$.
+
+\subsubsection{Distributions from options}\label{sec:bl}
+For calls $C(K)$ on forward $F$ with discount $D=e^{-rT}$, Breeden and Litzenberger
+\cite{breeden1978} give
+\[
+\Q(S_T>K)=-\frac{1}{D}\frac{\partial C}{\partial K},\qquad q(K)=\frac1D\frac{\partial^2C}{\partial K^2}.
+\]
+Raw quotes are never differentiated directly. The engine fits a smooth implied-volatility smile
+in log-moneyness, reprices on a dense grid with Black-76, and differentiates the smooth curve. On
+a flat smile the recovered $\Q(S_T<K)$ matches the lognormal $\Phi(-d_2)$ to four significant
+figures (unit-tested). Any binary threshold event (``Brent below \$35 at quarter end'') then
+becomes a priced atom with a $\Q$-flagged interval.
+
+\subsection{The same event on several venues}
+When the planner asserts two markets resolve identically, it declares two atoms with an
+equivalence constraint $A_1\leftrightarrow A_2$ \impl. If their intervals overlap, coherence
+holds and the bounds intersect. If not, the coherence LP reports the gap: either a real arbitrage or
+(more often) a resolution mismatch the planner missed. The point estimate then uses the
+liquidity-weighted coherent projection of the mids. A precision-weighted logit pool with a fitted
+extremising factor is the proposed refinement \prop. Extremising is justified when venues hold
+partly independent information \cite{satopaa2014,baron2014}, but it should be fitted, not
+assumed.
+
+\subsection{Scaling beyond exhaustive enumeration}
+Exhaustive world enumeration is exact and fast up to about 18 atoms. Beyond that the proposed
+route is \emph{column generation}: solve the LPs over a working set of worlds and add the world
+with the most violated reduced cost, found by a small integer program over atoms. This is the
+approach used for combinatorial market makers \cite{dudik2012,kroer2016}. Most real questions
+need fewer than 12 atoms, so this is Phase~3 work.
+
+%==================================================================== 6
+\section{Natural-language layer}\label{sec:nl}
+
+\subsection{Operationalisation}
+The planner's first output is a resolvable restatement: event, deadline, resolution source and
+edge cases. Example: ``Taiwan gets a strong enough military to deter China on its own'' has no
+resolution criterion. A resolvable proxy is: \emph{by 31 December 2029, (i) no PRC invasion or
+blockade of Taiwan has occurred, (ii) Taiwan's defence spending reached at least 3\% of GDP, and
+(iii) no US combat deployment to defend Taiwan occurred.} The proxy is debatable, and that is
+the point. The definition is now explicit and reviewable. Questions that cannot be made
+resolvable are refused with an explanation and suggested proxies.
+
+\subsection{Retrieval}
+Candidate generation is hybrid: lexical (TF-IDF or BM25) and dense embeddings, fused by
+reciprocal rank, restricted to markets open at $t$. The MVP ships TF-IDF with optional
+sentence-transformer embeddings. Retrieval quality is measured separately (recall of
+analyst-labelled relevant markets, and the information test in Section~\ref{sec:eval}).
+
+\subsection{The planner}
+An LLM (or a human) produces a JSON plan conforming to the schema in Appendix~\ref{app:schema}:
+\begin{itemize}
+\item \textbf{atoms}: symbol $\to$ market ID (or \code{null} for latent atoms such as the target), with a one-line meaning;
+\item \textbf{constraints}: propositional formulas that are true \emph{by definition}, each with a justification citing resolution text;
+\item \textbf{target\_formula} (if expressible in priced atoms) \emph{or} a \textbf{structural} block: baseline, drivers with effect means and standard deviations, optional interactions and dependence;
+\item \textbf{caveats}: resolution mismatches, horizon mismatches, measure ($\Q$) flags.
+\end{itemize}
+The relationship taxonomy the planner must choose from: equivalence; complement; implication;
+mutual exclusion; partition (\code{exactly\_one}); threshold ladder (``above 4.00\%'' implies
+``above 3.75\%''); conditional (a market priced only given another); and correlation-only. Only
+the first six can create hard constraints.
+
+\subsection{Verification}
+LLM plans fail silently: a plausible decomposition is always produced. Mitigations implemented or
+planned:
+\begin{enumerate}
+\item Schema validation and symbol checks, with one automatic repair round. \impl
+\item Every hard constraint is checked against resolution texts by a second, adversarial prompt
+(``find a world where this constraint is false''). \prop
+\item Self-consistency: sample several plans and treat disagreement as model uncertainty (their
+Monte Carlo outputs are pooled as a mixture). \prop
+\item Coherence of the plan's constraints with \emph{historical} prices: a constraint that real
+prices violated for long periods is probably wrong. \prop
+\end{enumerate}
+Consistency checks between logically related forecasts correlate with forecast accuracy for LLM
+forecasters, so they are a useful instantaneous metric \cite{paleka2025}.
+
+%==================================================================== 7
+\section{Worked examples}\label{sec:examples}
+All numbers in this section are produced by \code{examples/worked\_examples.py} in the
+accompanying package. Prices are illustrative unless stated.
+
+\subsection{Example 1: the ``exact'' case is a bound}
+Atoms: $W$ = Coalition forms government after the 2026 Victorian election; $P$ = Jess Wilson
+becomes Premier after that election; $L$ = Wilson ceases to be Liberal leader before polling
+day; $R$ = Wilson resigns before the result. Constraints: $P\to W$, $L\to\neg P$, $R\to L$.
+Illustrative quotes: $W$ 38/40\textcent, $P$ 34/36\textcent, $L$ 5/7\textcent.
+
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}Y Y R{2.6cm}@{}}
+\toprule
+Target & Result & Status\\
+\midrule
+$W\wedge\neg P$ (``Coalition wins, Wilson not Premier'') & $(+1)\Prob(W)+(-1)\Prob(P)=0.040$; LP bounds $[0.020,0.060]$ & identified\\
+$R\wedge W$ (``Wilson resigns, then Coalition wins'') & no linear recipe; LP bounds $[0.000,0.060]$ & partially identified\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The original idea treated the user's question as the first row. It is actually the second. $W\wedge\neg P$
+also includes worlds where Wilson is deposed in a spill or loses her own seat. So the clean
+decomposition is an \emph{upper bound} on the question asked, and the true answer could be close
+to zero. The maximum-entropy point (0.002 here) is driven entirely by an arbitrary uniform prior
+over the unpriced atom, which is why the engine reports bounds first.
+
+\subsection{Example 2: Fed hike probabilities}
+Reproduces CME's published worked example (Section~\ref{sec:fed}): $\Prob(50\text{bp})=0.10$,
+$\Prob(75\text{bp})=0.90$ at the September 2022 meeting. These enter the engine as $\Q$-flagged
+atoms such as ``hike of at least 75bp''. Their cumulative ladder gives \code{exactly\_one}
+constraints for free.
+
+\subsection{Example 3: Saudi Aramco reports a loss next quarter}
+No market prices this. The plan uses: an options-implied distribution for Brent at the end of the
+quarter (illustrative forward \$70, $T=0.45$y, skewed smile), giving $\Q(\text{Brent}<\$35)=5.7\%$.
+Its interval is $[1.9\%, 5.7\%]$ after the $\Q\to\Prob$ widening. Add an event market for a Strait of
+Hormuz closure (illustrative 2--5\%), a structural model with a 0.2\% baseline loss probability
+(impairments, accounting items), large effects for both shocks, and a negative copula
+correlation (a closure makes low oil prices less likely). The \$35 breakeven is a placeholder to
+be calibrated from filings.
+
+Result: central 1.9\%, 90\% interval $[0.5\%,4.4\%]$. 89\% of the variance comes from the
+structural parameters, not the markets. Sensitivity to the oil-tail input is $0.45$ and to the
+closure market $0.06$. The market-forced bounds are $[0,1]$: with no market on the target or
+its logical relatives, the answer is entirely the model's, and the report says so.
+
+\subsection{Example 4: Taiwan ``deterrence on its own''}
+Using the operationalised proxy from Section~\ref{sec:nl}, atoms $T$ (target), $I$ (invasion
+before 2030, 5--10\%), $B$ (blockade, 8--15\%), $S$ (defence spend $\ge$3\% GDP in 2027,
+40--65\%), $U$ (US combat deployment, 4--10\%). All markets are hypothetical. The constraint
+$T\to(\neg I\wedge\neg B\wedge\neg U)$ is true by definition, and pairwise dependence among $I,B,U$
+is elicited.
+
+Result: market-forced bounds $[0,0.92]$ (the upper bound is $1-\Prob(B)$ at its lowest). Central
+0.36, 90\% interval $[0.15,0.57]$, 98\% of variance from parameters. An analyst override raising
+the blockade probability to 25\% moves the central estimate to 0.31 and the forced upper bound
+to 0.75.
+
+Running the same plan through the full engine on the demo store (\code{implied ask --demo --plan
+examples/plans/taiwan.json}) adds the carry band of Proposition~\ref{prop:carry}. These contracts
+close in more than three years, so the invasion, blockade and deployment intervals all extend down
+to zero. The forced upper bound then disappears ($[0,1]$), the central estimate is 0.38, and the
+90\% interval widens to $[0.18,0.63]$. This is the correct behaviour: long-dated longshot prices
+carry little information about how \emph{unlikely} something is.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{fig_distributions.pdf}
+\caption{Output distributions (``probability of a probability'') for Examples 3 and 4. Dashed
+line: central estimate. Grey band: 90\% interval. Red dotted line: upper bound forced by markets
+and logic alone. Outline: distribution after an analyst override.}
+\label{fig:dist}
+\end{figure}
+
+\subsection{Example 5: detecting incoherence}
+A four-candidate \code{exactly\_one} market quoted at asks $0.47+0.33+0.12+0.04=0.96$: buying
+every YES costs 96\textcent{} and pays \$1, an arbitrage. The coherence LP reports violation
+$v^\star=0.04$ and which asks must rise. Bounds on $\Prob(A\vee B)$ computed on the minimally
+repaired system are $[0.80,0.84]$.
+
+%==================================================================== 8
+\section{Evaluation and learning}\label{sec:eval}
+
+\subsection{Leakage protocol}
+\begin{enumerate}
+\item Every query is as-of $t$. Markets must be open at $t$. Prices must be at or before $t$.
+\item LLM components are only evaluated on targets resolving after the model's training cutoff.
+Otherwise the model may simply remember outcomes. This is the methodology of
+\cite{halawi2024} and of dynamic benchmarks such as ForecastBench \cite{karger2025}.
+\item Prompts, schemas and hyperparameters are frozen before the evaluation window and hashed into
+every logged prediction.
+\item Retrieval corpora are frozen per $t$ (market titles are sometimes edited after
+resolution).
+\end{enumerate}
+
+\subsection{Experiments}
+\begin{description}[style=nextline,leftmargin=1.2em,font=\sffamily\small\bfseries]
+\item[E1. Does discovery find information? (price-path test)]
+Hold out a target market $X$. A selector (LLM, embedding top-$k$, lexical, random, or an oracle on
+synthetic data) picks $k$ input markets using text only. Regress the target's daily logit
+\emph{changes} on the inputs' contemporaneous logit changes (ridge) over the first 60\% of the
+window, and score out-of-sample $R^2$ against a zero-change baseline on the rest, stopping before
+prices saturate near resolution. Co-movement is robust to the level drift that occurs as markets
+approach resolution. Each target contributes many observations, which solves the
+one-resolution-per-question sample-size problem. $R^2$ has a long left tail (targets that jump in
+the test window), so the headline statistic is the median over targets, and selectors are compared
+with paired bootstrap confidence intervals. \impl
+\item[E2. Does the full estimate beat the nearest market?]
+On resolved markets, predict the outcome as-of $t$ (e.g.\ 30 days before resolution)
+\emph{without} the target's own price, using the full pipeline. Compare Brier and log score
+against: the base rate, the single most similar market's price, and (as a ceiling) the target's
+own price. Beating the target's own price would be genuine edge. \impl{} (harness; the real-data run is Phase~3)
+\item[E3. Calibration of the uncertainty.]
+Do 90\% intervals contain the outcome-implied probability (or the later market price) about 90\% of
+the time? Reported with reliability diagrams and expected calibration error. \impl{} (metrics; the real-data run is Phase~3)
+\item[E4. Consistency.]
+Arbitrage-based consistency metrics across logically related questions, which can be computed
+instantly before resolution \cite{paleka2025}. \prop
+\item[E5. Harness validation on synthetic worlds.]
+A generator creates markets driven by latent factors with known loadings, text that correlates
+imperfectly with those factors, and price paths that reveal information over time. The oracle
+selector must beat similarity, which must beat random. If not, the harness lacks power and real
+results would be uninterpretable. \impl
+\end{description}
+
+\subsection{Metrics}
+Brier score $\frac1N\sum(f_i-o_i)^2$; logarithmic score; expected calibration error over
+equal-mass bins; interval coverage and width; sharpness; and, for trading audiences, the P\&L of
+a simple strategy that trades the target market towards the engine's estimate after costs.
+Proper scoring rules are discussed in \cite{gneiting2007}.
+
+\subsection{The learning phase}\label{sec:learning}
+The original proposal was to ``train an ML model to choose the weights from future outcomes''.
+Bespoke questions rarely resolve and never repeat, so the learning must happen where labels exist.
+Four learnable components, in order of data availability:
+\begin{enumerate}
+\item \textbf{Recalibration} $(\alpha_g,\beta_g)$ by domain and horizon. Hundreds of thousands of
+resolved contracts are available. \impl
+\item \textbf{Retrieval re-ranker.} Learn which candidate markets carry information about a target,
+with the E1 information gain as the label. Contrastive training on (target, input) pairs. \prop
+\item \textbf{Driver weights for templated question families}, e.g.\ ``company $c$ reports a loss
+in quarter $q$'' against commodity and rates markets, or ``incumbent party wins state election''
+against polling-derived markets. These recur, so a hierarchical logistic model across instances
+is identifiable. \prop
+\item \textbf{The planner itself}, fine-tuned or prompt-optimised on logged plans scored by E1 and
+E2, using resolved markets as proxy targets. \prop
+\end{enumerate}
+Expect slow progress on genuinely novel geopolitical questions. The system can borrow structure
+learned on templated families, but cannot validate it on one-off events.
+
+%==================================================================== 9
+\section{Architecture and implementation}\label{sec:arch}
+
+\subsection{Package layout}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}l Y@{}}
+\toprule
+\textbf{Module} & \textbf{Responsibility}\\
+\midrule
+\code{implied.logic.formula} & Parser for the constraint language; vectorised evaluation over worlds.\\
+\code{implied.logic.worlds} & Feasible-world enumeration under constraints.\\
+\code{implied.logic.bounds} & Coherence LP, bounds LPs, exact decomposition (HiGHS via SciPy).\\
+\code{implied.logic.maxent} & Coherent projection of mids; I-projection (convex dual, L-BFGS).\\
+\code{implied.pricing.quotes} & Quote $\to$ interval: spread, fees, carry band, liquidity, staleness.\\
+\code{implied.pricing.calibration} & Grouped, partially pooled logit recalibration.\\
+\code{implied.pricing.fedfunds} & FedWatch-style meeting distributions and convolution.\\
+\code{implied.pricing.options} & Black-76, implied vols, smile fitting, Breeden--Litzenberger.\\
+\code{implied.inference.structural} & Structural model, copula dependence, Monte Carlo, sensitivities.\\
+\code{implied.inference.engine} & Orchestration: plan + store $\to$ report.\\
+\code{implied.data.store} & SQLite store with enforced as-of reads.\\
+\code{implied.data.sources.*} & Polymarket and Kalshi clients and defensive parsers; JSON fixtures.\\
+\code{implied.nl.retrieval} & TF-IDF and optional embedding retrieval; rank fusion.\\
+\code{implied.nl.llm} & Provider-agnostic chat interface (OpenAI-compatible, Anthropic, scripted).\\
+\code{implied.nl.planner} & Prompt construction, JSON extraction, schema validation, repair.\\
+\code{implied.eval.*} & Metrics, price-path test, synthetic world generator, backtests.\\
+\code{implied.demos} & The worked examples of Section~\ref{sec:examples}, reproducible with \code{implied demo}.\\
+\code{implied.cli} & Command-line interface: \code{demo}, \code{bounds}, \code{ingest}, \code{search}, \code{ask}, \code{eval}.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{Key interfaces}
+\begin{lstlisting}[style=py]
+space  = WorldSpace(atoms=["W", "P"], constraints=["P -> W"])
+events = [PricedEvent("W", lo, hi, mid), PricedEvent("P", lo, hi, mid)]
+check_coherence(space, events)          # -> CoherenceResult(coherent, violation, adjustments)
+probability_bounds(space, events, "W & ~P")   # -> Bounds(lower, upper, identified)
+exact_decomposition(space, events, "W & ~P")  # -> Decomposition(intercept, weights) | None
+maxent_estimate(space, events, target, prior=None)
+structural_estimate(space, events, StructuralModel(...), n_samples=400, overrides={...})
+\end{lstlisting}
+The engine depends only on these functions plus a \code{MarketStore} and an \code{LLM} protocol
+with one method, \code{complete(system, user) -> str}. New venues implement a source adapter
+returning canonical \code{Market} and \code{PricePoint} records. New model providers implement
+\code{complete}.
+
+\subsection{Free and cheap infrastructure}
+Everything runs on a laptop. The heaviest step is the structural Monte Carlo: about ten seconds for
+a five-driver plan with copula dependence at 400 draws (a caching optimisation is on the roadmap).
+Market data endpoints used are public. Any OpenAI-compatible endpoint works for the planner,
+including local models served by Ollama and hosted free tiers; the provider is a configuration
+choice. Embeddings are optional and run locally.
+
+%==================================================================== 10
+\section{Phased implementation plan}\label{sec:phases}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}R{2.4cm} Y Y@{}}
+\toprule
+\textbf{Phase} & \textbf{Deliverables} & \textbf{Acceptance criterion}\\
+\midrule
+0. Core (this release) & Exact layer, pricing adjustments, structural MC, adapters, retrieval, planner, eval harness, CLI, tests & All unit tests pass; examples reproduce this document; synthetic harness shows oracle $>$ similarity $>$ random\\
+1. Live data (2--4 weeks) & Bulk ingestion of resolved Polymarket and Kalshi markets with daily prices; fitted recalibration & $\ge$20k resolved binaries stored; recalibration reported by domain and horizon\\
+2. Discovery study (4--6 weeks) & E1 on real data: LLM vs embeddings vs random, post-cutoff targets only & Paired-bootstrap CI on the error difference excludes zero, or a documented null result\\
+3. Full estimator (6--10 weeks) & E2 and E3 on real data; plan self-consistency; adversarial constraint checks; column generation & Brier versus nearest-market baseline with CIs; 90\% interval coverage within 80--95\%\\
+4. Learning & Re-ranker; templated families; planner optimisation & Out-of-sample improvement over Phase 3 on held-out months\\
+5. Product & Report UI with bounds, distribution, drivers, overrides; audit export; scheduled monitoring of saved questions & Analyst can reproduce any number from the audit file\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+%==================================================================== 11
+\section{Critical evaluation}\label{sec:critique}
+The following table challenges each load-bearing assumption of the original concept.
+
+\begin{longtable}{@{}R{3.3cm}R{5.7cm}R{5.6cm}@{}}
+\toprule
+\textbf{Assumption} & \textbf{Problem} & \textbf{What the design does}\\
+\midrule
+\endhead
+``Exact'' relationships exist and are common & Resolution texts, deadlines and edge cases rarely match. Example 1 shows a textbook decomposition is only an upper bound on the question asked. & Treat exactness as a claim to verify; constraints need resolution-text justification and adversarial checking; default to bounds.\\
+Related markets determine the answer & Markets give marginals. Targets usually depend on conditionals and joint structure that no market prices. Bounds are often trivial. & Report bounds; make the structural model explicit; report the variance share from parameters.\\
+Prices are probabilities & Risk premia ($\Q$ vs $\Prob$), carry, spreads, favourite--longshot bias, and domain- and horizon-dependent miscalibration \cite{burgi2025,le2026}. & Interval construction (Section~\ref{sec:prices}); fitted recalibration; $\Q$ flags.\\
+Inputs can be combined additively & Correlated drivers double count (strait closure and refinery strike are the same scenario). & Joint via maximum entropy plus copula dependence; I-projection.\\
+An LLM can pick weights & LLM probability judgements are inconsistent across rephrasings and overconfident; failures are silent. & Weights carry standard deviations; self-consistency sampling; consistency metrics; learn weights where labels exist.\\
+Train on outcomes of user questions & Bespoke questions rarely resolve; samples are tiny and non-stationary. & Train on resolved markets as proxy targets; templated families; E1 uses price paths.\\
+Backtests show skill & LLMs know the past; market titles get edited; survivorship. & As-of store; post-cutoff evaluation; frozen corpora.\\
+Market coverage is broad & Markets exist where interest is high and resolution is easy, so coverage is biased towards elections, sports and macro. & Coverage report per question; refuse when drivers are absent.\\
+Thin markets are informative & Small markets can be moved cheaply, including deliberately. & Liquidity-weighted intervals; coherence weights; cross-venue checks.\\
+One number helps policymakers & Single numbers anchor and invite misplaced precision; definitions dominate long-horizon geopolitics. & Lead with the definition, bounds and drivers; overrides; distribution, not point.\\
+\bottomrule
+\end{longtable}
+
+\subsection{Is this differentiated?}
+Arbitrage detection across logically related prediction markets, including LLM-assisted
+dependency detection, is already documented: one study estimates about \$40 million of realised
+arbitrage profit on Polymarket over its measurement period \cite{saguillo2025}. Competing on
+arbitrage is crowded and latency-bound. The defensible contribution here is different:
+\begin{enumerate}
+\item answering \emph{unpriced} questions with explicit identification bounds;
+\item an honest uncertainty decomposition (market versus model);
+\item a rigorous, leakage-free test of whether LLM-driven discovery adds information.
+\end{enumerate}
+The third is publishable on its own and is the most persuasive single result for a quantitative
+audience.
+
+\subsection{What would change the plan}
+If E1 shows LLM selection is no better than embeddings, drop the LLM from discovery and keep it
+for operationalisation and plan drafting. If E2 shows no edge over the nearest market, the
+product becomes a transparency and scenario tool (still valuable to policy users) rather than a
+forecaster.
+
+%==================================================================== 12
+\section{Related work and what to borrow}\label{sec:related}
+\begin{longtable}{@{}R{4.4cm}R{10.2cm}@{}}
+\toprule
+\textbf{Work} & \textbf{Relevance and what we borrow}\\
+\midrule
+\endhead
+Boole; Hailperin \cite{hailperin1965}; Nilsson \cite{nilsson1986} & Probability bounds for logical combinations as linear programs. This is the exact layer.\\
+de Finetti; Dutch-book coherence & Coherence $\Leftrightarrow$ no arbitrage; our coherence LP and repair.\\
+Hanson \cite{hanson2003}; Chen et al.\ \cite{chen2008} & Combinatorial prediction markets and their computational hardness. Why we restrict atoms and plan column generation.\\
+Dudík, Lahaie, Pennock \cite{dudik2012}; Kroer et al.\ \cite{kroer2016} & Constraint generation and exponential-family pricing for combinatorial market makers; arbitrage-free pricing via integer programming. Our I-projection and scaling route.\\
+Saguillo et al.\ \cite{saguillo2025} & Empirical arbitrage on Polymarket; LLMs to detect dependent markets, mostly pairs with false positives on weak dependencies. Motivates verification and multi-market plans.\\
+Paleka et al.\ \cite{paleka2025} & Arbitrage-based consistency metrics for LLM forecasters that correlate with later Brier scores. Our E4.\\
+Halawi et al.\ \cite{halawi2024}; Karger et al.\ \cite{karger2025} & Retrieval-augmented LLM forecasting near crowd level; post-cutoff evaluation and dynamic benchmarks. Our leakage protocol.\\
+Wolfers \& Zitzewitz \cite{wolfers2004,wolfers2006}; Manski \cite{manski2006} & When prices equal mean beliefs. Interpretation of prices as probabilities.\\
+Page \& Clemen \cite{page2013}; Bürgi, Deng \& Whelan \cite{burgi2025}; Le \cite{le2026} & Horizon effects, favourite--longshot bias on Kalshi, domain $\times$ horizon calibration. Our recalibration groups.\\
+Breeden \& Litzenberger \cite{breeden1978}; Ross \cite{ross2015}; Borovička et al.\ \cite{borovicka2016} & Risk-neutral densities and the limits of recovering real-world probabilities. Our options layer and $\Q$ flags.\\
+CME FedWatch \cite{cme-fedwatch} & Policy-move probabilities from futures. Our rates layer (validated against CME's example).\\
+Jaynes \cite{jaynes1957} & Maximum entropy as least-committal inference.\\
+Satopää et al.\ \cite{satopaa2014}; Baron et al.\ \cite{baron2014} & Logit pooling and extremising for aggregating forecasts. Cross-venue pooling.\\
+LLM Bayesian-network elicitation \cite{bn-structure2024,bn-params2025} & LLMs proposing structure and conditional probabilities. Our structural plans; evidence on reliability.\\
+Gneiting \& Raftery \cite{gneiting2007} & Proper scoring rules for evaluation.\\
+\bottomrule
+\end{longtable}
+
+%==================================================================== 13
+\section{Audiences: what each needs to see}
+\textbf{Quantitative trading firms} will look for: correct handling of risk-neutral versus
+real-world measures, carry and spreads; a clean, leakage-free out-of-sample result with
+confidence intervals; and code quality. A demonstration that the engine's estimate predicts
+\emph{subsequent price moves} in the target market (E2's P\&L variant) speaks their language
+most directly.
+
+\textbf{Think tanks and policy practitioners} will look for: explicit definitions; transparency
+about what is market-derived versus assumed; drivers they can argue with and override; and
+humility on long horizons. A one-page report per question (definition, bounds, distribution,
+top drivers, what would change the answer) matters more than the number.
+
+%==================================================================== 14
+\section{Implementation status}\label{sec:status}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}Y l@{}}
+\toprule
+\textbf{Component} & \textbf{Status}\\
+\midrule
+Constraint language, world spaces, coherence LP, bounds LP, exact decomposition & \impl\\
+Coherent projection, maximum entropy, I-projection with prior & \impl\\
+Quote to interval (spread, fees, carry band, liquidity, staleness) & \impl\\
+Logit recalibration with grouped partial pooling & \impl\\
+FedWatch meeting distributions (validated against CME's example) & \impl\\
+Black-76, implied vol, smile fit, Breeden--Litzenberger CDF and density & \impl\\
+Structural Monte Carlo, copula dependence, variance split, sensitivities, overrides & \impl\\
+SQLite store with as-of reads; Polymarket and Kalshi adapters and parsers & \STATUSDATA\\
+Retrieval (TF-IDF; optional embeddings; rank fusion) & \STATUSNL\\
+LLM providers (OpenAI-compatible, Anthropic, scripted) and planner with validation and repair & \STATUSNL\\
+Engine orchestration and JSON audit report; CLI & \STATUSENGINE\\
+Metrics, price-path test (E1), synthetic world generator and harness (E5) & \STATUSEVAL\\
+Outcome backtest (E2), interval coverage (E3) & \STATUSEVALB\\
+Adversarial constraint checks, consistency metrics (E4), column generation, re-ranker, learned driver weights, UI & \prop\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\SYNTHRESULTS
+
+%==================================================================== Appendices
+\appendix
+\section{Plan JSON schema}\label{app:schema}
+\begin{lstlisting}[style=json]
+{
+  "question": "original text",
+  "operationalised": {
+    "statement": "resolvable restatement",
+    "resolution_source": "who decides / which data",
+    "deadline": "YYYY-MM-DD",
+    "kind": "probability" | "expectation",
+    "refuse": false, "refusal_reason": null
+  },
+  "atoms": [
+    {"symbol": "W", "market_id": "polymarket:12345" | null,
+     "meaning": "Coalition forms government after the 2026 election",
+     "measure": "P" | "Q"}
+  ],
+  "constraints": [
+    {"formula": "P -> W", "justification": "premier requires forming government"}
+  ],
+  "target_formula": "W & ~P" | null,
+  "structural": null | {
+    "target": "T", "baseline": -1.1, "baseline_sd": 0.7,
+    "drivers": [{"symbol": "S", "effect": 1.6, "effect_sd": 0.6, "rationale": "..."}],
+    "interactions": [{"a": "I", "b": "B", "effect": 0.0, "effect_sd": 0.5}],
+    "dependence": [{"a": "I", "b": "B", "rho": 0.6}]
+  },
+  "caveats": ["resolution of P counts acting premiers", "..."]
+}
+\end{lstlisting}
+Validation rules: symbols are unique identifiers; every formula's atoms are declared; latent atoms
+(\code{market\_id = null}) may not appear in priced events; exactly one of \code{target\_formula} or
+\code{structural} is non-null unless the plan refuses; effect standard deviations are positive.
+
+\section{Glossary}
+\begin{description}[leftmargin=1.2em,font=\sffamily\small\bfseries]
+\item[Atom] a binary proposition; a market's YES outcome or a latent variable.
+\item[Feasible world] a truth assignment consistent with hard logical constraints.
+\item[Coherent] admitting at least one probability distribution matching all price intervals; equivalently, no Dutch book.
+\item[Identified] uniquely determined by prices and logic; partially identified: confined to $[L,U]$.
+\item[I-projection] the distribution closest in KL divergence to a prior that satisfies given expectations.
+\item[$\Q$ / $\Prob$] risk-neutral (pricing) versus real-world probability measures.
+\item[Carry band] range of true probabilities consistent with a quote once capital costs are included.
+\end{description}
+
+%-------------------------------------------------------------------- References
+\begin{thebibliography}{99}
+\small
+\bibitem{baron2014} J.~Baron, B.~A.~Mellers, P.~E.~Tetlock, E.~Stone, L.~H.~Ungar. Two reasons to make aggregated probability forecasts more extreme. \emph{Decision Analysis} 11(2), 2014.
+\bibitem{borovicka2016} J.~Borovička, L.~P.~Hansen, J.~A.~Scheinkman. Misspecified recovery. \emph{Journal of Finance} 71(6), 2016. (NBER WP 20209.)
+\bibitem{breeden1978} D.~T.~Breeden, R.~H.~Litzenberger. Prices of state-contingent claims implicit in option prices. \emph{Journal of Business} 51(4), 1978.
+\bibitem{burgi2025} C.~Bürgi, W.~Deng, K.~Whelan. Makers and takers: the economics of the Kalshi prediction market. CEPR Discussion Paper DP20631, 2025; CESifo Working Paper 12122.
+\bibitem{chen2008} Y.~Chen, L.~Fortnow, N.~Lambert, D.~M.~Pennock, J.~Wortman. Complexity of combinatorial market makers. \emph{Proc.\ ACM EC}, 2008.
+\bibitem{cme-fedwatch} CME Group. Understanding the CME Group FedWatch tool methodology, 2023. \url{https://www.cmegroup.com/articles/2023/understanding-the-cme-group-fedwatch-tool-methodology.html}
+\bibitem{dudik2012} M.~Dudík, S.~Lahaie, D.~M.~Pennock. A tractable combinatorial market maker using constraint generation. \emph{Proc.\ ACM EC}, 2012. doi:10.1145/2229012.2229047.
+\bibitem{gneiting2007} T.~Gneiting, A.~E.~Raftery. Strictly proper scoring rules, prediction, and estimation. \emph{JASA} 102(477), 2007.
+\bibitem{hailperin1965} T.~Hailperin. Best possible inequalities for the probability of a logical function of events. \emph{American Mathematical Monthly} 72(4), 1965.
+\bibitem{halawi2024} D.~Halawi, F.~Zhang, C.~Yueh-Han, J.~Steinhardt. Approaching human-level forecasting with language models. \emph{NeurIPS}, 2024. arXiv:2402.18563.
+\bibitem{hanson2003} R.~Hanson. Combinatorial information market design. \emph{Information Systems Frontiers} 5(1), 2003.
+\bibitem{jaynes1957} E.~T.~Jaynes. Information theory and statistical mechanics. \emph{Physical Review} 106(4), 1957.
+\bibitem{kalshi-docs} Kalshi. API documentation: Get Markets, Get Market Candlesticks, historical data, accessed October 2026. \url{https://docs.kalshi.com}
+\bibitem{karger2025} E.~Karger et al. ForecastBench: a dynamic benchmark of AI forecasting capabilities. \emph{ICLR}, 2025. arXiv:2409.19839.
+\bibitem{kroer2016} C.~Kroer, M.~Dudík, S.~Lahaie, S.~Balakrishnan. Arbitrage-free combinatorial market making via integer programming. \emph{Proc.\ ACM EC}, 2016. arXiv:1606.02825.
+\bibitem{le2026} N.~A.~Le. Decomposing crowd wisdom: domain-specific calibration dynamics in prediction markets. arXiv:2602.19520, 2026.
+\bibitem{manski2006} C.~F.~Manski. Interpreting the predictions of prediction markets. \emph{Economics Letters} 91(3), 2006. (NBER WP 10359.)
+\bibitem{nilsson1986} N.~J.~Nilsson. Probabilistic logic. \emph{Artificial Intelligence} 28(1), 1986.
+\bibitem{page2013} L.~Page, R.~T.~Clemen. Do prediction markets produce well-calibrated probability forecasts? \emph{Economic Journal} 123(568), 2013.
+\bibitem{paleka2025} D.~Paleka, A.~P.~Sudhir, A.~Alvarez, V.~Bhat, A.~Shen, E.~Wang, F.~Tramèr. Consistency checks for language model forecasters. \emph{ICLR}, 2025. arXiv:2412.18544.
+\bibitem{pm-docs} Polymarket. Developer documentation: Gamma markets API, market details, prices-history, accessed October 2026. \url{https://docs.polymarket.com}
+\bibitem{ross2015} S.~Ross. The recovery theorem. \emph{Journal of Finance} 70(2), 2015.
+\bibitem{saguillo2025} O.~Saguillo, V.~Ghafouri, L.~Kiffer, G.~Suarez-Tangil. Unravelling the probabilistic forest: arbitrage in prediction markets. \emph{AFT 2025}, LIPIcs 354. arXiv:2508.03474.
+\bibitem{satopaa2014} V.~A.~Satopää, J.~Baron, D.~P.~Foster, B.~A.~Mellers, P.~E.~Tetlock, L.~H.~Ungar. Combining multiple probability predictions using a simple logit model. \emph{International Journal of Forecasting} 30(2), 2014.
+\bibitem{wolfers2004} J.~Wolfers, E.~Zitzewitz. Prediction markets. \emph{Journal of Economic Perspectives} 18(2), 2004.
+\bibitem{wolfers2006} J.~Wolfers, E.~Zitzewitz. Interpreting prediction market prices as probabilities. NBER Working Paper 12200, 2006.
+\bibitem{bn-structure2024} Scalability of Bayesian network structure elicitation with large language models: a novel methodology and comparative analysis. arXiv:2407.09311, 2024.
+\bibitem{bn-params2025} Extracting probabilistic knowledge from large language models for Bayesian network parameterization. arXiv:2505.15918, 2025.
+\end{thebibliography}
+
+\end{document}

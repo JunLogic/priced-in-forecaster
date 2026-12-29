@@ -1,0 +1,1939 @@
+{
+ "label": "POST-HOC, DESCRIPTIVE, not a gate; val and dev are design sets (D-37)",
+ "buckets": {
+  "x": "invalid",
+  "a": "different family",
+  "b": "same family, different input set",
+  "c": "same family + inputs, different options",
+  "d": "only numeric parameters / weights differ",
+  "e": "identical"
+ },
+ "within_event_strata": [
+  "ladder",
+  "siblings"
+ ],
+ "bootstrap": {
+  "draws": 2000,
+  "seed": 0,
+  "cluster": "event"
+ },
+ "missing": {
+  "grpo/val": "GRPO (dd7ae0c2\u2026e9b0) was only scored on dev (G2); no val records exist"
+ },
+ "arms": {
+  "sft/val": {
+   "n": 400,
+   "overall": {
+    "n": 400,
+    "events": 118,
+    "net_sum_d": -62.16778394331595,
+    "mean_d": {
+     "mean": -0.1554194598582899,
+     "lo": -0.2545268067291513,
+     "hi": -0.06797279737215946,
+     "n": 400,
+     "clusters": 118
+    },
+    "gains": {
+     "n": 58,
+     "sum": 11.449083357160704,
+     "mean": 0.19739798891656388
+    },
+    "losses": {
+     "n": 112,
+     "sum": -73.61686730047666,
+     "mean": -0.6572934580399702
+    },
+    "ties": 230
+   },
+   "buckets": {
+    "x": {
+     "n": 11,
+     "events": 6,
+     "net_sum_d": -5.952337293331149,
+     "mean_d": {
+      "mean": -0.5411215721210135,
+      "lo": -1.4250952928180523,
+      "hi": 0.04998484898280859,
+      "n": 11,
+      "clusters": 6
+     },
+     "gains": {
+      "n": 2,
+      "sum": 0.5173548755011986,
+      "mean": 0.2586774377505993
+     },
+     "losses": {
+      "n": 8,
+      "sum": -6.469692168832347,
+      "mean": -0.8087115211040434
+     },
+     "ties": 1,
+     "by_stratum": {
+      "ladder": {
+       "n": 4,
+       "events": 3,
+       "net_sum_d": -0.635162795511725,
+       "mean_d": {
+        "mean": -0.15879069887793126,
+        "lo": -0.5210563901908173,
+        "hi": -0.031992706647836544,
+        "n": 4,
+        "clusters": 3
+       },
+       "gains": {
+        "n": 1,
+        "sum": 0.004485606894733721,
+        "mean": 0.004485606894733721
+       },
+       "losses": {
+        "n": 3,
+        "sum": -0.6396484024064588,
+        "mean": -0.21321613413548626
+       },
+       "ties": 0
+      },
+      "siblings": {
+       "n": 7,
+       "events": 4,
+       "net_sum_d": -5.317174497819424,
+       "mean_d": {
+        "mean": -0.7595963568313463,
+        "lo": -2.0348366758394336,
+        "hi": 0.25643463430323243,
+        "n": 7,
+        "clusters": 4
+       },
+       "gains": {
+        "n": 1,
+        "sum": 0.5128692686064649,
+        "mean": 0.5128692686064649
+       },
+       "losses": {
+        "n": 5,
+        "sum": -5.830043766425888,
+        "mean": -1.1660087532851775
+       },
+       "ties": 1
+      }
+     },
+     "by_stratum_and_input_events": {
+      "ladder|within": {
+       "n": 4,
+       "sum_d": -0.635162795511725
+      },
+      "siblings|within": {
+       "n": 7,
+       "sum_d": -5.3171744978194235
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:678686:2026-09-23:h7",
+       "stratum": "siblings",
+       "d": -2.5148165243410423,
+       "pair": "invalid <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:678686:2026-09-09:h7",
+       "stratum": "siblings",
+       "d": -2.4040921421531247,
+       "pair": "invalid <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:1073792:2026-09-21:h7",
+       "stratum": "siblings",
+       "d": -0.822523386929948,
+       "pair": "invalid <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:4052418:2026-09-20:h7",
+       "stratum": "ladder",
+       "d": -0.5210563901908173,
+       "pair": "invalid <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:1339769:2026-09-10:h7",
+       "stratum": "ladder",
+       "d": -0.06847102019040681,
+       "pair": "invalid <- ladder"
+      }
+     ]
+    },
+    "a": {
+     "n": 54,
+     "events": 27,
+     "net_sum_d": -14.831757502618826,
+     "mean_d": {
+      "mean": -0.2746621759744227,
+      "lo": -0.6822109006135162,
+      "hi": 0.030101165538843063,
+      "n": 54,
+      "clusters": 27
+     },
+     "gains": {
+      "n": 25,
+      "sum": 7.443031423377314,
+      "mean": 0.29772125693509255
+     },
+     "losses": {
+      "n": 27,
+      "sum": -22.274788925996138,
+      "mean": -0.8249921824443014
+     },
+     "ties": 2,
+     "by_stratum": {
+      "ladder": {
+       "n": 19,
+       "events": 11,
+       "net_sum_d": -10.866244456394098,
+       "mean_d": {
+        "mean": -0.5719076029681104,
+        "lo": -1.754914854599449,
+        "hi": -0.05775604327404144,
+        "n": 19,
+        "clusters": 11
+       },
+       "gains": {
+        "n": 4,
+        "sum": 0.3404602436288511,
+        "mean": 0.08511506090721277
+       },
+       "losses": {
+        "n": 15,
+        "sum": -11.206704700022945,
+        "mean": -0.7471136466681964
+       },
+       "ties": 0
+      },
+      "siblings": {
+       "n": 35,
+       "events": 18,
+       "net_sum_d": -3.9655130462247286,
+       "mean_d": {
+        "mean": -0.11330037274927796,
+        "lo": -0.5932909136536455,
+        "hi": 0.1665371252673121,
+        "n": 35,
+        "clusters": 18
+       },
+       "gains": {
+        "n": 21,
+        "sum": 7.1025711797484625,
+        "mean": 0.3382176752261173
+       },
+       "losses": {
+        "n": 12,
+        "sum": -11.068084225973191,
+        "mean": -0.9223403521644326
+       },
+       "ties": 2
+      }
+     },
+     "by_stratum_and_input_events": {
+      "ladder|within": {
+       "n": 19,
+       "sum_d": -10.866244456394096
+      },
+      "siblings|within": {
+       "n": 31,
+       "sum_d": -2.024416870461506
+      },
+      "siblings|cross": {
+       "n": 4,
+       "sum_d": -1.9410961757632226
+      }
+     },
+     "family_pairs_model_from_heuristic": {
+      "partition <- ladder": {
+       "n": 14,
+       "sum_d": -10.740735491624932
+      },
+      "copy <- partition": {
+       "n": 20,
+       "sum_d": -4.37549110772137
+      },
+      "partition <- copy": {
+       "n": 5,
+       "sum_d": -0.5319021993143819
+      },
+      "copy <- ladder": {
+       "n": 5,
+       "sum_d": -0.12550896476916393
+      },
+      "ladder <- partition": {
+       "n": 3,
+       "sum_d": 0.23603768802359681
+      },
+      "ladder <- copy": {
+       "n": 7,
+       "sum_d": 0.7058425727874269
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:1298657:2026-09-22:h7",
+       "stratum": "ladder",
+       "d": -5.572321536120677,
+       "pair": "partition <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:1370033:2026-09-11:h7",
+       "stratum": "ladder",
+       "d": -3.399303300809555,
+       "pair": "partition <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:676792:2026-09-20:h7",
+       "stratum": "siblings",
+       "d": -3.2520334609211528,
+       "pair": "copy <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:1105744:2026-09-16:h7",
+       "stratum": "siblings",
+       "d": -3.1803541984991828,
+       "pair": "copy <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:562802:2026-09-20:h7",
+       "stratum": "siblings",
+       "d": -1.8214338628997324,
+       "pair": "copy <- partition"
+      }
+     ]
+    },
+    "b": {
+     "n": 135,
+     "events": 36,
+     "net_sum_d": -40.97841330616295,
+     "mean_d": {
+      "mean": -0.3035438022678737,
+      "lo": -0.5832720121047813,
+      "hi": -0.0963254921451491,
+      "n": 135,
+      "clusters": 36
+     },
+     "gains": {
+      "n": 27,
+      "sum": 3.445893371578825,
+      "mean": 0.12762568042884537
+     },
+     "losses": {
+      "n": 75,
+      "sum": -44.42430667774178,
+      "mean": -0.5923240890365571
+     },
+     "ties": 33,
+     "by_stratum": {
+      "ladder": {
+       "n": 88,
+       "events": 24,
+       "net_sum_d": -8.241316814042614,
+       "mean_d": {
+        "mean": -0.09365132743230244,
+        "lo": -0.1813870620194063,
+        "hi": -0.022804084413460123,
+        "n": 88,
+        "clusters": 24
+       },
+       "gains": {
+        "n": 15,
+        "sum": 0.564961764772076,
+        "mean": 0.037664117651471735
+       },
+       "losses": {
+        "n": 40,
+        "sum": -8.80627857881469,
+        "mean": -0.22015696447036723
+       },
+       "ties": 33
+      },
+      "siblings": {
+       "n": 47,
+       "events": 12,
+       "net_sum_d": -32.73709649212035,
+       "mean_d": {
+        "mean": -0.6965339679174543,
+        "lo": -1.981129709966887,
+        "hi": -0.14321960183864715,
+        "n": 47,
+        "clusters": 12
+       },
+       "gains": {
+        "n": 12,
+        "sum": 2.880931606806749,
+        "mean": 0.24007763390056244
+       },
+       "losses": {
+        "n": 35,
+        "sum": -35.61802809892709,
+        "mean": -1.0176579456836312
+       },
+       "ties": 0
+      }
+     },
+     "by_stratum_and_input_events": {
+      "ladder|within": {
+       "n": 87,
+       "sum_d": -8.241316814042614
+      },
+      "ladder|cross": {
+       "n": 1,
+       "sum_d": 0.0
+      },
+      "siblings|within": {
+       "n": 39,
+       "sum_d": -0.34229657083511406
+      },
+      "siblings|cross": {
+       "n": 8,
+       "sum_d": -32.39479992128523
+      }
+     },
+     "input_set_relation": {
+      "ladder: partial overlap": {
+       "n": 25,
+       "sum_d": -0.5082724287070886,
+       "losses": 10,
+       "gains": 5
+      },
+      "ladder: subset of heuristic": {
+       "n": 18,
+       "sum_d": -0.5797648883945298,
+       "losses": 6,
+       "gains": 0
+      },
+      "ladder: superset of heuristic": {
+       "n": 45,
+       "sum_d": -7.153279496940996,
+       "losses": 24,
+       "gains": 10
+      },
+      "siblings: disjoint": {
+       "n": 38,
+       "sum_d": -2.127657610420488,
+       "losses": 27,
+       "gains": 11
+      },
+      "siblings: partial overlap": {
+       "n": 3,
+       "sum_d": -13.341570591947942,
+       "losses": 3,
+       "gains": 0
+      },
+      "siblings: subset of heuristic": {
+       "n": 3,
+       "sum_d": -0.0010344292513493909,
+       "losses": 2,
+       "gains": 1
+      },
+      "siblings: superset of heuristic": {
+       "n": 3,
+       "sum_d": -17.26683386050056,
+       "losses": 3,
+       "gains": 0
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:2110753:2026-09-11:h7",
+       "stratum": "siblings",
+       "d": -6.686101091284812,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:1130012:2026-09-10:h7",
+       "stratum": "siblings",
+       "d": -6.395374189977108,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:630805:2026-09-21:h7",
+       "stratum": "siblings",
+       "d": -5.881077628883274,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:4037599:2026-09-17:h7",
+       "stratum": "siblings",
+       "d": -5.773349067389823,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:4037599:2026-09-15:h7",
+       "stratum": "siblings",
+       "d": -5.612407164227465,
+       "pair": "partition <- partition"
+      }
+     ]
+    },
+    "c": {
+     "n": 6,
+     "events": 6,
+     "net_sum_d": -0.4052758412030265,
+     "mean_d": {
+      "mean": -0.06754597353383775,
+      "lo": -0.15856564701249778,
+      "hi": 0.012041344861970449,
+      "n": 6,
+      "clusters": 6
+     },
+     "gains": {
+      "n": 4,
+      "sum": 0.042803686703368704,
+      "mean": 0.010700921675842176
+     },
+     "losses": {
+      "n": 2,
+      "sum": -0.44807952790639527,
+      "mean": -0.22403976395319763
+     },
+     "ties": 0,
+     "by_stratum": {
+      "ladder": {
+       "n": 0
+      },
+      "siblings": {
+       "n": 6,
+       "events": 6,
+       "net_sum_d": -0.4052758412030265,
+       "mean_d": {
+        "mean": -0.06754597353383775,
+        "lo": -0.15856564701249778,
+        "hi": 0.012041344861970449,
+        "n": 6,
+        "clusters": 6
+       },
+       "gains": {
+        "n": 4,
+        "sum": 0.042803686703368704,
+        "mean": 0.010700921675842176
+       },
+       "losses": {
+        "n": 2,
+        "sum": -0.44807952790639527,
+        "mean": -0.22403976395319763
+       },
+       "ties": 0
+      }
+     },
+     "by_stratum_and_input_events": {
+      "siblings|within": {
+       "n": 6,
+       "sum_d": -0.4052758412030265
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:561231:2026-09-08:h7",
+       "stratum": "siblings",
+       "d": -0.257591797648619,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:601826:2026-09-20:h7",
+       "stratum": "siblings",
+       "d": -0.19048773025777624,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:2646919:2026-09-09:h7",
+       "stratum": "siblings",
+       "d": 0.005400615456533645,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:2750317:2026-09-09:h7",
+       "stratum": "siblings",
+       "d": 0.006468625672112779,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:1469734:2026-09-08:h7",
+       "stratum": "siblings",
+       "d": 0.01161139201866522,
+       "pair": "partition <- partition"
+      }
+     ]
+    },
+    "d": {
+     "n": 0,
+     "by_stratum": {
+      "ladder": {
+       "n": 0
+      },
+      "siblings": {
+       "n": 0
+      }
+     },
+     "by_stratum_and_input_events": {}
+    },
+    "e": {
+     "n": 194,
+     "events": 83,
+     "net_sum_d": 0.0,
+     "mean_d": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 194,
+      "clusters": 83
+     },
+     "gains": {
+      "n": 0,
+      "sum": 0.0,
+      "mean": null
+     },
+     "losses": {
+      "n": 0,
+      "sum": 0.0,
+      "mean": null
+     },
+     "ties": 194,
+     "by_stratum": {
+      "ladder": {
+       "n": 89,
+       "events": 38,
+       "net_sum_d": 0.0,
+       "mean_d": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 89,
+        "clusters": 38
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "ties": 89
+      },
+      "siblings": {
+       "n": 105,
+       "events": 45,
+       "net_sum_d": 0.0,
+       "mean_d": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 105,
+        "clusters": 45
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "ties": 105
+      }
+     },
+     "by_stratum_and_input_events": {
+      "ladder|within": {
+       "n": 89,
+       "sum_d": 0.0
+      },
+      "siblings|within": {
+       "n": 105,
+       "sum_d": 0.0
+      }
+     },
+     "order_only": 1,
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:682706:2026-09-19:h7",
+       "stratum": "siblings",
+       "d": 0.0,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:560317:2026-09-22:h7",
+       "stratum": "ladder",
+       "d": 0.0,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:4761461:2026-09-23:h7",
+       "stratum": "ladder",
+       "d": 0.0,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:2412368:2026-09-18:h7",
+       "stratum": "siblings",
+       "d": 0.0,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:692325:2026-09-16:h7",
+       "stratum": "siblings",
+       "d": 0.0,
+       "pair": "copy <- copy"
+      }
+     ]
+    }
+   }
+  },
+  "sft/dev": {
+   "n": 400,
+   "overall": {
+    "n": 400,
+    "events": 132,
+    "net_sum_d": -12.181513969857658,
+    "mean_d": {
+     "mean": -0.030453784924644144,
+     "lo": -0.08037686891497794,
+     "hi": 0.011804214277014427,
+     "n": 400,
+     "clusters": 132
+    },
+    "gains": {
+     "n": 69,
+     "sum": 14.142427956438786,
+     "mean": 0.2049627240063592
+    },
+    "losses": {
+     "n": 90,
+     "sum": -26.323941926296445,
+     "mean": -0.29248824362551606
+    },
+    "ties": 241
+   },
+   "buckets": {
+    "x": {
+     "n": 4,
+     "events": 2,
+     "net_sum_d": -0.504325409655501,
+     "mean_d": {
+      "mean": -0.12608135241387525,
+      "lo": -0.25150255595255067,
+      "hi": -0.0006601488751998355,
+      "n": 4,
+      "clusters": 2
+     },
+     "gains": {
+      "n": 0,
+      "sum": 0.0,
+      "mean": null
+     },
+     "losses": {
+      "n": 3,
+      "sum": -0.504325409655501,
+      "mean": -0.168108469885167
+     },
+     "ties": 1,
+     "by_stratum": {
+      "ladder": {
+       "n": 3,
+       "events": 2,
+       "net_sum_d": -0.504325409655501,
+       "mean_d": {
+        "mean": -0.168108469885167,
+        "lo": -0.25150255595255067,
+        "hi": -0.001320297750399671,
+        "n": 3,
+        "clusters": 2
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 3,
+        "sum": -0.504325409655501,
+        "mean": -0.168108469885167
+       },
+       "ties": 0
+      },
+      "siblings": {
+       "n": 1,
+       "events": 1,
+       "net_sum_d": 0.0,
+       "mean_d": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 1,
+        "clusters": 1
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "ties": 1
+      }
+     },
+     "by_stratum_and_input_events": {
+      "ladder|within": {
+       "n": 3,
+       "sum_d": -0.5043254096555011
+      },
+      "siblings|within": {
+       "n": 1,
+       "sum_d": 0.0
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:701495:2026-10-10:h7",
+       "stratum": "ladder",
+       "d": -0.2880517547256186,
+       "pair": "invalid <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:701495:2026-10-21:h7",
+       "stratum": "ladder",
+       "d": -0.21495335717948277,
+       "pair": "invalid <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:1068308:2026-10-16:h7",
+       "stratum": "ladder",
+       "d": -0.001320297750399671,
+       "pair": "invalid <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:2491284:2026-10-10:h7",
+       "stratum": "siblings",
+       "d": 0.0,
+       "pair": "invalid <- copy"
+      }
+     ]
+    },
+    "a": {
+     "n": 44,
+     "events": 19,
+     "net_sum_d": -1.2914522274557054,
+     "mean_d": {
+      "mean": -0.02935118698762967,
+      "lo": -0.4725798772295396,
+      "hi": 0.27915190302894743,
+      "n": 44,
+      "clusters": 19
+     },
+     "gains": {
+      "n": 28,
+      "sum": 10.484964250530794,
+      "mean": 0.3744630089475284
+     },
+     "losses": {
+      "n": 16,
+      "sum": -11.776416477986501,
+      "mean": -0.7360260298741563
+     },
+     "ties": 0,
+     "by_stratum": {
+      "ladder": {
+       "n": 4,
+       "events": 2,
+       "net_sum_d": -0.5066227966159614,
+       "mean_d": {
+        "mean": -0.12665569915399036,
+        "lo": -0.4724844159539457,
+        "hi": -0.011379460220671914,
+        "n": 4,
+        "clusters": 2
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 4,
+        "sum": -0.5066227966159614,
+        "mean": -0.12665569915399036
+       },
+       "ties": 0
+      },
+      "siblings": {
+       "n": 40,
+       "events": 17,
+       "net_sum_d": -0.7848294308397437,
+       "mean_d": {
+        "mean": -0.019620735770993592,
+        "lo": -0.46671073142752517,
+        "hi": 0.31545473008467856,
+        "n": 40,
+        "clusters": 17
+       },
+       "gains": {
+        "n": 28,
+        "sum": 10.484964250530794,
+        "mean": 0.3744630089475284
+       },
+       "losses": {
+        "n": 12,
+        "sum": -11.26979368137054,
+        "mean": -0.9391494734475451
+       },
+       "ties": 0
+      }
+     },
+     "by_stratum_and_input_events": {
+      "ladder|within": {
+       "n": 4,
+       "sum_d": -0.5066227966159614
+      },
+      "siblings|within": {
+       "n": 37,
+       "sum_d": -2.355028310269112
+      },
+      "siblings|cross": {
+       "n": 3,
+       "sum_d": 1.570198879429368
+      }
+     },
+     "family_pairs_model_from_heuristic": {
+      "partition <- copy": {
+       "n": 6,
+       "sum_d": -6.612285407209209
+      },
+      "partition <- ladder": {
+       "n": 4,
+       "sum_d": -0.5066227966159614
+      },
+      "ladder <- copy": {
+       "n": 2,
+       "sum_d": 1.031880529480167
+      },
+      "copy <- partition": {
+       "n": 25,
+       "sum_d": 1.7786409470637603
+      },
+      "ladder <- partition": {
+       "n": 7,
+       "sum_d": 3.016934499825538
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:666608:2026-10-08:h7",
+       "stratum": "siblings",
+       "d": -4.614835528193272,
+       "pair": "partition <- copy"
+      },
+      {
+       "task_id": "masked:polymarket:561974:2026-10-19:h7",
+       "stratum": "siblings",
+       "d": -2.6677776188166664,
+       "pair": "copy <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:5177555:2026-10-15:h7",
+       "stratum": "siblings",
+       "d": -1.5825551706676309,
+       "pair": "copy <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:666611:2026-10-11:h7",
+       "stratum": "siblings",
+       "d": -0.8581809880893819,
+       "pair": "partition <- copy"
+      },
+      {
+       "task_id": "masked:polymarket:692259:2026-10-10:h7",
+       "stratum": "siblings",
+       "d": -0.846558836357415,
+       "pair": "partition <- copy"
+      }
+     ]
+    },
+    "b": {
+     "n": 127,
+     "events": 40,
+     "net_sum_d": -8.84656339331343,
+     "mean_d": {
+      "mean": -0.0696579794749089,
+      "lo": -0.14358031963387313,
+      "hi": -0.01422565554647841,
+      "n": 127,
+      "clusters": 40
+     },
+     "gains": {
+      "n": 39,
+      "sum": 3.274129473274875,
+      "mean": 0.08395203777627885
+     },
+     "losses": {
+      "n": 68,
+      "sum": -12.120692866588307,
+      "mean": -0.178245483332181
+     },
+     "ties": 20,
+     "by_stratum": {
+      "ladder": {
+       "n": 91,
+       "events": 30,
+       "net_sum_d": -7.056264652883222,
+       "mean_d": {
+        "mean": -0.07754136981190353,
+        "lo": -0.15764083356691097,
+        "hi": -0.02032437747998845,
+        "n": 91,
+        "clusters": 30
+       },
+       "gains": {
+        "n": 20,
+        "sum": 0.6777240699037156,
+        "mean": 0.03388620349518578
+       },
+       "losses": {
+        "n": 51,
+        "sum": -7.733988722786939,
+        "mean": -0.15164683770170467
+       },
+       "ties": 20
+      },
+      "siblings": {
+       "n": 36,
+       "events": 11,
+       "net_sum_d": -1.7902987404302086,
+       "mean_d": {
+        "mean": -0.04973052056750579,
+        "lo": -0.33946303610986595,
+        "hi": 0.04023052614791846,
+        "n": 36,
+        "clusters": 11
+       },
+       "gains": {
+        "n": 19,
+        "sum": 2.59640540337116,
+        "mean": 0.13665291596690315
+       },
+       "losses": {
+        "n": 17,
+        "sum": -4.386704143801369,
+        "mean": -0.25804142022360993
+       },
+       "ties": 0
+      }
+     },
+     "by_stratum_and_input_events": {
+      "ladder|within": {
+       "n": 86,
+       "sum_d": -7.086770765167111
+      },
+      "ladder|cross": {
+       "n": 5,
+       "sum_d": 0.030506112283887936
+      },
+      "siblings|within": {
+       "n": 29,
+       "sum_d": 0.5318466756454449
+      },
+      "siblings|cross": {
+       "n": 7,
+       "sum_d": -2.3221454160756534
+      }
+     },
+     "input_set_relation": {
+      "ladder: partial overlap": {
+       "n": 22,
+       "sum_d": -1.0088305413076275,
+       "losses": 14,
+       "gains": 4
+      },
+      "ladder: subset of heuristic": {
+       "n": 15,
+       "sum_d": -1.135546825298699,
+       "losses": 5,
+       "gains": 2
+      },
+      "ladder: superset of heuristic": {
+       "n": 54,
+       "sum_d": -4.911887286276896,
+       "losses": 32,
+       "gains": 14
+      },
+      "siblings: disjoint": {
+       "n": 29,
+       "sum_d": 0.9381769186392263,
+       "losses": 11,
+       "gains": 18
+      },
+      "siblings: subset of heuristic": {
+       "n": 3,
+       "sum_d": -0.5941754792339339,
+       "losses": 3,
+       "gains": 0
+      },
+      "siblings: superset of heuristic": {
+       "n": 4,
+       "sum_d": -2.134300179835501,
+       "losses": 3,
+       "gains": 1
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:1284010:2026-10-16:h7",
+       "stratum": "siblings",
+       "d": -1.185752191753655,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:920407:2026-10-13:h7",
+       "stratum": "ladder",
+       "d": -1.1572273630415226,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:4595915:2026-10-13:h7",
+       "stratum": "ladder",
+       "d": -1.12771075292387,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:2412746:2026-10-19:h7",
+       "stratum": "siblings",
+       "d": -1.1050011191147706,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:920406:2026-10-20:h7",
+       "stratum": "ladder",
+       "d": -0.8882312425449251,
+       "pair": "ladder <- ladder"
+      }
+     ]
+    },
+    "c": {
+     "n": 5,
+     "events": 5,
+     "net_sum_d": -1.5391729394330216,
+     "mean_d": {
+      "mean": -0.30783458788660434,
+      "lo": -1.029114197084938,
+      "hi": 0.17113403004527597,
+      "n": 5,
+      "clusters": 5
+     },
+     "gains": {
+      "n": 2,
+      "sum": 0.38333423263311706,
+      "mean": 0.19166711631655853
+     },
+     "losses": {
+      "n": 3,
+      "sum": -1.9225071720661386,
+      "mean": -0.6408357240220462
+     },
+     "ties": 0,
+     "by_stratum": {
+      "ladder": {
+       "n": 0
+      },
+      "siblings": {
+       "n": 5,
+       "events": 5,
+       "net_sum_d": -1.5391729394330216,
+       "mean_d": {
+        "mean": -0.30783458788660434,
+        "lo": -1.029114197084938,
+        "hi": 0.17113403004527597,
+        "n": 5,
+        "clusters": 5
+       },
+       "gains": {
+        "n": 2,
+        "sum": 0.38333423263311706,
+        "mean": 0.19166711631655853
+       },
+       "losses": {
+        "n": 3,
+        "sum": -1.9225071720661386,
+        "mean": -0.6408357240220462
+       },
+       "ties": 0
+      }
+     },
+     "by_stratum_and_input_events": {
+      "siblings|within": {
+       "n": 5,
+       "sum_d": -1.5391729394330216
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:559652:2026-10-11:h7",
+       "stratum": "siblings",
+       "d": -1.666473134767311,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:679026:2026-10-09:h7",
+       "stratum": "siblings",
+       "d": -0.15944149247794387,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:2127309:2026-10-24:h7",
+       "stratum": "siblings",
+       "d": -0.09659254482088377,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:628940:2026-10-08:h7",
+       "stratum": "siblings",
+       "d": 0.013289911355187178,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:1469737:2026-10-16:h7",
+       "stratum": "siblings",
+       "d": 0.37004432127792986,
+       "pair": "partition <- partition"
+      }
+     ]
+    },
+    "d": {
+     "n": 0,
+     "by_stratum": {
+      "ladder": {
+       "n": 0
+      },
+      "siblings": {
+       "n": 0
+      }
+     },
+     "by_stratum_and_input_events": {}
+    },
+    "e": {
+     "n": 220,
+     "events": 94,
+     "net_sum_d": 0.0,
+     "mean_d": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 220,
+      "clusters": 94
+     },
+     "gains": {
+      "n": 0,
+      "sum": 0.0,
+      "mean": null
+     },
+     "losses": {
+      "n": 0,
+      "sum": 0.0,
+      "mean": null
+     },
+     "ties": 220,
+     "by_stratum": {
+      "ladder": {
+       "n": 102,
+       "events": 46,
+       "net_sum_d": 0.0,
+       "mean_d": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 102,
+        "clusters": 46
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "ties": 102
+      },
+      "siblings": {
+       "n": 118,
+       "events": 48,
+       "net_sum_d": 0.0,
+       "mean_d": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 118,
+        "clusters": 48
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "ties": 118
+      }
+     },
+     "by_stratum_and_input_events": {
+      "ladder|within": {
+       "n": 102,
+       "sum_d": 0.0
+      },
+      "siblings|within": {
+       "n": 118,
+       "sum_d": 0.0
+      }
+     },
+     "order_only": 0,
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:4936103:2026-10-08:h7",
+       "stratum": "ladder",
+       "d": 0.0,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:5714365:2026-10-17:h7",
+       "stratum": "ladder",
+       "d": 0.0,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:1073793:2026-10-08:h7",
+       "stratum": "siblings",
+       "d": 0.0,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:4936101:2026-10-13:h7",
+       "stratum": "ladder",
+       "d": 0.0,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:676777:2026-10-22:h7",
+       "stratum": "siblings",
+       "d": 0.0,
+       "pair": "copy <- copy"
+      }
+     ]
+    }
+   }
+  },
+  "grpo/dev": {
+   "n": 400,
+   "overall": {
+    "n": 400,
+    "events": 132,
+    "net_sum_d": -104.06151910678238,
+    "mean_d": {
+     "mean": -0.26015379776695596,
+     "lo": -0.40937740306677195,
+     "hi": -0.13043723928868947,
+     "n": 400,
+     "clusters": 132
+    },
+    "gains": {
+     "n": 81,
+     "sum": 22.23525663941643,
+     "mean": 0.27450934122736337
+    },
+    "losses": {
+     "n": 168,
+     "sum": -126.29677574619883,
+     "mean": -0.7517665222988026
+    },
+    "ties": 151
+   },
+   "buckets": {
+    "x": {
+     "n": 9,
+     "events": 7,
+     "net_sum_d": -6.481455709978772,
+     "mean_d": {
+      "mean": -0.7201617455531969,
+      "lo": -1.82837352220078,
+      "hi": -0.1517850820094023,
+      "n": 9,
+      "clusters": 7
+     },
+     "gains": {
+      "n": 0,
+      "sum": 0.0,
+      "mean": null
+     },
+     "losses": {
+      "n": 8,
+      "sum": -6.481455709978772,
+      "mean": -0.8101819637473465
+     },
+     "ties": 1,
+     "by_stratum": {
+      "ladder": {
+       "n": 0
+      },
+      "siblings": {
+       "n": 9,
+       "events": 7,
+       "net_sum_d": -6.481455709978772,
+       "mean_d": {
+        "mean": -0.7201617455531969,
+        "lo": -1.82837352220078,
+        "hi": -0.1517850820094023,
+        "n": 9,
+        "clusters": 7
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 8,
+        "sum": -6.481455709978772,
+        "mean": -0.8101819637473465
+       },
+       "ties": 1
+      }
+     },
+     "by_stratum_and_input_events": {
+      "siblings|within": {
+       "n": 9,
+       "sum_d": -6.481455709978772
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:678686:2026-10-09:h7",
+       "stratum": "siblings",
+       "d": -4.032008247962046,
+       "pair": "invalid <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:1073793:2026-10-22:h7",
+       "stratum": "siblings",
+       "d": -0.9494164178604132,
+       "pair": "invalid <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:2412747:2026-10-13:h7",
+       "stratum": "siblings",
+       "d": -0.3673330991475065,
+       "pair": "invalid <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:1073793:2026-10-08:h7",
+       "stratum": "siblings",
+       "d": -0.3272845192578807,
+       "pair": "invalid <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:2110576:2026-10-09:h7",
+       "stratum": "siblings",
+       "d": -0.29342084219755354,
+       "pair": "invalid <- partition"
+      }
+     ]
+    },
+    "a": {
+     "n": 145,
+     "events": 61,
+     "net_sum_d": -92.73055352624932,
+     "mean_d": {
+      "mean": -0.6395210588017195,
+      "lo": -1.015438116913988,
+      "hi": -0.32621952441284907,
+      "n": 145,
+      "clusters": 61
+     },
+     "gains": {
+      "n": 43,
+      "sum": 15.709093583263261,
+      "mean": 0.3653277577503084
+     },
+     "losses": {
+      "n": 100,
+      "sum": -108.43964710951259,
+      "mean": -1.084396471095126
+     },
+     "ties": 2,
+     "by_stratum": {
+      "ladder": {
+       "n": 13,
+       "events": 6,
+       "net_sum_d": -2.1933956092227573,
+       "mean_d": {
+        "mean": -0.16872273917098132,
+        "lo": -0.3021120727514059,
+        "hi": -0.05909628988042769,
+        "n": 13,
+        "clusters": 6
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 11,
+        "sum": -2.1933956092227573,
+        "mean": -0.19939960083843247
+       },
+       "ties": 2
+      },
+      "siblings": {
+       "n": 132,
+       "events": 55,
+       "net_sum_d": -90.53715791702656,
+       "mean_d": {
+        "mean": -0.685887559977474,
+        "lo": -1.1013414428915473,
+        "hi": -0.35037286148704827,
+        "n": 132,
+        "clusters": 55
+       },
+       "gains": {
+        "n": 43,
+        "sum": 15.709093583263261,
+        "mean": 0.3653277577503084
+       },
+       "losses": {
+        "n": 89,
+        "sum": -106.24625150028983,
+        "mean": -1.1937781067448296
+       },
+       "ties": 0
+      }
+     },
+     "by_stratum_and_input_events": {
+      "ladder|within": {
+       "n": 13,
+       "sum_d": -2.1933956092227573
+      },
+      "siblings|within": {
+       "n": 113,
+       "sum_d": -90.43887472956571
+      },
+      "siblings|cross": {
+       "n": 19,
+       "sum_d": -0.09828318746085071
+      }
+     },
+     "family_pairs_model_from_heuristic": {
+      "copy <- partition": {
+       "n": 121,
+       "sum_d": -91.84842971182877
+      },
+      "copy <- ladder": {
+       "n": 13,
+       "sum_d": -2.1933956092227573
+      },
+      "ladder <- partition": {
+       "n": 9,
+       "sum_d": 0.28485610377117143
+      },
+      "ladder <- copy": {
+       "n": 2,
+       "sum_d": 1.0264156910310303
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:676937:2026-10-09:h7",
+       "stratum": "siblings",
+       "d": -5.504758575968236,
+       "pair": "copy <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:2589812:2026-10-15:h7",
+       "stratum": "siblings",
+       "d": -5.216552383127524,
+       "pair": "copy <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:1469737:2026-10-16:h7",
+       "stratum": "siblings",
+       "d": -5.094384753853297,
+       "pair": "copy <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:2589812:2026-10-14:h7",
+       "stratum": "siblings",
+       "d": -5.057861165402291,
+       "pair": "copy <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:667086:2026-10-14:h7",
+       "stratum": "siblings",
+       "d": -4.484207337280974,
+       "pair": "copy <- partition"
+      }
+     ]
+    },
+    "b": {
+     "n": 131,
+     "events": 35,
+     "net_sum_d": -4.141318638758433,
+     "mean_d": {
+      "mean": -0.03161311937983537,
+      "lo": -0.14835590775773924,
+      "hi": 0.05639804701660465,
+      "n": 131,
+      "clusters": 35
+     },
+     "gains": {
+      "n": 38,
+      "sum": 6.526163056153164,
+      "mean": 0.17174113305666222
+     },
+     "losses": {
+      "n": 57,
+      "sum": -10.667481694911599,
+      "mean": -0.18714880166511577
+     },
+     "ties": 36,
+     "by_stratum": {
+      "ladder": {
+       "n": 98,
+       "events": 30,
+       "net_sum_d": -8.266094115295733,
+       "mean_d": {
+        "mean": -0.08434789913567074,
+        "lo": -0.21791422377968397,
+        "hi": -0.009319272156103014,
+        "n": 98,
+        "clusters": 30
+       },
+       "gains": {
+        "n": 17,
+        "sum": 0.22519582531208016,
+        "mean": 0.013246813253651775
+       },
+       "losses": {
+        "n": 45,
+        "sum": -8.491289940607812,
+        "mean": -0.18869533201350694
+       },
+       "ties": 36
+      },
+      "siblings": {
+       "n": 33,
+       "events": 6,
+       "net_sum_d": 4.1247754765373,
+       "mean_d": {
+        "mean": 0.12499319625870606,
+        "lo": -0.004780036045134076,
+        "hi": 0.5169308462713483,
+        "n": 33,
+        "clusters": 6
+       },
+       "gains": {
+        "n": 21,
+        "sum": 6.300967230841085,
+        "mean": 0.30004605861148026
+       },
+       "losses": {
+        "n": 12,
+        "sum": -2.1761917543037845,
+        "mean": -0.18134931285864872
+       },
+       "ties": 0
+      }
+     },
+     "by_stratum_and_input_events": {
+      "ladder|within": {
+       "n": 98,
+       "sum_d": -8.266094115295733
+      },
+      "siblings|within": {
+       "n": 21,
+       "sum_d": 1.2042844172454426
+      },
+      "siblings|cross": {
+       "n": 12,
+       "sum_d": 2.920491059291858
+      }
+     },
+     "input_set_relation": {
+      "ladder: partial overlap": {
+       "n": 24,
+       "sum_d": -6.819775935200669,
+       "losses": 15,
+       "gains": 7
+      },
+      "ladder: subset of heuristic": {
+       "n": 50,
+       "sum_d": -0.0156970417069332,
+       "losses": 14,
+       "gains": 8
+      },
+      "ladder: superset of heuristic": {
+       "n": 24,
+       "sum_d": -1.4306211383881315,
+       "losses": 16,
+       "gains": 2
+      },
+      "siblings: disjoint": {
+       "n": 33,
+       "sum_d": 4.124775476537301,
+       "losses": 12,
+       "gains": 21
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:1356656:2026-10-18:h7",
+       "stratum": "ladder",
+       "d": -1.6026804347594465,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:1356656:2026-10-20:h7",
+       "stratum": "ladder",
+       "d": -1.5812997574830971,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:1356656:2026-10-11:h7",
+       "stratum": "ladder",
+       "d": -1.42402276657875,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:1028586:2026-10-09:h7",
+       "stratum": "ladder",
+       "d": -1.1694723512525576,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:1393326:2026-10-18:h7",
+       "stratum": "ladder",
+       "d": -0.6632502568600928,
+       "pair": "ladder <- ladder"
+      }
+     ]
+    },
+    "c": {
+     "n": 3,
+     "events": 3,
+     "net_sum_d": -0.7081912317958732,
+     "mean_d": {
+      "mean": -0.23606374393195773,
+      "lo": -0.5847935612005077,
+      "hi": -0.03067304968092331,
+      "n": 3,
+      "clusters": 3
+     },
+     "gains": {
+      "n": 0,
+      "sum": 0.0,
+      "mean": null
+     },
+     "losses": {
+      "n": 3,
+      "sum": -0.7081912317958732,
+      "mean": -0.23606374393195773
+     },
+     "ties": 0,
+     "by_stratum": {
+      "ladder": {
+       "n": 0
+      },
+      "siblings": {
+       "n": 3,
+       "events": 3,
+       "net_sum_d": -0.7081912317958732,
+       "mean_d": {
+        "mean": -0.23606374393195773,
+        "lo": -0.5847935612005077,
+        "hi": -0.03067304968092331,
+        "n": 3,
+        "clusters": 3
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 3,
+        "sum": -0.7081912317958732,
+        "mean": -0.23606374393195773
+       },
+       "ties": 0
+      }
+     },
+     "by_stratum_and_input_events": {
+      "siblings|within": {
+       "n": 3,
+       "sum_d": -0.7081912317958732
+      }
+     },
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:1192820:2026-10-18:h7",
+       "stratum": "siblings",
+       "d": -0.5847935612005077,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:2431412:2026-10-13:h7",
+       "stratum": "siblings",
+       "d": -0.09272462091444209,
+       "pair": "partition <- partition"
+      },
+      {
+       "task_id": "masked:polymarket:3145010:2026-10-22:h7",
+       "stratum": "siblings",
+       "d": -0.03067304968092331,
+       "pair": "partition <- partition"
+      }
+     ]
+    },
+    "d": {
+     "n": 0,
+     "by_stratum": {
+      "ladder": {
+       "n": 0
+      },
+      "siblings": {
+       "n": 0
+      }
+     },
+     "by_stratum_and_input_events": {}
+    },
+    "e": {
+     "n": 112,
+     "events": 52,
+     "net_sum_d": 0.0,
+     "mean_d": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 112,
+      "clusters": 52
+     },
+     "gains": {
+      "n": 0,
+      "sum": 0.0,
+      "mean": null
+     },
+     "losses": {
+      "n": 0,
+      "sum": 0.0,
+      "mean": null
+     },
+     "ties": 112,
+     "by_stratum": {
+      "ladder": {
+       "n": 89,
+       "events": 46,
+       "net_sum_d": 0.0,
+       "mean_d": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 89,
+        "clusters": 46
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "ties": 89
+      },
+      "siblings": {
+       "n": 23,
+       "events": 6,
+       "net_sum_d": 0.0,
+       "mean_d": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 23,
+        "clusters": 6
+       },
+       "gains": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "losses": {
+        "n": 0,
+        "sum": 0.0,
+        "mean": null
+       },
+       "ties": 23
+      }
+     },
+     "by_stratum_and_input_events": {
+      "ladder|within": {
+       "n": 89,
+       "sum_d": 0.0
+      },
+      "siblings|within": {
+       "n": 23,
+       "sum_d": 0.0
+      }
+     },
+     "order_only": 0,
+     "worst5": [
+      {
+       "task_id": "masked:polymarket:676777:2026-10-22:h7",
+       "stratum": "siblings",
+       "d": 0.0,
+       "pair": "copy <- copy"
+      },
+      {
+       "task_id": "masked:polymarket:4319439:2026-10-12:h7",
+       "stratum": "ladder",
+       "d": 0.0,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:5784291:2026-10-22:h7",
+       "stratum": "ladder",
+       "d": 0.0,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:3399451:2026-10-22:h7",
+       "stratum": "ladder",
+       "d": 0.0,
+       "pair": "ladder <- ladder"
+      },
+      {
+       "task_id": "masked:polymarket:4319440:2026-10-11:h7",
+       "stratum": "ladder",
+       "d": 0.0,
+       "pair": "ladder <- ladder"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "pm_db_sha256": {
+  "before": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5",
+  "after": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5"
+ }
+}

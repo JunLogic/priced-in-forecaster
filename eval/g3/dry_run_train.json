@@ -1,0 +1,164 @@
+{
+ "as_of_range": [
+  "2025-07-01",
+  "2026-08-24"
+ ],
+ "db_sha256": {
+  "after": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5",
+  "before": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5"
+ },
+ "events": 314,
+ "fallback": false,
+ "label": "DRY RUN (not a G3 build): event-balanced builder on an open window; nothing scored",
+ "m_eff": 11.409375,
+ "n": 3200,
+ "per_stratum": {
+  "hidden-event": {
+   "events": 253,
+   "m_eff": 3.245,
+   "max_tasks_per_event": 4,
+   "pool_events": 253,
+   "pool_market_days": 41636,
+   "tasks": 800
+  },
+  "isolated": {
+   "events": 168,
+   "m_eff": 4.9975,
+   "max_tasks_per_event": 6,
+   "pool_events": 168,
+   "pool_market_days": 19948,
+   "tasks": 800
+  },
+  "ladder": {
+   "events": 157,
+   "m_eff": 5.135,
+   "max_tasks_per_event": 6,
+   "pool_events": 157,
+   "pool_market_days": 60409,
+   "tasks": 800
+  },
+  "siblings": {
+   "events": 127,
+   "m_eff": 6.5175,
+   "max_tasks_per_event": 7,
+   "pool_events": 127,
+   "pool_market_days": 64394,
+   "tasks": 800
+  }
+ },
+ "q": 800,
+ "reason": "N and E meet the \u00a74.2 floor",
+ "run": true,
+ "seconds": 14.2,
+ "slices": {
+  "crypto": {
+   "events": 44,
+   "share_events": 0.14012738853503184,
+   "share_tasks": 0.15875,
+   "tasks": 508
+  },
+  "culture": {
+   "events": 20,
+   "share_events": 0.06369426751592357,
+   "share_tasks": 0.0621875,
+   "tasks": 199
+  },
+  "overlap_crypto_and_culture_tasks": 13,
+  "rest": {
+   "events": 251,
+   "share_events": 0.7993630573248408,
+   "share_tasks": 0.783125,
+   "tasks": 2506
+  },
+  "without_crypto": {
+   "events": 270,
+   "share_events": 0.8598726114649682,
+   "share_tasks": 0.84125,
+   "tasks": 2692
+  }
+ },
+ "supply": {
+  "eligible_non_sports_strata_order": [
+   "ladder",
+   "siblings",
+   "isolated",
+   "hidden-event"
+  ],
+  "non_sports": {
+   "all": {
+    "events": 314,
+    "market_days": 186387
+   },
+   "isolated": {
+    "events": 168,
+    "market_days": 19948
+   },
+   "ladder": {
+    "events": 159,
+    "market_days": 80521
+   },
+   "siblings": {
+    "events": 128,
+    "market_days": 85918
+   }
+  },
+  "note": "pre-hiding strata (hidden-event is a 25% per-market-day draw from ladder and siblings days at build time); events are counted separately per class, so a mixed event appears in both",
+  "sports": {
+   "all": {
+    "events": 232,
+    "market_days": 80873
+   },
+   "isolated": {
+    "events": 81,
+    "market_days": 335
+   },
+   "ladder": {
+    "events": 97,
+    "market_days": 15074
+   },
+   "siblings": {
+    "events": 230,
+    "market_days": 65464
+   }
+  },
+  "sports_share": {
+   "all": {
+    "events": 0.4249084249084249,
+    "market_days": 0.30260046396767193
+   },
+   "isolated": {
+    "events": 0.3253012048192771,
+    "market_days": 0.016516294433762263
+   },
+   "ladder": {
+    "events": 0.37890625,
+    "market_days": 0.1576860714472514
+   },
+   "siblings": {
+    "events": 0.6424581005586593,
+    "market_days": 0.4324424304078424
+   }
+  },
+  "title_audit_drawn_tasks": {
+   "events": 0,
+   "task_ids": [],
+   "tasks": 0
+  },
+  "title_audit_non_sports_eligible": {
+   "events": 0,
+   "examples": [],
+   "market_days": 0,
+   "markets": 0,
+   "note": "check only: the rule's recall on known sports markets is about 62%, so 0 matches is not proof"
+  },
+  "window": {
+   "as_of_from": "2025-07-01",
+   "truth_until": "2026-08-31"
+  }
+ },
+ "window": {
+  "from": "2025-07-01",
+  "name": "train",
+  "until": "2026-08-31"
+ }
+}

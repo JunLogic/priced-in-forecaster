@@ -1,0 +1,131 @@
+{
+ "label": "TRAIN ONLY, counts only (nothing trained). Per-event cap = keep at most `cap` tasks per event (seeded random).",
+ "rho": 0.1337,
+ "uncapped": {
+  "tasks": 6000,
+  "events": 314,
+  "m_eff": 29.263,
+  "deff_at_rho_0.134": 4.778763100000001,
+  "n_eff": 1255.5550200845903
+ },
+ "caps": {
+  "3": {
+   "tasks": 936,
+   "events": 314,
+   "m_eff": 2.9914529914529915,
+   "deff_at_rho_0.134": 1.266257264957265,
+   "n_eff": 739.1862822059221,
+   "stratum_mix": {
+    "ladder": 194,
+    "siblings": 203,
+    "isolated": 305,
+    "hidden-event": 234
+   }
+  },
+  "5": {
+   "tasks": 1536,
+   "events": 314,
+   "m_eff": 4.9453125,
+   "deff_at_rho_0.134": 1.5274882812500001,
+   "n_eff": 1005.5723627175944,
+   "stratum_mix": {
+    "ladder": 323,
+    "siblings": 357,
+    "isolated": 523,
+    "hidden-event": 333
+   }
+  },
+  "8": {
+   "tasks": 2380,
+   "events": 314,
+   "m_eff": 7.781512605042017,
+   "deff_at_rho_0.134": 1.9066882352941177,
+   "n_eff": 1248.2376279165908,
+   "stratum_mix": {
+    "ladder": 493,
+    "siblings": 543,
+    "isolated": 816,
+    "hidden-event": 528
+   }
+  },
+  "10": {
+   "tasks": 2883,
+   "events": 314,
+   "m_eff": 9.56052722858134,
+   "deff_at_rho_0.134": 2.1445424904613253,
+   "n_eff": 1344.3426804659957,
+   "stratum_mix": {
+    "ladder": 624,
+    "siblings": 658,
+    "isolated": 948,
+    "hidden-event": 653
+   }
+  },
+  "15": {
+   "tasks": 3875,
+   "events": 314,
+   "m_eff": 13.44283870967742,
+   "deff_at_rho_0.134": 2.6636075354838713,
+   "n_eff": 1454.7939020213303,
+   "stratum_mix": {
+    "ladder": 886,
+    "siblings": 891,
+    "isolated": 1218,
+    "hidden-event": 880
+   }
+  },
+  "20": {
+   "tasks": 4585,
+   "events": 314,
+   "m_eff": 16.731733914940023,
+   "deff_at_rho_0.134": 3.1033328244274814,
+   "n_eff": 1477.4438513039167,
+   "stratum_mix": {
+    "ladder": 1069,
+    "siblings": 1067,
+    "isolated": 1360,
+    "hidden-event": 1089
+   }
+  },
+  "30": {
+   "tasks": 5320,
+   "events": 314,
+   "m_eff": 21.118045112781957,
+   "deff_at_rho_0.134": 3.689782631578948,
+   "n_eff": 1441.8193512183784,
+   "stratum_mix": {
+    "ladder": 1316,
+    "siblings": 1238,
+    "isolated": 1473,
+    "hidden-event": 1293
+   }
+  }
+ },
+ "sft_current": {
+  "tasks": 2486,
+  "events": 290,
+  "m_eff": 14.234915526950925,
+  "deff_at_rho_0.134": 2.769508205953339,
+  "n_eff": 897.6322924973072,
+  "stratum_mix": {
+   "ladder": 1253,
+   "hidden-event": 183,
+   "siblings": 859,
+   "isolated": 191
+  }
+ },
+ "events_per_stratum": {
+  "ladder": 151,
+  "siblings": 116,
+  "isolated": 147,
+  "hidden-event": 230
+ },
+ "tasks_per_event_by_stratum_median": {
+  "ladder": 8.0,
+  "siblings": 10.0,
+  "isolated": 10.0,
+  "hidden-event": 5.0
+ },
+ "pm_db_sha256_before": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5",
+ "pm_db_sha256_after": "1ADD9857231E88D4A045A86AD362A73C11D434C39D2D476ED58E62AEA8BE8BF5"
+}

@@ -1,0 +1,187 @@
+\subsection{Data and protocol}
+\textbf{Data.} 987 Polymarket events downloaded through the public Gamma and CLOB APIs: the 700
+highest-volume events that closed between 1 June and 11 November 2026, plus the 300 highest-volume
+active events, keeping binary markets with at least \$20k volume (up to 25 per event). That gives
+10{,}798 markets, 660{,}758 daily prices (January 2025 to November 2026) and 9{,}127 resolved outcomes.
+Volume ranking makes the sample about 70\% sports and esports, so results are reported for
+\textbf{non-sports} markets (3{,}274 with prices: politics, geopolitics including Iran, finance, crypto,
+AI, culture), the domain the engine is for, with sports as a secondary check.
+
+\textbf{Protocol.} The heuristic policy and the ladder code were developed on as-of dates from June to
+August 2026 (development window). All numbers below come from a \emph{held-out window}, as-of
+1 September to 10 November 2026, with fresh random seeds: 300 masked and 300 forecast tasks (75 per
+stratum, balanced by quota), 150 resolve tasks, and a smaller sports set. Horizon $h=7$ days. The
+heuristic writes one spec per task. The random policy writes $N=16$.
+
+\begin{warnbox}
+\textbf{Three ladder bugs were found by looking at real data.} None of them showed up on synthetic data.
+(i) Titles without a year (``airdrop by June 30?'') combined with unreliable venue close dates mixed
+2025 and 2026 rungs. (ii) A rung one day from expiry priced at 1.8\textcent{} (tick floor and longshot
+bias) was read as a 1.8\% \emph{daily} hazard and extrapolated to 26\%. Both were fixed on the
+development window: near-expiry rungs are now lower bounds only, prices are censored at the tick floor,
+and extrapolation became a parent-chosen setting. (iii) \emph{Survival} ladders (``ceasefire continues
+through \ldots''), where the price falls as the date gets later, were treated as cumulative. This one
+was found in the held-out appendix example \emph{after} the first test run. It was fixed and everything
+re-run. The fix changed no masked or forecast result by more than 0.001 and is disclosed here.
+\end{warnbox}
+
+\subsection{Masked markets: siblings carry the answer, and model choice matters}
+\begin{table}[H]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l r r l l l l@{}}
+\toprule
+stratum & $n$ & base KL & heuristic & ensemble$_{16}$ & oracle$_{16}$ & headroom\\
+\midrule
+ladder & 75 & 0.319 & \vcell{$+0.276$$^{\ast}$}{$[+0.137,+0.439]$} & \vcell{$+0.213$$^{\ast}$}{$[+0.097,+0.363]$} & \vcell{$+0.315$$^{\ast}$}{$[+0.179,+0.477]$} & \vcell{$+0.026$}{$[-0.000,+0.075]$}\\
+siblings & 75 & 0.634 & \vcell{$+0.455$$^{\ast}$}{$[+0.249,+0.693]$} & \vcell{$+0.388$$^{\ast}$}{$[+0.200,+0.605]$} & \vcell{$+0.627$$^{\ast}$}{$[+0.418,+0.874]$} & \vcell{$+0.088$$^{\ast}$}{$[+0.033,+0.160]$}\\
+isolated & 75 & 0.231 & \vcell{$+0.000$}{$[+0.000,+0.000]$} & \vcell{$+0.086$$^{\ast}$}{$[+0.005,+0.175]$} & \vcell{$+0.225$$^{\ast}$}{$[+0.125,+0.338]$} & \vcell{$+0.010$}{$[-0.002,+0.027]$}\\
+hidden\mbox{-}event & 75 & 0.253 & \vcell{$+0.000$}{$[+0.000,+0.000]$} & \vcell{$-0.127$}{$[-0.279,+0.004]$} & \vcell{$+0.222$$^{\ast}$}{$[+0.142,+0.315]$} & \vcell{$-0.000$}{$[-0.027,+0.031]$}\\
+\midrule
+all & 300 & 0.359 & \vcell{$+0.183$$^{\ast}$}{$[+0.119,+0.258]$} & \vcell{$+0.140$$^{\ast}$}{$[+0.065,+0.218]$} & \vcell{$+0.347$$^{\ast}$}{$[+0.270,+0.431]$} & \vcell{$+0.031$$^{\ast}$}{$[+0.011,+0.055]$}\\
+\bottomrule
+\end{tabular}
+\caption{Real Polymarket, non-sports, masked mode (baseline: nearest market by text). KL improvement over the baseline (positive is better), mean and 95\% bootstrap CI over tasks; $^{\ast}$ CI excludes zero. Headroom = oracle $-$ null oracle.}
+\label{tab:real-masked}
+\end{table}
+
+\begin{table}[H]
+\centering\footnotesize
+\begin{tabular}{@{}l r r l l l@{}}
+\toprule
+stratum & $n$ & base-rate KL & nearest market & heuristic & ensemble$_{16}$\\
+\midrule
+ladder & 75 & 0.215 & \vcell{$-0.104$}{$[-0.271,+0.061]$} & \vcell{$+0.172$$^{\ast}$}{$[+0.064,+0.301]$} & \vcell{$+0.109$$^{\ast}$}{$[+0.023,+0.214]$}\\
+siblings & 75 & 0.734 & \vcell{$+0.101$}{$[-0.160,+0.372]$} & \vcell{$+0.556$$^{\ast}$}{$[+0.254,+0.890]$} & \vcell{$+0.489$$^{\ast}$}{$[+0.297,+0.703]$}\\
+isolated & 75 & 0.257 & \vcell{$+0.026$}{$[-0.090,+0.137]$} & \vcell{$+0.026$}{$[-0.090,+0.137]$} & \vcell{$+0.112$$^{\ast}$}{$[+0.041,+0.194]$}\\
+hidden\mbox{-}event & 75 & 0.672 & \vcell{$+0.419$$^{\ast}$}{$[+0.241,+0.625]$} & \vcell{$+0.419$$^{\ast}$}{$[+0.241,+0.625]$} & \vcell{$+0.292$$^{\ast}$}{$[+0.146,+0.442]$}\\
+\midrule
+all & 300 & 0.470 & \vcell{$+0.110$$^{\ast}$}{$[+0.011,+0.210]$} & \vcell{$+0.293$$^{\ast}$}{$[+0.192,+0.402]$} & \vcell{$+0.250$$^{\ast}$}{$[+0.179,+0.325]$}\\
+\bottomrule
+\end{tabular}
+\caption{Masked mode against a second, stronger baseline: the median price of the related markets the policy can see. KL improvement over that baseline, mean and 95\% bootstrap CI over tasks; $^{\ast}$ CI excludes zero.}
+\label{tab:real-baserate}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_gate.pdf}
+\caption{Held-out non-sports results by mode and stratum (95\% CIs). Masked mode shows large,
+significant gains from structural specs and positive headroom. Forecast and resolve modes show
+nothing detectable at this horizon with these policies.}
+\label{fig:gate}
+\end{figure}
+
+\textbf{Reading.} Hiding a market and reconstructing it from its siblings works. The hand-written
+heuristic (ladder fit, partition complement, else copy the nearest market) cuts KL by \textbf{0.18}
+on average (CI $0.12$--$0.26$). On ladder tasks the cut is \textbf{0.28}, on candidate-field siblings
+\textbf{0.46}. Against the stronger base-rate baseline (Table~\ref{tab:real-baserate}) the gain is
+\textbf{0.29} overall and still significant on ladders (\textbf{0.17}, CI $0.06$--$0.30$).
+
+\textbf{Headroom is real but modest.} Best-of-16 random specs beat the null oracle by
+\textbf{+0.031} overall (CI $0.011$--$0.055$) and by \textbf{+0.088} on sibling tasks. So
+\emph{which} model is chosen matters beyond luck, which is the precondition for RL. On
+\emph{hidden-event} tasks headroom is zero, and an ensemble of random specs is \emph{worse} than
+copying the nearest market ($-0.13$). Without siblings the parent must learn when not to be clever.
+That stratum is the hardest, and the one that matters most for unpriced questions.
+
+\subsection{Forecast and resolve: no detectable edge yet}
+\begin{table}[H]
+\centering\scriptsize
+\setlength{\tabcolsep}{1.4pt}
+\begin{tabular}{@{}l r r l l l l l@{}}
+\toprule
+stratum & $n$ & base & heuristic & ensemble$_{16}$ & validated & oracle$_{16}$ & headroom\\
+\midrule
+ladder & 75 & 0.010 & \vcell{$-0.0012$}{$[-0.0049,+0.0021]$} & \vcell{$-0.0003$}{$[-0.0025,+0.0012]$} & \vcell{$-0.0024$$^{\ast}$}{$[-0.0052,-0.0003]$} & \vcell{$+0.0071$$^{\ast}$}{$[+0.0029,+0.0124]$} & \vcell{$-0.0011$}{$[-0.0029,+0.0005]$}\\
+siblings & 75 & 0.008 & \vcell{$+0.0010$}{$[-0.0006,+0.0039]$} & \vcell{$-0.0003$}{$[-0.0011,+0.0004]$} & \vcell{$-0.0041$}{$[-0.0134,+0.0026]$} & \vcell{$+0.0054$$^{\ast}$}{$[+0.0026,+0.0098]$} & \vcell{$-0.0010$$^{\ast}$}{$[-0.0023,-0.0001]$}\\
+isolated & 75 & 0.038 & \vcell{$+0.0000$}{$[+0.0000,+0.0000]$} & \vcell{$+0.0001$}{$[-0.0006,+0.0008]$} & \vcell{$+0.0024$}{$[-0.0002,+0.0059]$} & \vcell{$+0.0293$$^{\ast}$}{$[+0.0035,+0.0782]$} & \vcell{$+0.0064$}{$[-0.0055,+0.0269]$}\\
+hidden\mbox{-}event & 75 & 0.019 & \vcell{$+0.0000$}{$[+0.0000,+0.0000]$} & \vcell{$-0.0005$}{$[-0.0028,+0.0014]$} & \vcell{$-0.0003$}{$[-0.0032,+0.0027]$} & \vcell{$+0.0151$$^{\ast}$}{$[+0.0059,+0.0262]$} & \vcell{$+0.0002$}{$[-0.0017,+0.0024]$}\\
+\midrule
+all & 300 & 0.019 & \vcell{$-0.0000$}{$[-0.0011,+0.0010]$} & \vcell{$-0.0003$}{$[-0.0011,+0.0004]$} & \vcell{$-0.0011$}{$[-0.0039,+0.0010]$} & \vcell{$+0.0142$$^{\ast}$}{$[+0.0061,+0.0281]$} & \vcell{$+0.0011$}{$[-0.0021,+0.0063]$}\\
+\bottomrule
+\end{tabular}
+\caption{Real Polymarket, non-sports, forecast mode, 7 days ahead (baseline: no change). KL improvement over the baseline (positive is better), mean and 95\% bootstrap CI over tasks; $^{\ast}$ CI excludes zero. Headroom = oracle $-$ null oracle.}
+\label{tab:real-forecast}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\setlength{\tabcolsep}{1.4pt}
+\begin{tabular}{@{}l r r l l l l l@{}}
+\toprule
+stratum & $n$ & base & heuristic & ensemble$_{16}$ & validated & oracle$_{16}$ & headroom\\
+\midrule
+ladder & 90 & 0.209 & \vcell{$+0.005$}{$[-0.001,+0.013]$} & \vcell{$-0.001$}{$[-0.007,+0.003]$} & \vcell{$+0.000$}{$[-0.014,+0.012]$} & \vcell{$+0.067$$^{\ast}$}{$[+0.053,+0.085]$} & \vcell{$-0.014$}{$[-0.036,+0.005]$}\\
+siblings & 59 & 0.750 & \vcell{$-0.002$}{$[-0.007,+0.002]$} & \vcell{$-0.020$$^{\ast}$}{$[-0.040,-0.003]$} & \vcell{$-0.019$}{$[-0.052,+0.013]$} & \vcell{$+0.259$$^{\ast}$}{$[+0.172,+0.355]$} & \vcell{$-0.036$}{$[-0.112,+0.034]$}\\
+isolated & 1 & 0.079 & -- & -- & -- & -- & --\\
+\midrule
+all & 150 & 0.421 & \vcell{$+0.002$}{$[-0.002,+0.007]$} & \vcell{$-0.008$$^{\ast}$}{$[-0.018,-0.001]$} & \vcell{$-0.008$}{$[-0.023,+0.006]$} & \vcell{$+0.143$$^{\ast}$}{$[+0.105,+0.186]$} & \vcell{$-0.023$}{$[-0.056,+0.008]$}\\
+\bottomrule
+\end{tabular}
+\caption{Real Polymarket, non-sports, resolve mode (baseline: the market price). KL improvement over the baseline (positive is better), mean and 95\% bootstrap CI over tasks; $^{\ast}$ CI excludes zero. Headroom = oracle $-$ null oracle.}
+\label{tab:real-resolve}
+\end{table}
+
+At a seven-day horizon, neither policy beats ``no change'' (heuristic $-0.0000$, CI
+$\pm0.001$; best-of-16 headroom $+0.001$, CI includes zero). On outcomes, neither beats the market
+price: the heuristic is $+0.002$ (CI includes zero) and the random ensemble is significantly
+\emph{worse} ($-0.009$). This is what Proposition~\ref{prop:martingale} predicts for an efficient
+market, and it is the honest current state. \textbf{No trading or ``beats the crowd'' claim is
+supported.} The synthetic experiment below shows the harness \emph{can} detect forecast edge when
+it exists (stale markets lagging fresh siblings). Real edge, if any, may need intraday data, order
+books, or specs smarter than the random space.
+
+\subsection{Synthetic check (known dynamics)}
+\begin{table}[H]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}l r r l l l l@{}}
+\toprule
+stratum & $n$ & base KL & heuristic & ensemble$_{16}$ & oracle$_{16}$ & headroom\\
+\midrule
+ladder & 67 & 0.226 & \vcell{$+0.212$$^{\ast}$}{$[+0.137,+0.300]$} & \vcell{$+0.144$$^{\ast}$}{$[+0.058,+0.241]$} & \vcell{$+0.224$$^{\ast}$}{$[+0.150,+0.315]$} & \vcell{$+0.009$$^{\ast}$}{$[+0.004,+0.015]$}\\
+siblings & 27 & 0.166 & \vcell{$+0.157$$^{\ast}$}{$[+0.036,+0.321]$} & \vcell{$+0.081$$^{\ast}$}{$[+0.002,+0.196]$} & \vcell{$+0.162$$^{\ast}$}{$[+0.044,+0.324]$} & \vcell{$+0.034$}{$[-0.002,+0.103]$}\\
+isolated & 33 & 0.319 & \vcell{$+0.000$}{$[+0.000,+0.000]$} & \vcell{$+0.171$$^{\ast}$}{$[+0.044,+0.315]$} & \vcell{$+0.308$$^{\ast}$}{$[+0.189,+0.448]$} & \vcell{$+0.011$}{$[-0.001,+0.027]$}\\
+hidden\mbox{-}event & 21 & 0.341 & \vcell{$+0.000$}{$[+0.000,+0.000]$} & \vcell{$+0.140$$^{\ast}$}{$[+0.000,+0.345]$} & \vcell{$+0.332$$^{\ast}$}{$[+0.180,+0.530]$} & \vcell{$+0.015$}{$[-0.005,+0.035]$}\\
+\midrule
+all & 148 & 0.252 & \vcell{$+0.124$$^{\ast}$}{$[+0.081,+0.177]$} & \vcell{$+0.138$$^{\ast}$}{$[+0.080,+0.202]$} & \vcell{$+0.247$$^{\ast}$}{$[+0.191,+0.313]$} & \vcell{$+0.015$$^{\ast}$}{$[+0.005,+0.030]$}\\
+\bottomrule
+\end{tabular}
+\caption{Synthetic universe (known dynamics), masked mode. KL improvement over the baseline (positive is better), mean and 95\% bootstrap CI over tasks; $^{\ast}$ CI excludes zero. Headroom = oracle $-$ null oracle.}
+\label{tab:synth-masked}
+\end{table}
+
+In a universe where 60\% of markets update only every 3--7 days, blending a stale target towards the ladder of its \emph{fresh} siblings, with $\kappa$ fitted on the target's own past, beats no change by $+0.0055$ (CI $+0.0012$ to $+0.0104$) and costs only $0.0033$ on fresh targets. Forcing $\kappa=1$ is worse on both: $-0.0041$ on stale and $-0.0277$ on fresh targets. The signal exists and the harness detects it. But exploiting it depends on judgements (is this market stale? how hard should it be pulled?) that a trained parent could make from the 7-day-change column it is shown, and that the random policy does not.
+
+\subsection{Training pipeline checks}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}Y Y Y@{}}
+\toprule
+\textbf{Check (CPU, this session)} & \textbf{Result} & \textbf{Meaning}\\
+\midrule
+GRPO, tiny random model, cold start & reward $-1$ on every sample; zero within-group spread & no gradient without a warm start\\
+Qwen2.5-0.5B-Instruct, 30 held-out synthetic tasks, before SFT & valid specs 3\%; mean reward $-1.00$ & small models do not follow the language unaided\\
+After 40 expert-iteration SFT steps & valid specs 100\%; mean reward $-0.68$; all 30 specs \code{ladder} & format learned, judgement not; collapse onto the commonest winner\\
+GRPO from the SFT adapter (6 steps) & reward s.d. 0.22--0.65{} within groups; zero-spread fraction 0 & learning signal present\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The collapse led to a fix now in the code: expert-iteration data are capped per (mode, stratum,
+winning family) at twice the smallest group, so no single family dominates the warm start.
+
+\subsection{Ladder coherence on real prices}
+Across 14{,}060 snapshots of date ladders (every third day), \textbf{2.0\%} had a rung priced more than
+2\textcent{} out of order, with a median gap of 5\textcent{}. Before survival ladders were handled
+correctly the scan reported 3.4\% and 14.5\textcent{}, a reminder that ``arbitrage'' detectors are only as
+good as their reading of the contract. Daily history records last trades, not live quotes, so these
+are candidates for the trading audit (roadmap step 6), not proven free money.
+
+\subsection{Decision}
+\begin{keybox}
+\textbf{Masked mode: GO.} Structural specs beat both baselines with tight CIs, and headroom over noise
+is positive. Train the parent here first, with a curriculum towards hidden-event tasks.
+\textbf{Forecast and resolve: NO-GO for the random-spec space.} Run the LLM gate (roadmap step 2);
+proceed with RL in these modes only if the LLM's best-of-16 headroom is positive. Until then, the
+engine's value is L1: crowd-quality numbers for questions without their own market.
+\end{keybox}

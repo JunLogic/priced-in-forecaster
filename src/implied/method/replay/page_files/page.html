@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>The time machine</title>
+<link rel="icon" href="data:,">
+<style>
+{{css}}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+<p class="dateline"><span>The time machine</span><span>A student project. A replay of 2026, made on 23 December 2026</span></p>
+<h1>The time machine</h1>
+<div class="lead">
+<div>
+<p>Go back to any Monday in 2026. A small AI on one home PC gets the headlines that were out by that day, and the prices of other questions on the prediction market Kalshi. It then says how likely an event is. Move on a week, and it gets the next headlines.</p>
+<p>The blue line is what it said. The black line is the market’s own price, which the AI never saw.</p>
+</div>
+<p class="replay"><b>This is a replay, not a track record.</b> Nobody published these forecasts in 2026. The AI was made in 2025 and cannot remember 2026, but we built this in December, when the endings were known.</p>
+<p class="short">{{short}}</p>
+</div>
+</header>
+<fieldset class="pick"><legend>Choose a question</legend>
+{{questions}}
+</fieldset>
+<section class="scene" id="scene" aria-labelledby="title">
+<h3 id="title"></h3>
+<p class="about" id="about"></p>
+<details><summary>The exact wording</summary><p id="exact"></p><p id="rules"></p></details>
+<div class="chart" id="chart"></div>
+<div class="controls"><button id="play" type="button">Play</button><div class="sl"><label class="vh" for="week">Week</label><input type="range" id="week" min="0" value="0"></div><button id="reveal" type="button" hidden>Show the ending</button><span id="hint" class="hide">Drag to travel</span></div>
+<div class="now"><div class="d"><span id="left"></span><b id="date"></b></div><div class="o"><span>We said</span><b id="ours"></b></div><div><span>The market said</span><b id="mkt"></b></div></div>
+<div class="end" id="ending" tabindex="-1" hidden><p class="verdict" id="verdict"></p><div id="after"></div><p><button id="next" type="button">Next question</button></p></div>
+<p class="test" id="test" hidden></p>
+<div class="known">
+<div><h4>Headlines known on this date</h4><ul class="news" id="news"></ul><p id="nonews" class="note" hidden>The search found no headline on this question from the 30 days before.</p></div>
+<div class="other"><h4>What the AI wrote</h4><p class="said" id="said"></p><h4>Where it started</h4><p class="said" id="rate"></p><h4>Prices of other questions</h4><ul id="related"></ul><p id="norel" class="note" hidden>None that is related and does not give our own price away.</p></div>
+</div>
+<p class="note">The blue band runs from the lowest to the highest of {{samples}} answers to the same page of facts; the line is the middle one. A ring marks a jump that we tested. ▲ and ▼ are what the AI says about its own reasons, not proof.</p>
+</section>
+<h2>Who was closer</h2>
+<div class="prose"><p>{{score_lead}}</p></div>
+<details><summary>Show the table (it gives all the endings away)</summary>
+<div class="wide"><table><thead><tr><th>Question</th><th>Ending</th><th>Our average error</th><th>The market’s</th><th class="hide">Starting rate alone</th><th class="hide">We were closer on</th></tr></thead><tbody>
+{{table}}
+</tbody></table></div>
+<p class="note">Average error: how far the line was from the ending, on average over all Mondays, in points. 0 is perfect, and always saying 50% gives 50. The starting rate alone is how often similar earlier questions ended in YES, without any headline or price.</p>
+{{verdicts}}
+</details>
+<h2>Did the headlines really move it?</h2>
+<div class="prose"><p>{{jump_lead}}</p></div>
+<details><summary>Show every test</summary>
+<div class="wide"><table><thead><tr><th>Jump and the headline named first</th><th>Our line</th><th>Gone without it</th><th>Gone without another one</th></tr></thead><tbody>
+{{jump_table}}
+</tbody></table></div>
+<p class="note">“Gone” is the share of the jump that disappears when the AI answers again, with the same settings, but one headline is missing. “Another one” is a headline from the same page that it never named: the control. Below zero means that the jump grew. Over 100% means that the line ended up beyond where it stood the week before.</p>
+</details>
+<h2>How far to trust this</h2>
+<div class="prose">
+<p><b>How the questions were chosen.</b> The rule was written down and dated in our code before we looked at any question, and a program applied it. Of {{n_topic}} events about politics, elections, world affairs and the economy, {{n_free}} were free to use; the rest are reserved for other tests or had no final result. Only {{n_long}} of these had a deadline in our window and a price for at least 12 Mondays, and {{n_cand}} passed the rules on trading, movement and wording. Six had enough headlines. We wanted more than US politics, so we relaxed the limits for the empty places, in the order fixed beforehand. That added one question, on the EU. No question on world affairs or the economy got through.</p>
+<p><b>What was kept from the AI.</b> Every headline, price and past result carries the time at which it became known, and the program stops if one is not from before the date. We tested this by planting a headline, a price and a result from the future: none reached the AI, and each one was caught when we switched the time filter off. We also rebuilt 20 of the {{forecasts}} pages from a copy of the prices and results with everything later deleted, and they came out identical.</p>
+<p><b>What could still be wrong.</b></p>
+<ul>
+<li>We chose questions whose price moved a lot. {{yes_note}}</li>
+<li>The wording of a question is stored as it stood in December. If it was changed during the year, we would not notice.</li>
+<li>Only questions that stayed open for 12 weeks are here. One where the event came quickly is missing.</li>
+<li>The AI knows the world up to about early 2025. It can be out of date without knowing it.</li>
+<li>The search matches words. It misses stories that use other words, and it brings in some that do not belong.</li>
+<li>The same question asked twice gives different answers. On {{noise_dates}} dates we ran everything again: the two results were {{noise_mean}} apart on average and {{noise_max}} at most. A smaller weekly move means nothing.</li>
+</ul>
+<p>{{n_questions}} questions show how a forecast moves. They cannot show how good the forecaster is.</p>
+</div>
+<p class="note">Model: {{model}}, run on this PC. {{answers}} answers in all.{{failed}} Prices: Kalshi. Headlines: GDELT’s index of news pages, by the time a page was first seen. Design note: docs/method/TIME_MACHINE.md, branch time-machine.</p>
+</main>
+<script type="application/json" id="data">{{data}}</script>
+<script>
+{{js}}
+</script>
+</body>
+</html>

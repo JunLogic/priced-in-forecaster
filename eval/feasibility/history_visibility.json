@@ -1,0 +1,340 @@
+{
+ "note": "DESCRIPTIVE ONLY, not a gate. Train window only (D-32); val/dev/Nov/Dec not opened.",
+ "check": "2a history visibility",
+ "task_file": "train_masked.jsonl",
+ "n_tasks": 6000,
+ "horizon_days": [
+  7.0
+ ],
+ "seed": "none (exhaustive over all train tasks, deterministic)",
+ "conditions": {
+  "strict": "all context markets have a visible price at s",
+  "event": "the same-event context markets have a visible price at s",
+  "own": "no context condition"
+ },
+ "modes_in_train": [
+  "masked"
+ ],
+ "pm_db_sha256_before": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5",
+ "pm_db_sha256_after": "1add9857231e88d4a045a86ad362a73c11d434c39d2d476ed58e62aea8be8bf5",
+ "total_price_reads": 62146784,
+ "max_read_after_as_of": 0,
+ "elapsed_s": 155.0,
+ "table": {
+  "masked/ladder": {
+   "n": 1500,
+   "events": 151,
+   "pct_target_visible": 0.0,
+   "pct_target_any_history": 0.0,
+   "median_context": 35.0,
+   "median_same_event_visible": 5.0,
+   "pct_with_visible_sibling": 100.0,
+   "target_usable_strict": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_strict": {
+    "pct_ge1": 28.2,
+    "pct_ge3": 22.9,
+    "best_sibling_usable": {
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 21.0
+    }
+   },
+   "target_usable_event": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_event": {
+    "pct_ge1": 59.4,
+    "pct_ge3": 39.4,
+    "best_sibling_usable": {
+     "median": 11.0,
+     "p10": 0.0,
+     "p90": 101.0
+    }
+   },
+   "target_usable_own": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_own": {
+    "pct_ge1": 79.5,
+    "pct_ge3": 50.6,
+    "best_sibling_usable": {
+     "median": 38.5,
+     "p10": 0.0,
+     "p90": 189.20000000000027
+    }
+   }
+  },
+  "masked/siblings": {
+   "n": 1500,
+   "events": 116,
+   "pct_target_visible": 0.0,
+   "pct_target_any_history": 0.0,
+   "median_context": 40.0,
+   "median_same_event_visible": 10.0,
+   "pct_with_visible_sibling": 100.0,
+   "target_usable_strict": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_strict": {
+    "pct_ge1": 52.2,
+    "pct_ge3": 47.6,
+    "best_sibling_usable": {
+     "median": 5.0,
+     "p10": 0.0,
+     "p90": 51.0
+    }
+   },
+   "target_usable_event": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_event": {
+    "pct_ge1": 78.7,
+    "pct_ge3": 72.5,
+    "best_sibling_usable": {
+     "median": 35.0,
+     "p10": 0.0,
+     "p90": 150.10000000000014
+    }
+   },
+   "target_usable_own": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_own": {
+    "pct_ge1": 83.1,
+    "pct_ge3": 76.9,
+    "best_sibling_usable": {
+     "median": 51.0,
+     "p10": 0.0,
+     "p90": 225.10000000000014
+    }
+   }
+  },
+  "masked/isolated": {
+   "n": 1500,
+   "events": 147,
+   "pct_target_visible": 0.0,
+   "pct_target_any_history": 0.0,
+   "median_context": 30.0,
+   "median_same_event_visible": 0.0,
+   "pct_with_visible_sibling": 0.0,
+   "target_usable_strict": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_strict": {
+    "pct_ge1": 0.0,
+    "pct_ge3": 0.0,
+    "best_sibling_usable": {
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 0.0
+    }
+   },
+   "target_usable_event": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_event": {
+    "pct_ge1": 0.0,
+    "pct_ge3": 0.0,
+    "best_sibling_usable": {
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 0.0
+    }
+   },
+   "target_usable_own": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_own": {
+    "pct_ge1": 0.0,
+    "pct_ge3": 0.0,
+    "best_sibling_usable": {
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 0.0
+    }
+   }
+  },
+  "masked/hidden-event": {
+   "n": 1500,
+   "events": 230,
+   "pct_target_visible": 0.0,
+   "pct_target_any_history": 0.0,
+   "median_context": 30.0,
+   "median_same_event_visible": 0.0,
+   "pct_with_visible_sibling": 0.0,
+   "target_usable_strict": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_strict": {
+    "pct_ge1": 0.0,
+    "pct_ge3": 0.0,
+    "best_sibling_usable": {
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 0.0
+    }
+   },
+   "target_usable_event": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_event": {
+    "pct_ge1": 0.0,
+    "pct_ge3": 0.0,
+    "best_sibling_usable": {
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 0.0
+    }
+   },
+   "target_usable_own": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_own": {
+    "pct_ge1": 0.0,
+    "pct_ge3": 0.0,
+    "best_sibling_usable": {
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 0.0
+    }
+   }
+  },
+  "masked/all": {
+   "n": 6000,
+   "events": 314,
+   "pct_target_visible": 0.0,
+   "pct_target_any_history": 0.0,
+   "median_context": 30.0,
+   "median_same_event_visible": 0.5,
+   "pct_with_visible_sibling": 50.0,
+   "target_usable_strict": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_strict": {
+    "pct_ge1": 20.1,
+    "pct_ge3": 17.6,
+    "best_sibling_usable": {
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 19.0
+    }
+   },
+   "target_usable_event": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_event": {
+    "pct_ge1": 34.5,
+    "pct_ge3": 28.0,
+    "best_sibling_usable": {
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 80.0
+    }
+   },
+   "target_usable_own": {
+    "median": 0.0,
+    "p10": 0.0,
+    "p90": 0.0,
+    "pct_ge5": 0.0,
+    "pct_ge10": 0.0
+   },
+   "sibling_proxy_own": {
+    "pct_ge1": 40.7,
+    "pct_ge3": 31.9,
+    "best_sibling_usable": {
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 150.0
+    }
+   }
+  },
+  "forecast/ladder": {
+   "n": 0
+  },
+  "forecast/siblings": {
+   "n": 0
+  },
+  "forecast/isolated": {
+   "n": 0
+  },
+  "forecast/hidden-event": {
+   "n": 0
+  },
+  "forecast/all": {
+   "n": 0
+  },
+  "resolve/ladder": {
+   "n": 0
+  },
+  "resolve/siblings": {
+   "n": 0
+  },
+  "resolve/isolated": {
+   "n": 0
+  },
+  "resolve/hidden-event": {
+   "n": 0
+  },
+  "resolve/all": {
+   "n": 0
+  }
+ }
+}

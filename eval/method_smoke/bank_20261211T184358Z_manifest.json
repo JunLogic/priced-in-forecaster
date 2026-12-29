@@ -1,0 +1,292 @@
+{
+ "as_of": 1797014638,
+ "as_of_utc": "2026-12-11T18:43:58+00:00",
+ "bank_check": {
+  "by_mode": {
+   "forecast": {
+    "events": 30,
+    "strata": {
+     "thin": 40
+    },
+    "tasks": 40
+   },
+   "hidden_price": {
+    "events": 29,
+    "strata": {
+     "liquid": 40
+    },
+    "tasks": 40
+   },
+   "stale_anchor": {
+    "events": 18,
+    "strata": {
+     "liquid": 24
+    },
+    "tasks": 24
+   }
+  },
+  "d54_guard": "passed",
+  "ok": true,
+  "targets": 104,
+  "tasks": 104
+ },
+ "bank_id": "20261211T184358Z",
+ "bank_version": "bank-v0.2",
+ "chain": {
+  "appended": 104,
+  "path": "runs\\method\\chain\\snapshots.jsonl",
+  "verify": {
+   "head": "4F686163C1AA49F207FC442A9E2A793384CACC0011F0F5B263AF86B70EAF5582",
+   "kinds": {
+    "snapshot": 208
+   },
+   "ok": true,
+   "path": "runs\\method\\chain\\snapshots.jsonl",
+   "rows": 208,
+   "seq": 208
+  }
+ },
+ "command": "sample --seed 20261212 --out runs/method/bank --chain runs/method/chain/snapshots.jsonl",
+ "d54_guard": "passed",
+ "distribution_after_filter": {
+  "n_events": 9182,
+  "n_markets": 28573,
+  "open_interest": {
+   "n": 28573,
+   "p10": 0.0,
+   "p25": 0.0,
+   "p50": 0.0,
+   "p75": 66.01,
+   "p90": 1050.934,
+   "p95": 2795.62,
+   "p99": 21602.8744,
+   "zero_frac": 0.6566
+  },
+  "spread": {
+   "both_sides_frac": 0.9807,
+   "n": 28022,
+   "p10": 0.02,
+   "p25": 0.05,
+   "p50": 0.05,
+   "p75": 0.09,
+   "p90": 0.09,
+   "p95": 0.1,
+   "p99": 0.18,
+   "zero_frac": 0.0
+  },
+  "strata": {
+   "liquid": {
+    "events": 126,
+    "markets": 252
+   },
+   "middle": {
+    "events": 214,
+    "markets": 311
+   },
+   "no_price": {
+    "events": 0,
+    "markets": 0
+   },
+   "thin": {
+    "events": 1485,
+    "markets": 3369
+   },
+   "untraded": {
+    "events": 8396,
+    "markets": 24641
+   }
+  },
+  "volume": {
+   "n": 28573,
+   "p10": 0.0,
+   "p25": 0.0,
+   "p50": 0.0,
+   "p75": 100.0,
+   "p90": 1899.412,
+   "p95": 6533.428,
+   "p99": 53550.346,
+   "zero_frac": 0.6499
+  },
+  "volume_24h": {
+   "n": 28573,
+   "p10": 0.0,
+   "p25": 0.0,
+   "p50": 0.0,
+   "p75": 0.0,
+   "p90": 6.558,
+   "p95": 150.0,
+   "p99": 2792.1312,
+   "zero_frac": 0.8783
+  }
+ },
+ "distribution_all_priced_in_scope": {
+  "n_events": 10231,
+  "n_markets": 42513,
+  "open_interest": {
+   "n": 42513,
+   "p10": 0.0,
+   "p25": 0.0,
+   "p50": 0.0,
+   "p75": 175.94,
+   "p90": 1975.486,
+   "p95": 6303.764,
+   "p99": 75344.3136,
+   "zero_frac": 0.6254
+  },
+  "spread": {
+   "both_sides_frac": 0.851,
+   "n": 36179,
+   "p10": 0.01,
+   "p25": 0.04,
+   "p50": 0.05,
+   "p75": 0.09,
+   "p90": 0.1,
+   "p95": 0.19,
+   "p99": 0.98,
+   "zero_frac": 0.0
+  },
+  "strata": {
+   "liquid": {
+    "events": 302,
+    "markets": 865
+   },
+   "middle": {
+    "events": 413,
+    "markets": 789
+   },
+   "no_price": {
+    "events": 0,
+    "markets": 0
+   },
+   "thin": {
+    "events": 2080,
+    "markets": 5862
+   },
+   "untraded": {
+    "events": 9125,
+    "markets": 34997
+   }
+  },
+  "thresholds": {
+   "LIQUID_MAX_SPREAD": 0.03,
+   "LIQUID_MIN_OI": 5000,
+   "LIQUID_MIN_VOLUME": 50000,
+   "PRICE_BAND": [
+    0.03,
+    0.97
+   ],
+   "THIN_MAX_OI": 2000,
+   "THIN_MAX_VOLUME": 20000,
+   "THIN_MIN_SPREAD": 0.05,
+   "THIN_MIN_VOLUME": 1000
+  },
+  "volume": {
+   "n": 42513,
+   "p10": 0.0,
+   "p25": 0.0,
+   "p50": 0.0,
+   "p75": 226.07,
+   "p90": 4322.368,
+   "p95": 15839.872,
+   "p99": 173526.11,
+   "zero_frac": 0.6196
+  },
+  "volume_24h": {
+   "n": 42513,
+   "p10": 0.0,
+   "p25": 0.0,
+   "p50": 0.0,
+   "p75": 0.0,
+   "p90": 23.0,
+   "p95": 296.79,
+   "p99": 5135.098,
+   "zero_frac": 0.8606
+  }
+ },
+ "draw": {
+  "forecast": {
+   "events": 30,
+   "shortfall": 0,
+   "tasks": 40,
+   "wanted": 40
+  },
+  "hidden_price": {
+   "events": 29,
+   "shortfall": 0,
+   "tasks": 40,
+   "wanted": 40
+  },
+  "stale_anchor": {
+   "anchor_errors": 0,
+   "anchor_missing": 0,
+   "anchor_requests": 24,
+   "events": 18,
+   "k_counts": {
+    "3": 9,
+    "5": 10,
+    "7": 5
+   },
+   "shortfall": 0,
+   "tasks": 24,
+   "wanted": 24
+  }
+ },
+ "family_relations_of_tasks": {
+  "ladder_above": 23,
+  "ladder_below": 19,
+  "mutually_exclusive": 40,
+  "none": 11,
+  "other": 11
+ },
+ "files": {
+  "targets/targets.jsonl": "F41A9ED15499FA77FE485B66F081FF3B718D0FDDCAB63E5B8286FE9249E8A286",
+  "tasks/forecast.jsonl": "0E4FA8DF0F6777BED0F647C4C850B7F2CA9E73E03F475B875651F54853841C96",
+  "tasks/hidden_price.jsonl": "ABE83AC6496F09CE9DB42F2032B254FC9496019EC06809200AF8CCE5106D6C35",
+  "tasks/stale_anchor.jsonl": "BEAA5DE51BF3CBDAC791089A40160E726D048D27D4BE038B89787785332400FC"
+ },
+ "filter": {
+  "d54_excluded": 3830,
+  "kept": 28573,
+  "out_of_band": 10067,
+  "priced_in_scope": 42513,
+  "sports_fallback": 43,
+  "sports_reasons": {
+   "keyword:football": 1,
+   "keyword:golf": 17,
+   "keyword:mls": 1,
+   "keyword:ufc": 1,
+   "ticker": 23
+  },
+  "wording_links_market_site": 0
+ },
+ "per_event": 2,
+ "pull": {
+  "api": "https://api.elections.kalshi.com/trade-api/v2",
+  "events": 18840,
+  "markets": 165021,
+  "no_price": 7672,
+  "not_binary_or_not_open": 4518,
+  "out_of_scope": 110318,
+  "pages": 95,
+  "priced_in_scope_markets": 42513,
+  "seconds": 109.4,
+  "series_listed": 17878
+ },
+ "purpose": "evaluation only (live questions after 2026-12-01: never training data, D-49)",
+ "raw_files": 120,
+ "raw_manifest_sha256": "839EAFC7A0988E7020B7FBA36FC5F506EDCE5B3946DDBC335C503388006B7BE1",
+ "seed": 20261212,
+ "thresholds": {
+  "LIQUID_MAX_SPREAD": 0.03,
+  "LIQUID_MIN_OI": 5000,
+  "LIQUID_MIN_VOLUME": 50000,
+  "PRICE_BAND": [
+   0.03,
+   0.97
+  ],
+  "THIN_MAX_OI": 2000,
+  "THIN_MAX_VOLUME": 20000,
+  "THIN_MIN_SPREAD": 0.05,
+  "THIN_MIN_VOLUME": 1000
+ }
+}

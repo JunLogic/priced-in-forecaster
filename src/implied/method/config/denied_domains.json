@@ -1,0 +1,108 @@
+{
+  "version": "denied-domains-v0.3",
+  "about": "Market, betting-odds, implied-probability and forecast-aggregator sites an agent must not use in hidden_price and stale_anchor mode (DESIGN_method_v0.md signal 1 leakage policy). ONE list for every runner and for the leak scanner: runners/frontier.py turns it into Claude Code permission rules (--disallowedTools WebFetch(domain:D), WebFetch(domain:*.D) and Bash(*D*)), runners/local.py's fetch_url refuses it, the M4 leak scanner flags it. 'domains': registrable domains, grouped; a domain covers its subdomains. 'hosts': extra hosts spelled out (API hosts, and hosts outside the domains). 'url_patterns': lower-case substrings of a URL that mark an implied-probability page on an otherwise allowed site (Claude Code cannot filter a path, so the frontier runner cannot block them up front; local.py refuses them and the scanner flags them). WebSearch cannot be filtered by domain (see docs/method/RUNNERS.md). v0.3 (M3-S4): 'price_aggregators' (sites that show CURRENT market prices, and futuresearch.ai, which publishes AI forecasts of single Kalshi markets) are denied in forecast mode too, like 'prediction_markets'. A Google Translate proxy host (kalshi-com.translate.goog) and a denied host at the end of a proxy path (r.jina.ai/kalshi.com) are matched by ONE function, runners/denylist.py:match_url, which the leak scanner uses as well.",
+  "domains": {
+    "prediction_markets": [
+      "kalshi.com",
+      "polymarket.com",
+      "predictit.org",
+      "manifold.markets",
+      "insightprediction.com",
+      "smarkets.com",
+      "betfair.com",
+      "forecastex.com",
+      "limitless.exchange",
+      "myriad.markets",
+      "novig.us",
+      "prophetx.co",
+      "sporttrade.com",
+      "polymarket.us",
+      "robinhood.com",
+      "futuur.com"
+    ],
+    "aggregators": [
+      "metaculus.com",
+      "goodjudgment.com",
+      "gjopen.com",
+      "hypermind.com",
+      "infer-pub.com",
+      "predictionbook.com"
+    ],
+    "price_aggregators": [
+      "electionbettingodds.com",
+      "polymarketanalytics.com",
+      "kalshidata.com",
+      "oddpool.com",
+      "predictionhunt.com",
+      "futuresearch.ai"
+    ],
+    "sportsbooks": [
+      "draftkings.com",
+      "fanduel.com",
+      "betmgm.com",
+      "caesars.com",
+      "bet365.com",
+      "williamhill.com",
+      "paddypower.com",
+      "ladbrokes.com",
+      "ladbrokes.com.au",
+      "pinnacle.com",
+      "bovada.lv",
+      "betonline.ag",
+      "unibet.com",
+      "pointsbet.com",
+      "sportsbet.com.au",
+      "tab.com.au",
+      "betway.com",
+      "fanatics.com"
+    ],
+    "odds_sites": [
+      "oddschecker.com",
+      "oddsshark.com",
+      "oddsportal.com",
+      "vegasinsider.com",
+      "actionnetwork.com",
+      "covers.com",
+      "sportsbookreview.com",
+      "bettingpros.com",
+      "thelines.com",
+      "oddsjam.com",
+      "oddstrader.com"
+    ],
+    "implied_probabilities": [
+      "cmegroup.com",
+      "rateprobability.com"
+    ]
+  },
+  "hosts": [
+    "api.elections.kalshi.com",
+    "trading-api.kalshi.com",
+    "demo-api.kalshi.co",
+    "gamma-api.polymarket.com",
+    "clob.polymarket.com",
+    "data-api.polymarket.com",
+    "strapi-matic.poly.market",
+    "www.predictit.org",
+    "api.manifold.markets",
+    "sportsbook.draftkings.com",
+    "sportsbook.fanduel.com",
+    "sports.betmgm.com",
+    "sportsbook.caesars.com"
+  ],
+  "url_patterns": [
+    "fedwatch",
+    "fed-rate-monitor",
+    "market-probability-tracker",
+    "/prediction-markets/",
+    "/betting-odds"
+  ],
+  "bash_network_commands": [
+    "curl",
+    "curl.exe",
+    "wget",
+    "Invoke-WebRequest",
+    "iwr",
+    "Invoke-RestMethod",
+    "irm"
+  ]
+}

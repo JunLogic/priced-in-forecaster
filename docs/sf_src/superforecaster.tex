@@ -1,0 +1,540 @@
+\documentclass[11pt,a4paper]{article}
+% Compile with xelatex (twice).
+\usepackage[a4paper,top=2.3cm,bottom=2.4cm,left=2.4cm,right=2.4cm,headheight=14pt]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{unicode-math}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Inter}[Scale=0.88]
+\setmonofont{DejaVu Sans Mono}[Scale=0.80]
+\setmathfont{Latin Modern Math}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{booktabs,tabularx,longtable,array,multirow}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds,calc}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[most]{tcolorbox}
+\usepackage{xurl}
+\usepackage[section]{placeins}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{ink}{HTML}{1F2937}
+\definecolor{accent}{HTML}{1D4ED8}
+\definecolor{muted}{HTML}{6B7280}
+\definecolor{rule}{HTML}{D1D5DB}
+\definecolor{okgreen}{HTML}{047857}
+\definecolor{warnamber}{HTML}{B45309}
+\definecolor{propgrey}{HTML}{6B7280}
+\definecolor{boxbg}{HTML}{F3F4F6}
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{R}[1]{>{\raggedright\arraybackslash}p{#1}}
+\urlstyle{tt}
+
+\titleformat{\section}{\sffamily\Large\bfseries\color{ink}}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{ink}}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\sffamily\normalsize\bfseries\color{ink}}{\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{1.6em}{0.7em}
+\titlespacing*{\subsection}{0pt}{1.2em}{0.5em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted} Superforecaster engine: specification}
+\fancyhead[R]{\sffamily\footnotesize\color{muted} v\specversion\ \textbullet\ \specdate}
+\fancyfoot[C]{\sffamily\footnotesize\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rule}\leaders\hrule height \headrulewidth\hfill}}
+\setlist{itemsep=0.25em,topsep=0.4em,leftmargin=1.4em}
+\captionsetup{font={small,sf},labelfont={bf},labelsep=period}
+\setlength{\parskip}{0.35em}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2.5em}
+
+\newcommand{\vcell}[2]{\begin{tabular}[t]{@{}l@{}}#1\\[-1pt]{\scriptsize\color{muted}#2}\end{tabular}}
+\newtheorem{proposition}{Proposition}
+\newtheorem{definition}{Definition}
+\newcommand{\specversion}{0.1}
+\newcommand{\specdate}{12 November 2026}
+\input{results_sf.tex}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\logit}{\operatorname{logit}}
+\newcommand{\KL}{\operatorname{KL}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\impl}{\textsf{\small\textcolor{okgreen}{\textbf{[implemented]}}}}
+\newcommand{\smoke}{\textsf{\small\textcolor{warnamber}{\textbf{[smoke-tested on CPU]}}}}
+\newcommand{\prop}{\textsf{\small\textcolor{propgrey}{\textbf{[proposed]}}}}
+\newtcolorbox{keybox}[1][]{enhanced,breakable,colback=boxbg,colframe=boxbg,boxrule=0pt,arc=2pt,left=8pt,right=8pt,top=6pt,bottom=6pt,fontupper=\small,#1}
+\newtcolorbox{warnbox}[1][]{enhanced,breakable,colback=warnamber!6,colframe=warnamber!50,boxrule=0.4pt,arc=2pt,left=8pt,right=8pt,top=6pt,bottom=6pt,fontupper=\small,#1}
+\lstdefinestyle{json}{basicstyle=\ttfamily\footnotesize,columns=fullflexible,breaklines=true,frame=single,rulecolor=\color{rule},backgroundcolor=\color{boxbg},xleftmargin=4pt,xrightmargin=4pt,showstringspaces=false}
+
+\begin{document}
+
+%================================================================ title
+\begin{titlepage}
+\vspace*{2.2cm}
+{\sffamily\color{muted}\small TECHNICAL SPECIFICATION \textbullet\ VERSION \specversion\ \textbullet\ COMPANION TO \textsc{implied} v1.0}\par
+\vspace{0.6cm}
+{\sffamily\bfseries\fontsize{32}{36}\selectfont\color{ink} The Superforecaster Engine}\par
+\vspace{0.3cm}
+{\sffamily\Large\color{ink} A model that builds forecasting models from market prices,\\ trained by reinforcement learning}\par
+\vspace{1.2cm}
+\begin{minipage}{0.88\textwidth}
+\large
+A ``parent'' language model reads a question and every related market, then writes a small
+forecasting model: which markets to use, how to organise them, and which family of model to fit.
+A program runs that model on the data and scores it. The parent is trained by reinforcement learning on
+two signals: tens of thousands of historical market prices (dense, available today) and resolved outcomes
+(sparse, the only signal that can beat the crowd). The aim is one tool that serves traders, fintech
+builders and diplomats: accurate, auditable probabilities for questions with and without a market.
+\end{minipage}
+\vfill
+{\sffamily\small\color{ink}
+\begin{tabular}{@{}ll@{}}
+Author & Arjun Kapoor \\
+Date & \specdate \\
+Status & Design plus working training stack; real-data gate results in Section~\ref{sec:results} \\
+Code & \code{implied.forecaster} (package v0.2.0, accompanying ZIP)
+\end{tabular}}
+\par\vspace{0.8cm}
+{\footnotesize\color{muted} Market data in Section~\ref{sec:results} are real Polymarket prices downloaded through its public API. Nothing here is investment advice.}
+\end{titlepage}
+
+%================================================================ summary
+\section*{Executive summary}
+\addcontentsline{toc}{section}{Executive summary}
+
+\textbf{The idea.} Model fitting is a craft full of discretionary choices: inputs, transformations,
+model family, how much to trust each source. The engine gives those choices to a \emph{parent model}
+and trains it to make good ones. The parent never outputs a probability directly. It outputs a
+\emph{model spec}, a short JSON program in a small, safe modelling language. An executor runs the spec
+on market data, so every number stays auditable.
+
+\textbf{The training signal.} The engine uses three tasks:
+\begin{enumerate}
+\item \textbf{Masked markets.} Hide one market and predict its price from all the others. Every
+market, every day, gives a free label. This is the skill that transfers to questions with no market.
+\item \textbf{Forecast.} With the target's own history visible, predict its price a week ahead.
+Beating ``no change'' here is the only way price prediction earns money.
+\item \textbf{Resolve.} Predict the final outcome of resolved markets, with the market price as the
+baseline. This is the only reward that can push the model past the crowd.
+\end{enumerate}
+
+\textbf{Siblings are the source of truth.} Polymarket lists date ladders (``Hormuz traffic normal by
+November 30 / December 31'') and threshold ladders (``gold hits \$6{,}000 / \$8{,}000''). The engine fits
+these ladders explicitly. For date ladders it interpolates the cumulative hazard, the same idea as
+building a credit curve from CDS quotes. Siblings are \emph{used}, never banned. Training and
+evaluation are \emph{stratified}, so the model must also learn to forecast when no sibling exists.
+
+\textbf{What the evidence says so far} (Section~\ref{sec:results}). \RESULTSUMMARY
+
+\textbf{What is built.} Task generation from real Polymarket history, a leak-proof data view, a
+ten-family model-spec language, an executor with fitted families, ladder fitting, rewards, heuristic,
+random and LLM policies, the best-of-N go/no-go harness, an expert-iteration warm start, and GRPO
+training through TRL with hardware presets from MacBook to RTX 3080 to rented GPUs. 27 new tests pass (103 in the package).
+The training loop was smoke-tested end to end on CPU. GPU runs are the next step on your machine.
+
+\tableofcontents
+\newpage
+
+%================================================================ 1
+\section{What changed from the original concept}\label{sec:changes}
+
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}R{3.6cm} Y Y@{}}
+\toprule
+\textbf{Topic} & \textbf{Implied v1.0 (October)} & \textbf{Superforecaster (this document)}\\
+\midrule
+Who builds the model & An LLM writes one plan; a human can edit it & A parent model trained by RL writes model specs\\
+Training signal & Proposed: learn weights from resolved outcomes (too sparse) & Dense: masked and forecast prices on full history. Sparse: resolution, as a later stage\\
+Model space & Logic constraints plus a logistic structural model & Ten families: ladder, partition, logic, linear, copy, prior, blend, ridge, ensemble, no change\\
+Siblings & One input among many & The primary evidence, fitted as monotone ladders; results reported separately by stratum\\
+Evaluation & Price-path $R^2$ (E1), outcome backtest (E2) & Best-of-N gate with honest selection and null headroom, then GRPO\\
+Hardware & Any laptop & Presets: Mac (4B), RTX 3080 (8B QLoRA; 14B inference), rented GPU (14B)\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+The exact layer of \textsc{implied} (bounds, coherence, maximum entropy) is unchanged. The parent can
+call it through the \code{logic} family, and it remains the right tool when a question has an exact
+logical decomposition.
+
+%================================================================ 2
+\section{Objective: what ``better than any human'' would mean}\label{sec:objective}
+The claim splits into four levels of increasing difficulty. Each needs a different test.
+
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}R{3.2cm} Y Y@{}}
+\toprule
+\textbf{Level} & \textbf{Test} & \textbf{What it proves}\\
+\midrule
+L1. Match the crowd & Masked prices: predict a hidden market's price from the others & The engine can produce a crowd-quality number where no market exists (the diplomat use case)\\
+L2. Predict moves & Forecast mode: beat ``no change'' a week ahead, after costs & Trading edge on Polymarket\\
+L3. Beat the crowd & Resolve mode: lower log loss than the market price on outcomes & Information the market has not priced\\
+L4. Beat the best humans & Live, pre-registered questions on ForecastBench or Metaculus against superforecasters & The headline claim\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{warnbox}
+Matching today's price within 2--3\% (L1) earns nothing by itself, because the market already
+\emph{is} today's price. L1 is valuable for questions \emph{without} a market. Money requires L2 or L3.
+Proposition~\ref{prop:martingale} makes this precise.
+\end{warnbox}
+
+\textbf{Superforecaster habits as design requirements.} Tetlock's Good Judgment research found that
+the best human forecasters start from base rates, break questions into parts, update often in small
+steps, and aggregate other views \cite{tetlock2015,mellers2014}. Each habit maps to a part of the
+engine. Base rates map to the \code{prior} family and calibration. Breaking questions into parts maps to
+specs with several inputs and logic. Updating maps to daily re-running. Aggregation maps to markets as
+the crowd and to ensembles.
+
+%================================================================ 3
+\section{Architecture}\label{sec:arch}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+  node distance=0.5cm and 0.45cm,
+  box/.style={draw=ink!70,rounded corners=2pt,fill=white,minimum height=1.05cm,align=center,font=\sffamily\scriptsize,text width=2.5cm},
+  store/.style={draw=accent!70,fill=accent!6,rounded corners=2pt,minimum height=0.9cm,align=center,font=\sffamily\scriptsize,text width=2.5cm},
+  hot/.style={draw=okgreen!80,fill=okgreen!7,rounded corners=2pt,minimum height=1.05cm,align=center,font=\sffamily\scriptsize,text width=2.5cm},
+  arr/.style={-{Stealth[length=2.2mm]},draw=ink!70,thick}]
+\node[store] (db) {\textbf{Market history}\\Polymarket events, daily prices};
+\node[box,right=of db] (task) {\textbf{Task sampler}\\target, date, mode, stratum, hidden set};
+\node[box,right=of task] (ctx) {\textbf{Context}\\target text + up to 30 markets open at $t$ (via View)};
+\node[hot,right=of ctx] (parent) {\textbf{Parent model}\\writes a model spec (JSON)};
+\node[box,below=1.0cm of parent] (exec) {\textbf{Executor}\\validates, fits, predicts; reads only through View};
+\node[box,left=of exec] (reward) {\textbf{Reward}\\KL(baseline) $-$ KL(model)};
+\node[box,left=of reward] (grpo) {\textbf{GRPO update}\\group-relative advantages};
+\node[store,left=of grpo] (truth) {\textbf{Truth}\\price at $t+h$ or outcome (hidden)};
+\draw[arr] (db)--(task); \draw[arr] (task)--(ctx); \draw[arr] (ctx)--(parent); \draw[arr] (parent)--(exec);
+\draw[arr] (exec)--(reward); \draw[arr] (reward)--(grpo); \draw[arr] (truth)--(grpo);
+\draw[arr,dashed,draw=okgreen] (grpo.north) to[out=60,in=-120] node[pos=0.35,left,font=\sffamily\scriptsize,text=okgreen]{update weights} (parent.south west);
+\draw[arr,dashed] (db.south) -- (truth.north);
+\end{tikzpicture}
+\caption{Training loop. Solid arrows run for every sample; the dashed green arrow is the learning
+update. The View object enforces that nothing after $t$, and no hidden market, is ever readable.}
+\label{fig:loop}
+\end{figure}
+
+\textbf{Leakage is prevented by construction.} Every price the executor reads goes through a
+\code{View} with an as-of time and a hidden set. Asking for a later price, or for a hidden market,
+raises \code{LeakError} rather than returning a value, so a leakage bug fails loudly instead of
+inflating scores. Fitted families train only on pairs $(s, s+h)$ with $s+h\le t$.
+
+\textbf{Why a modelling language, not free code.} The parent writes specs in a ten-family language
+(Table~\ref{tab:families}) rather than arbitrary Python, for four reasons: (i) the executor can
+guarantee no look-ahead; (ii) every spec is cheap to run, which matters when RL needs millions of
+evaluations; (iii) small models write valid JSON far more reliably than valid code; (iv) a spec is a
+readable audit trail for a policy reader. Free-form code (FunSearch style \cite{funsearch2024}) is a
+later extension, once the language is the bottleneck.
+
+\begin{table}[H]
+\small
+\begin{tabularx}{\textwidth}{@{}l Y l@{}}
+\toprule
+\textbf{Family} & \textbf{Model} & \textbf{Needs target history}\\
+\midrule
+\code{ladder} & Monotone fit over same-question siblings (dates or thresholds), read off the target's key & no\\
+\code{partition} & $p = 1-\sum_i p_i$ over mutually exclusive outcomes (or a share of the residual) & no\\
+\code{logic} & Maximum-entropy $\Prob(\text{formula})$ over priced atoms with hard constraints (\textsc{implied} v1) & no\\
+\code{linear} & $\logit p = b + \sum_i w_i \logit p_i$, weights chosen by the parent & no\\
+\code{copy} & One market's price, or its complement & no\\
+\code{prior} & A base rate & no\\
+\code{ensemble} & Weighted logit average of component specs & no\\
+\code{nochange} & The target's current price (the martingale forecast) & yes\\
+\code{blend} & $\logit p = \logit p_T + \kappa(\logit a - \logit p_T)$ towards anchor $a$; $\kappa$ fitted on the target's past & yes\\
+\code{ridge} & Ridge regression of the target's $h$-day logit change on input gaps and momentum, fitted on its past & yes\\
+\bottomrule
+\end{tabularx}
+\caption{The model-spec language. Any spec can add \code{shrink} to pull the forecast towards 50\%.}
+\label{tab:families}
+\end{table}
+
+%================================================================ 4
+\section{Tasks}\label{sec:tasks}
+\begin{definition}[Task]
+A task is $(X, t, h, \text{mode}, \mathcal{H})$: target market $X$, as-of time $t$, horizon $h$, a mode, and
+a hidden set $\mathcal{H}$. The policy sees the text of $X$ and prices up to $t$ of every market open at
+$t$ outside $\mathcal{H}$, plus $X$'s own history in forecast and resolve modes. The truth is
+$y = p_X(t+h)$ (masked, forecast) or the 0/1 outcome (resolve).
+\end{definition}
+
+\textbf{Sampling.} Markets are drawn uniformly. The date $t$ is drawn uniformly over the window
+where the market has at least 14 days of history and does not close before $t+h+3$ days. Tasks
+whose price at $t$ is outside $[0.03, 0.97]$ are skipped: near-certain markets carry no learning
+signal and would dominate the average.
+
+\textbf{Strata.} Each task is labelled \emph{ladder} (same-event siblings sharing the title template
+and differing in one date or number), \emph{siblings} (same event, not a ladder, e.g. candidate
+fields), \emph{isolated} (no same-event siblings), or \emph{hidden-event} (siblings exist but are
+hidden, which forces cross-event reasoning). Results are always reported per stratum. Optional quotas
+balance strata, so near-duplicate-rich ladders cannot dominate training.
+
+\textbf{Curriculum.} Training moves from ladders (interpolation), to siblings, to hidden-event tasks
+(no close neighbours). The last is the regime of the questions the user actually cares about,
+which have no market of their own.
+
+%================================================================ 5
+\section{Mathematics}\label{sec:math}
+
+\subsection{Sibling ladders}
+\begin{proposition}[Date ladders]\label{prop:hazard}
+Let $\tau$ be the event time and $P(T) = \Prob(\tau\le T\mid\tau>t)$ the price of ``by $T$''. Write
+$H(T) = -\log(1-P(T))$ for the cumulative hazard. Then $H$ is non-decreasing with $H(t)=0$. If the
+hazard rate is constant between two rungs $T_1<T_2$, then $H$ is linear on $[T_1,T_2]$, so
+\[
+P(T) = 1-\exp\!\Bigl(-\bigl[H(T_1) + \tfrac{T-T_1}{T_2-T_1}\bigl(H(T_2)-H(T_1)\bigr)\bigr]\Bigr).
+\]
+\end{proposition}
+\begin{proof}
+$1-P(T)=\Prob(\tau>T\mid\tau>t)=\exp(-\int_t^T\lambda(s)\,ds)$, so $H(T)=\int_t^T\lambda$. That is
+non-decreasing because $\lambda\ge0$, and linear wherever $\lambda$ is constant.
+\end{proof}
+The executor repairs any monotonicity violations with isotonic regression on $H$, anchors $H(t)=0$,
+interpolates linearly, and extrapolates beyond the last rung at the last segment's hazard. Interpolation
+is exact under piecewise-constant hazards (unit-tested). This is how a credit desk bootstraps a
+default curve from CDS quotes. A ladder whose later rung is priced below an earlier one, by more than
+the spread, is a direct arbitrage. The engine reports such violations
+(\code{date\_ladder\_violations}).
+
+\textbf{Threshold ladders} (``hit \$6{,}000'', ``above 105'') are monotone in the threshold:
+decreasing for ``above'' and ``hit (high)'', increasing for ``below'' and ``dip (low)''. The engine fits
+isotonic regression in logit space and interpolates linearly. Beyond the range it extrapolates at
+half the last slope. The parser finds which number \emph{varies} across siblings, so a title like
+``Bitcoin above \$150k by December 31'' ladders on the price, not the date.
+
+\subsection{Loss and reward}
+For a truth $y\in[0,1]$ (a price or an outcome) and prediction $q$, the loss is
+\[
+\KL(y\,\|\,q) = y\log\tfrac{y}{q} + (1-y)\log\tfrac{1-y}{1-q},
+\]
+which equals log loss for 0/1 truths. It is a strictly proper scoring rule for soft labels and
+punishes confident tail misses: predicting 0.2\% for an event priced at 2\% costs far more than
+predicting 52\% for one at 50\%. The reward for a valid spec is
+\[
+r = \operatorname{clip}\bigl(\KL(y\|q_\text{base}) - \KL(y\|q),\,-1,\,1\bigr) - c\cdot\max(0, n_\text{inputs}-6),
+\]
+with $c=0.002$; invalid or crashing specs get $-1$. Baselines are the nearest market by text
+(masked), no change (forecast), and the market price (resolve).
+
+\begin{proposition}[Price matching earns nothing on a martingale]\label{prop:martingale}
+If the target's price is a martingale with respect to public information $\mathcal{F}_t$, then
+among all $\mathcal{F}_t$-measurable forecasts, $q=p_t$ minimises $\E[\KL(p_{t+h}\|q)\mid\mathcal{F}_t]$.
+So the expected forecast-mode reward of any public-information model is $\le 0$.
+\end{proposition}
+\begin{proof}
+$\E[\KL(y\|q)] = \E[y\log y+(1-y)\log(1-y)] - \E[y]\log q - (1-\E[y])\log(1-q)$. The $q$-dependent part
+is the cross-entropy of a Bernoulli$(\E y)$, minimised at $q=\E[y\mid\mathcal F_t]=p_t$.
+\end{proof}
+So a positive forecast-mode reward is direct evidence of market \emph{inefficiency}: stale prices,
+slow sibling arbitrage, or thin books. That is exactly the edge a trader needs. For masked tasks the
+optimal forecast is $\E[p_X(t+h)\mid\mathcal F_t^{-X}]$, the conditional expectation given every
+\emph{other} market. Learning that conditional expectation is the transferable skill.
+
+\subsection{Learning: expert iteration, then GRPO}
+\textbf{Warm start (expert iteration).} For each training task, sample specs from the heuristic and
+random policies (later, from the model itself). Keep the best one by reward if it beats the baseline,
+and fine-tune on (prompt, best spec). This is rejection-sampling fine-tuning
+\cite{zelikman2022,gulcehre2023}. Its main job is practical. Our CPU smoke test showed that a policy
+which never writes valid JSON gets reward $-1$ on every sample, the within-group reward spread is zero, and GRPO
+receives no gradient at all.
+
+\textbf{GRPO} \cite{shao2024}. For each prompt, sample $G$ specs with rewards $r_1,\dots,r_G$, and set
+advantages $A_i = (r_i-\bar r)/\operatorname{sd}(r)$. Maximise the clipped policy-gradient objective
+with a KL penalty $\beta$ to the reference model. Group normalisation cancels per-task difficulty, so
+the model learns which \emph{choices} win on a given question. A critic would have to learn how hard
+each question is. GRPO needs no critic and runs on one consumer GPU with QLoRA \cite{dettmers2023}.
+
+\textbf{Resolution stage.} After GRPO on dense price rewards, continue on resolve-mode tasks.
+Resolved Polymarket and Kalshi binaries number in the tens of thousands, a sample size that recent
+work shows is enough for RL to improve a 14B model's forecasting calibration \cite{turtel2025}.
+
+%================================================================ 6
+\section{The go / no-go gate: best-of-N}\label{sec:gate}
+RL can only reinforce choices the policy sometimes makes. Before spending GPU time, sample $N$
+specs per task and measure:
+\begin{description}[leftmargin=1.2em,font=\sffamily\small\bfseries]
+\item[single] the expected loss of one sample (invalid samples fall back to the baseline);
+\item[ensemble] the logit-median of the valid samples (honest, no truth used);
+\item[validated] the sample that scored best one horizon earlier on the same target, where the truth is already known at $t$ (honest; forecast and resolve modes);
+\item[oracle] the best sample in hindsight: an upper bound on what selection, and hence RL, could buy;
+\item[null oracle] the best of $N$ random perturbations of the baseline with the same spread as the samples.
+\end{description}
+\textbf{Headroom} = oracle $-$ null oracle. Picking the best of $N$ noisy guesses always looks good in
+hindsight. Subtracting the null oracle removes that luck, leaving the gain that comes from
+\emph{choosing better models}.
+
+\begin{keybox}
+\textbf{Decision rule.} \emph{Go} if headroom is positive with a 95\% CI excluding zero on a stratum you
+care about, and the LLM's valid-spec rate is at least 80\%. \emph{Also} check whether ensemble or validated already
+beats the baseline: if so, the engine is usable \emph{before} any training. \emph{No-go} if headroom is
+indistinguishable from zero for a strong LLM at $N=16$. Then improve the language or the context, not
+the policy.
+\end{keybox}
+
+%================================================================ 7
+\section{Results}\label{sec:results}
+\RESULTS
+
+%================================================================ 8
+\section{Hardware and model plan}\label{sec:hardware}
+Video memory, not system RAM, is the binding constraint. An RTX 3080 has 10\,GB (12\,GB on some
+boards). 48\,GB of system RAM helps Ollama offload layers during inference but does not help training.
+GRPO generates $G$ completions per prompt, so it needs more memory than plain fine-tuning.
+
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}l l Y@{}}
+\toprule
+\textbf{Preset} & \textbf{Model} & \textbf{Use}\\
+\midrule
+\code{mac} & Qwen3-4B-Instruct-2507 & Inference and demos anywhere; slow full-precision LoRA (4-bit is CUDA-only)\\
+\code{rtx3080-infer} & Qwen3-14B (Ollama Q4) & Best-of-N plan writing: about 9\,GB, the remainder spills to system RAM\\
+\code{rtx3080} & Qwen3-8B, QLoRA & GRPO: $G=4$, 384-token completions, 20 candidates per prompt (about 1.7k tokens), gradient checkpointing; tight\\
+\code{rtx3080-safe} & Qwen3-4B, QLoRA & GRPO with room to spare: $G=6$, 30 candidates\\
+\code{cloud-24gb} & Qwen3-14B, QLoRA & Once the 8B shows gains; a few dollars an hour\\
+\code{newer-9b} & Qwen3.5-9B (Feb 2026) & Stronger, but later knowledge cutoff and image-text architecture\\
+\code{tiny-cpu} & tiny random Qwen2 & Plumbing test only\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{warnbox}
+\textbf{Knowledge cutoff is the subtle leak.} A model knows whatever happened before its training
+cutoff, so on older markets it can ``forecast'' from memory. Train and evaluate only on as-of dates
+after the model's cutoff. The Qwen3 family (2025) leaves 2026 clean. Newer models are stronger but
+shrink the clean window, which is why the defaults are not the newest models.
+\end{warnbox}
+
+%================================================================ 9
+\section{Critical evaluation}\label{sec:critique}
+\begin{longtable}{@{}R{3.4cm}R{5.6cm}R{5.6cm}@{}}
+\toprule
+\textbf{Risk} & \textbf{Why it matters} & \textbf{Design response}\\
+\midrule
+\endhead
+Clone shortcut & With a near-duplicate sibling, copying it scores well and teaches nothing deeper & Keep siblings (they are evidence), but stratify, add hidden-event tasks, and report each stratum\\
+Crowd ceiling & Price-matching rewards teach the model to mimic the market, biases included & Resolution stage; recalibration from \textsc{implied}; L3 test against the market itself\\
+Martingale & Price matching has zero expected value as a trade (Prop.~\ref{prop:martingale}) & Use L1 for unpriced questions; claim trading value only from forecast or resolve rewards net of costs\\
+Memorisation & An LLM may know how a 2025 event ended & Post-cutoff windows; View enforces as-of; optional title anonymisation \prop\\
+Reward hacking & The policy finds specs that exploit executor quirks & Bounded rewards, complexity penalty, held-out strata, inspection of top specs\\
+Selection luck & The best of $N$ always looks good & Null-oracle headroom; validated selection; bootstrap CIs over tasks\\
+Non-stationarity & Market dynamics change (new venues, fee changes, war shocks) & Rolling windows; date-split train/test; re-run the gate monthly\\
+Survivorship & Only listed, liquid markets exist in the data & Volume floor stated; L4 tests on questions chosen by others\\
+Tradability & An edge smaller than the spread and fees is not money & Report forecast-mode gains in price units against typical spreads before any trading claim\\
+Overclaiming & ``Better than any human'' needs a live, pre-registered track record & L4 on ForecastBench / Metaculus; do not claim it from backtests\\
+\bottomrule
+\end{longtable}
+
+%================================================================ 10
+\section{Related work}\label{sec:related}
+\begin{longtable}{@{}R{4.4cm}R{10.2cm}@{}}
+\toprule
+\textbf{Work} & \textbf{Relation}\\
+\midrule
+\endhead
+Turtel et al.\ \cite{turtel2025} & RL with verifiable rewards on resolved prediction-market questions makes a 14B model as accurate as frontier models, much better calibrated, and profitable in a Polymarket trading simulation. Closest prior work. The difference here: the model writes \emph{models over market prices} rather than direct probabilities, and dense price rewards come before resolution.\\
+Halawi et al.\ \cite{halawi2024}; ForecastBench \cite{karger2025} & Retrieval-augmented LLM forecasting near crowd level; contamination-free live benchmarks for the L4 test.\\
+AutoML \cite{feurer2015}; MLE-bench \cite{chan2024} & Automating model selection and ML engineering. The parent model is AutoML specialised to market-implied forecasting, with a verifiable reward.\\
+TabPFN \cite{hollmann2025} & A transformer trained on synthetic datasets to do prediction in one forward pass: the amortised alternative to writing models (future work; our synthetic universes are a seed).\\
+FunSearch \cite{funsearch2024} & An LLM writes programs that an evaluator scores and an evolutionary loop improves. The route from the spec language to free-form code.\\
+STaR, ReST \cite{zelikman2022,gulcehre2023}; GRPO \cite{shao2024}; QLoRA \cite{dettmers2023} & Expert iteration, group-relative policy optimisation, and 4-bit fine-tuning: the training stack.\\
+Tetlock et al.\ \cite{tetlock2015,mellers2014} & The behaviours that make superforecasters, used as design requirements.\\
+Saguillo et al.\ \cite{saguillo2025} & Documented arbitrage across dependent Polymarket markets, consistent with Prop.~\ref{prop:martingale}: sibling inconsistencies are where forecast-mode edge lives.\\
+\bottomrule
+\end{longtable}
+
+%================================================================ 11
+\section{Roadmap}\label{sec:roadmap}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}R{2.6cm} Y Y@{}}
+\toprule
+\textbf{Step} & \textbf{Do} & \textbf{Done when}\\
+\midrule
+1. Data & \code{implied forecaster ingest} for closed and active events, extended back as far as the knowledge cutoff allows & $\ge$20k markets with daily prices; date-split train/test windows fixed\\
+2. LLM gate & \code{bestofn --policy llm --preset rtx3080-infer --n 16} on 500 post-cutoff test tasks & Valid-spec rate $\ge$ 80\%; headroom CI per stratum; decision recorded\\
+3. Warm start & \code{sft-data} with the LLM as an extra policy (self-generated winners), then \code{sft} & Held-out valid-spec rate near 100\%; single-sample gain $\ge$ heuristic\\
+4. GRPO & \code{train --preset rtx3080 --init runs/sft} on masked and forecast tasks, with a strata curriculum & Held-out single-sample KL gain beats the warm start (CI excludes zero), in hidden-event tasks too\\
+5. Resolution & GRPO on resolve-mode tasks & Log loss below market price on held-out resolved markets (L3)\\
+6. Trading audit & Simulate trading the forecast-mode signal with spreads and fees & Positive after costs over several months, or a documented null\\
+7. Live & Daily runs on ForecastBench and Metaculus questions; integrate with \textsc{implied} reports & Six-month public track record (L4)\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+%================================================================ 12
+\section{Implementation status and quickstart}\label{sec:status}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}Y l@{}}
+\toprule
+\textbf{Component} & \textbf{Status}\\
+\midrule
+Event-based Polymarket ingestion with resume; sibling grouping by event & \impl\\
+PriceCache, MarketIndex, leak-proof View (raises on look-ahead or hidden reads) & \impl\\
+Task builder: masked, forecast and resolve modes; strata; hidden-event curriculum; quotas & \impl\\
+Title key parser (date, threshold, window, bucket); varying-key ladder axis & \impl\\
+Date ladder (hazard) and threshold ladder (isotonic logit) fits; violation detector & \impl\\
+Ten-family spec language with validation; executor with fitted blend and ridge & \impl\\
+KL loss, baselines, bounded reward with complexity penalty & \impl\\
+Heuristic, random and LLM policies (any OpenAI-compatible endpoint, Ollama, Anthropic) & \impl\\
+Best-of-N gate with ensemble, validated, oracle and null-oracle headroom & \impl\\
+Expert-iteration SFT data and trainer; GRPO trainer from scratch or from an adapter & \smoke\\
+Hardware presets & \impl{} (GPU settings unvalidated)\\
+Synthetic event universes (ladders, thresholds, partitions, stale markets) & \impl\\
+LLM gate on real data; GPU training; resolution stage; title anonymisation; trading audit & \prop\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{lstlisting}[style=json]
+pip install -e ".[dev]"                     # core; add ".[train]" on the training machine
+implied forecaster demo                     # synthetic universe, no network
+implied forecaster ingest --db pm.db        # real Polymarket history (about an hour)
+implied forecaster tasks  --db pm.db --out test.jsonl --n 500 --from 2026-09-01
+implied forecaster show   --db pm.db --tasks test.jsonl --i 0      # see exactly what the model sees
+implied forecaster bestofn --db pm.db --tasks test.jsonl --policy heuristic --n 1
+implied forecaster bestofn --db pm.db --tasks test.jsonl --policy llm --preset rtx3080-infer --n 16
+implied forecaster tasks  --db pm.db --out train.jsonl --n 5000 --to 2026-08-31
+implied forecaster sft-data --db pm.db --tasks train.jsonl --out sft.jsonl --n 16 --preset rtx3080
+implied forecaster sft    --sft sft.jsonl --preset rtx3080 --out runs/sft
+implied forecaster train  --db pm.db --tasks train.jsonl --preset rtx3080 --init runs/sft --out runs/grpo
+\end{lstlisting}
+
+%================================================================ appendix
+\appendix
+\section{What the parent model sees}\label{app:prompt}
+A real masked-mode context from the Polymarket store (abridged). The target's own price and the truth
+are not shown.
+\lstinputlisting[style=json]{example_context.txt}
+Example specs the heuristic policy writes for such contexts:
+\begin{lstlisting}[style=json]
+{"family": "ladder", "inputs": ["polymarket:...", "polymarket:..."], "dimension": "date"}
+{"family": "partition", "inputs": [...], "complete": true}
+{"family": "blend", "anchor": {"family": "ladder", "inputs": [...]}, "kappa": null}
+\end{lstlisting}
+
+\begin{thebibliography}{99}
+\small
+\bibitem{chan2024} J.~S.~Chan et al. MLE-bench: evaluating machine learning agents on machine learning engineering. arXiv:2410.07095, 2024.
+\bibitem{dettmers2023} T.~Dettmers, A.~Pagnoni, A.~Holtzman, L.~Zettlemoyer. QLoRA: efficient finetuning of quantized LLMs. \emph{NeurIPS}, 2023. arXiv:2305.14314.
+\bibitem{feurer2015} M.~Feurer et al. Efficient and robust automated machine learning. \emph{NeurIPS}, 2015.
+\bibitem{funsearch2024} B.~Romera-Paredes et al. Mathematical discoveries from program search with large language models. \emph{Nature} 625, 2024.
+\bibitem{gulcehre2023} C.~Gulcehre et al. Reinforced self-training (ReST) for language modeling. arXiv:2308.08998, 2023.
+\bibitem{halawi2024} D.~Halawi, F.~Zhang, C.~Yueh-Han, J.~Steinhardt. Approaching human-level forecasting with language models. \emph{NeurIPS}, 2024.
+\bibitem{hollmann2025} N.~Hollmann et al. Accurate predictions on small data with a tabular foundation model. \emph{Nature} 637, 2025.
+\bibitem{karger2025} E.~Karger et al. ForecastBench: a dynamic benchmark of AI forecasting capabilities. \emph{ICLR}, 2025.
+\bibitem{mellers2014} B.~Mellers et al. Psychological strategies for winning a geopolitical forecasting tournament. \emph{Psychological Science} 25(5), 2014.
+\bibitem{saguillo2025} O.~Saguillo, V.~Ghafouri, L.~Kiffer, G.~Suarez-Tangil. Unravelling the probabilistic forest: arbitrage in prediction markets. \emph{AFT}, 2025. arXiv:2508.03474.
+\bibitem{shao2024} Z.~Shao et al. DeepSeekMath: pushing the limits of mathematical reasoning in open language models (introduces GRPO). arXiv:2402.03300, 2024.
+\bibitem{tetlock2015} P.~E.~Tetlock, D.~Gardner. \emph{Superforecasting: The Art and Science of Prediction}. Crown, 2015.
+\bibitem{turtel2025} B.~Turtel, D.~Franklin, K.~Skotheim, L.~Hewitt, P.~Schoenegger. Outcome-based reinforcement learning to predict the future. \emph{TMLR}, 2025. arXiv:2505.17989.
+\bibitem{zelikman2022} E.~Zelikman, Y.~Wu, J.~Mu, N.~D.~Goodman. STaR: bootstrapping reasoning with reasoning. \emph{NeurIPS}, 2022.
+\end{thebibliography}
+\end{document}

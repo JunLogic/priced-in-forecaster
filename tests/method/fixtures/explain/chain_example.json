@@ -1,0 +1,56 @@
+{
+ "about": "An INVENTED example (no real place, person or source). Used by test_explain.py and for the design of a chained question.",
+ "record": {
+  "record_id": "harness:text:invented-chain", "mode": "hidden_price", "as_of": "2026-12-20T09:00:00Z",
+  "question": {"question_id": "text:invented", "text": "Will the Kestrel Islands ban deep-sea mining in their waters by 30 June 2027?",
+   "resolution_criteria": "YES if parliament passes a law that bans commercial deep-sea mining in Kestrel waters on or before 30 June 2027. A pause, a review or a government statement does not count.",
+   "deadline": "2027-06-30", "edge_cases": ["A temporary pause does not count", "A law that is passed but not yet in force counts"],
+   "venue": "kalshi", "market_ticker": "KXINVENTED-27JUN30", "event_ticker": "KXINVENTED"},
+  "base_rate": {"reference_class": "Resolved non-sports Kalshi and Polymarket markets: category politics", "p0": 0.21, "n": 207,
+   "source": "invented", "computation": "invented", "source_published_at": "2026-11-30"},
+  "decomposition": {"formula": "product", "combined_p": 0.1547, "sub_questions": [
+   {"id": "A", "name": "The Green Alliance wins", "text": "Will the Green Alliance lead the government after the March 2027 election?", "p": 0.55,
+    "start": {"p": 0.55, "lo": 0.52, "hi": 0.58, "weak": false, "kind": "market", "sentence": "People betting on the March election give the Green Alliance a slight lead.",
+     "source_label": "Kestrel election market (invented)", "source_url": "https://example.org/election-market"}},
+   {"id": "B", "name": "It puts a ban to parliament", "given": "The Green Alliance wins", "text": "If it wins, will it introduce a bill that bans deep-sea mining by May 2027?", "p": 0.625,
+    "start": {"p": 0.625, "lo": 0.39, "hi": 0.82, "weak": false, "kind": "history", "sentence": "In 9 of 14 earlier cases, new Kestrel governments brought their first promise to parliament within three months.",
+     "source_label": "Parliament records (invented)", "source_url": "https://example.org/bills", "n": 14, "k": 9, "n_events": 14}},
+   {"id": "C", "name": "Parliament passes it in time", "given": "It puts a ban to parliament", "text": "If the bill is introduced, will parliament pass it by 30 June 2027?", "p": 0.45,
+    "start": {"p": 0.45, "lo": 0.29, "hi": 0.63, "weak": true, "kind": "same_kind", "sentence": "Similar questions about a bill passing by a set date ended in Yes a little less than half of the time.",
+     "source_label": "11 comparable questions (invented)", "source_url": null, "n": 11, "k": 5, "n_events": 9}}]},
+  "evidence": [
+   {"id": "w1", "part": "A", "claim": "The Coastal Party, the main rival, lost its coalition partner on 2 December 2026.", "source_url": "https://example.org/coalition", "published_at": "2026-12-03", "retrieved_at": "2026-12-20T09:00:00Z", "direction": "up", "log_lr": 0.15, "reason": "", "enabled": true},
+   {"id": "w2", "part": "B", "claim": "The Alliance leader called the ban the first promise of a new government at the party conference.", "source_url": "https://example.org/conference", "published_at": "2026-11-28", "retrieved_at": "2026-12-20T09:00:00Z", "direction": "up", "log_lr": 0.4, "reason": "", "enabled": true},
+   {"id": "w3", "part": "B", "claim": "The Reform List, its likely partner, wants a two-year study before any ban.", "source_url": "https://example.org/reform", "published_at": "2026-12-11", "retrieved_at": "2026-12-20T09:00:00Z", "direction": "down", "log_lr": -0.55, "reason": "", "enabled": true},
+   {"id": "m1", "part": "C", "claim": "Related market (keyword): \"Will Orca Minerals start test mining before July 2027?\" trades at 0.310 (24h volume 12, open interest 210, spread 0.09).", "source_url": "https://example.org/orca", "published_at": "2026-12-20T09:00:00Z", "retrieved_at": "2026-12-20T09:00:00Z", "direction": "down", "log_lr": -0.1, "reason": "", "enabled": true},
+   {"id": "w4", "part": "C", "claim": "Parliament has only 18 sitting days planned between the election and 30 June 2027.", "source_url": "https://example.org/calendar", "published_at": "2026-12-01", "retrieved_at": "2026-12-20T09:00:00Z", "direction": "down", "log_lr": -0.7, "reason": "", "enabled": true},
+   {"id": "m2", "part": "A", "claim": "Related market (keyword): \"Will Kestrel host the 2030 Island Games?\" trades at 0.440 (24h volume 0, open interest 0, spread 0.20).", "source_url": "https://example.org/games", "published_at": "2026-12-20T09:00:00Z", "retrieved_at": "2026-12-20T09:00:00Z", "direction": "neutral", "log_lr": 0.0, "reason": "default: It says nothing about the ban.", "enabled": false}],
+  "updates": {"prior_source": "parts", "prior": 0.1547, "logit_prior": 0, "sum_log_lr": 0, "logit_q_raw": 0, "q_raw": 0},
+  "calibration": {"method": "identity", "params": {}, "q": 0},
+  "q": 0.09294212984938381,
+  "log": {"runner_id": "harness-claude:session", "model": "invented example", "method_version": "method-v0.6", "tool_calls": [], "retrieval_log": [], "finished_at": "2026-12-20T09:12:00Z"},
+  "notes": "Invented example for the design of the page."
+ },
+ "result": {"valid": true, "l1": {"checks": {"schema": {"ok": true, "detail": ""}, "arithmetic": {"ok": true, "detail": "reproduced"}}, "warnings": []}, "harness": {"code_market_items": {"ok": true, "detail": "2 market items as computed"}},
+  "flags": [], "bounds": [], "meta": {"wall_s": 0}, "target": {"ticker": "KXINVENTED-27JUN30", "price": 0.14}},
+ "pack": {"category": "politics", "snapshot": {"id": "invented", "as_of": "2026-12-20T09:00:00Z", "age_hours": 0.2}, "news": {"source": "web", "covered_until": null, "items": [], "calls": []},
+  "market": {"related": [{}, {}], "bounds": [], "items": [
+   {"id": "m1", "kind": "market_context", "subkind": "keyword", "implied_p": null, "weight": 0.2, "default_log_lr": 0.0, "detail": {"ticker": "KXORCA-27", "title": "Will Orca Minerals start test mining before July 2027?", "price": 0.31, "open_interest": 210, "spread": 0.09}},
+   {"id": "m2", "kind": "market_context", "subkind": "keyword", "implied_p": null, "weight": 0.0, "default_log_lr": 0.0, "detail": {"ticker": "KXGAMES-30", "title": "Will Kestrel host the 2030 Island Games?", "price": 0.44, "open_interest": 0, "spread": 0.2}}]}},
+ "judgement": {
+  "items": [
+   {"id": "m1", "use": true, "accept_default": false, "log_lr": -0.1, "part": "C", "name": "A mining firm may start tests first", "learned": "A small market puts test mining by Orca Minerals before July at 31%.", "why": "Work that has already begun gives some members of parliament a reason to wait."},
+   {"id": "m2", "use": false, "accept_default": true, "log_lr": 0, "reason": "It says nothing about the ban."}],
+  "web_items": [
+   {"part": "A", "name": "The main rival lost its partner", "learned": "The Coastal Party’s coalition partner walked out on 2 December.", "why": "That leaves the Green Alliance with an easier path to a majority.", "log_lr": 0.15},
+   {"part": "B", "name": "The ban is its first promise", "learned": "The Alliance leader called the ban the first act of a new government.", "why": "A first promise made in public is hard to drop.", "log_lr": 0.4},
+   {"part": "B", "name": "Its likely partner wants a study", "learned": "The Reform List wants a two-year study before any ban.", "why": "The Alliance would probably need its votes, so the bill could be put off.", "log_lr": -0.55},
+   {"part": "C", "name": "There is little time", "learned": "Only 18 sitting days are planned between the election and the deadline.", "why": "Most bills in Kestrel need longer than that.", "log_lr": -0.7}],
+  "because": "Three things must all go right in six months, and the last one, passing the law in time, is the hardest.",
+  "would_change": [
+   {"event": "The Reform List drops its demand for a study", "when": "any time before the March election", "direction": "up", "why": "The Alliance could then bring in the bill at once."},
+   {"event": "The election is moved from March to May", "when": "by law, before 31 January 2027", "direction": "down", "why": "Too few sitting days would be left before the deadline."},
+   {"event": "Parliament adds sitting days in June", "when": "when the new calendar comes out in April 2027", "direction": "up", "why": "Time is the weakest link in this chain."}],
+  "unknowns": ["We found no poll taken after the rival coalition broke up."]
+ }
+}

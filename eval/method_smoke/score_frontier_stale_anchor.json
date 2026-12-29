@@ -1,0 +1,814 @@
+{
+ "scorer_version": "score-v0.2",
+ "method_version": "method-v0.2",
+ "mode": "stale_anchor",
+ "now": "2026-12-12T14:31:22Z",
+ "n_targets": 104,
+ "boots": 2000,
+ "seed": 20261207,
+ "sign": "diff = loss(agent) - loss(baseline); negative = the agent is better",
+ "primary_statistic": "mean (with the cluster-bootstrap interval)",
+ "bank_checks": [
+  {
+   "bank": "E:\\priced-in-pc\\priced-in-m3\\runs\\method\\bank\\20261212T082147Z",
+   "files_check": "passed (4 files)",
+   "labels_check": "passed (104 targets)",
+   "d54_guard": "passed",
+   "clusters": 73
+  }
+ ],
+ "clusters_from": "cluster_id",
+ "leak_scan": "used",
+ "arms": {
+  "frontier:sonnet/claude-sonnet-5-5": {
+   "stale_anchor": {
+    "target": "price_at_as_of",
+    "primary_loss": "kl",
+    "headline_baseline": "anchor",
+    "pool": {
+     "liquid": {
+      "n": 24,
+      "median": 0.245,
+      "mean": 0.31485416666666666
+     }
+    },
+    "primary": {
+     "n_records": 4,
+     "n_events": 4,
+     "n_clusters": 4,
+     "label": "SMOKE (n clusters < 20): no interval, no claim",
+     "n_trimmed_each_end": 0,
+     "n_clipped": {
+      "q": 0,
+      "y": 0,
+      "anchor": 0,
+      "uniform": 0,
+      "own_base_rate": 0
+     },
+     "losses": {
+      "kl": {
+       "agent_mean": 0.0015288315004392174,
+       "agent_median": 0.0,
+       "agent_trimmed_mean": 0.0015288315004392174,
+       "agent_top1_share": 1.0,
+       "vs": {
+        "anchor": {
+         "baseline_mean": 0.0015288315004392296,
+         "baseline_median": 0.0,
+         "baseline_trimmed_mean": 0.0015288315004392296,
+         "baseline_top1_share": 1.0,
+         "diff": -1.214306433183765e-17,
+         "diff_median": 0.0,
+         "diff_trimmed_mean": -1.214306433183765e-17,
+         "diff_top1_share": 1.0,
+         "diff_without_top1": 0.0,
+         "top1_record": "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z|frontier:sonnet",
+         "ci95": null
+        },
+        "uniform": {
+         "baseline_mean": 0.22427160881621244,
+         "baseline_median": 0.18966411000277972,
+         "baseline_trimmed_mean": 0.22427160881621244,
+         "baseline_top1_share": 0.47572084530074343,
+         "diff": -0.22274277731577322,
+         "diff_median": -0.18660644700190127,
+         "diff_trimmed_mean": -0.22274277731577322,
+         "diff_top1_share": 0.478986033166657,
+         "diff_without_top1": -0.15473613065702263,
+         "top1_record": "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z|frontier:sonnet",
+         "ci95": null
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.0015288315004392296,
+         "baseline_median": 0.0,
+         "baseline_trimmed_mean": 0.0015288315004392296,
+         "baseline_top1_share": 1.0,
+         "diff": -1.214306433183765e-17,
+         "diff_median": 0.0,
+         "diff_trimmed_mean": -1.214306433183765e-17,
+         "diff_top1_share": 1.0,
+         "diff_without_top1": 0.0,
+         "top1_record": "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z|frontier:sonnet",
+         "ci95": null
+        }
+       }
+      },
+      "brier": {
+       "agent_mean": 0.0005062500000000003,
+       "agent_median": 0.0,
+       "agent_trimmed_mean": 0.0005062500000000003,
+       "agent_top1_share": 1.0,
+       "vs": {
+        "anchor": {
+         "baseline_mean": 0.0005062499999999996,
+         "baseline_median": 0.0,
+         "baseline_trimmed_mean": 0.0005062499999999996,
+         "baseline_top1_share": 1.0,
+         "diff": 6.505213034913027e-19,
+         "diff_median": 0.0,
+         "diff_trimmed_mean": 6.505213034913027e-19,
+         "diff_top1_share": 1.0,
+         "diff_without_top1": 0.0,
+         "top1_record": "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z|frontier:sonnet",
+         "ci95": null
+        },
+        "uniform": {
+         "baseline_mean": 0.10030624999999999,
+         "baseline_median": 0.08825,
+         "baseline_trimmed_mean": 0.10030624999999999,
+         "baseline_top1_share": 0.4501838120755187,
+         "diff": -0.09979999999999999,
+         "diff_median": -0.0872375,
+         "diff_trimmed_mean": -0.09979999999999999,
+         "diff_top1_share": 0.4524674348697395,
+         "diff_without_top1": -0.07285833333333332,
+         "top1_record": "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z|frontier:sonnet",
+         "ci95": null
+        },
+        "own_base_rate": {
+         "baseline_mean": 0.0005062499999999996,
+         "baseline_median": 0.0,
+         "baseline_trimmed_mean": 0.0005062499999999996,
+         "baseline_top1_share": 1.0,
+         "diff": 6.505213034913027e-19,
+         "diff_median": 0.0,
+         "diff_trimmed_mean": 6.505213034913027e-19,
+         "diff_top1_share": 1.0,
+         "diff_without_top1": 0.0,
+         "top1_record": "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z|frontier:sonnet",
+         "ci95": null
+        }
+       }
+      }
+     }
+    },
+    "slices": {
+     "flagged": {
+      "n_records": 2,
+      "n_events": 2,
+      "n_clusters": 2,
+      "label": "SMOKE (n clusters < 20): no interval, no claim",
+      "n_trimmed_each_end": 0,
+      "n_clipped": {
+       "q": 0,
+       "y": 0,
+       "anchor": 0,
+       "uniform": 0,
+       "own_base_rate": 0
+      },
+      "losses": {
+       "kl": {
+        "agent_mean": 0.015215395194524273,
+        "agent_median": 0.015215395194524273,
+        "agent_trimmed_mean": 0.015215395194524273,
+        "agent_top1_share": 0.9630644965102099,
+        "vs": {
+         "anchor": {
+          "baseline_mean": 0.0038861591251671077,
+          "baseline_median": 0.0038861591251671077,
+          "baseline_trimmed_mean": 0.0038861591251671077,
+          "baseline_top1_share": 0.8553872180203835,
+          "diff": 0.011329236069357165,
+          "diff_median": 0.011329236069357165,
+          "diff_trimmed_mean": 0.011329236069357165,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": 0.0,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "uniform": {
+          "baseline_mean": 0.11595269991243459,
+          "baseline_median": 0.11595269991243459,
+          "baseline_trimmed_mean": 0.11595269991243459,
+          "baseline_top1_share": 0.5880504030836099,
+          "diff": -0.10073730471791031,
+          "diff_median": -0.10073730471791031,
+          "diff_trimmed_mean": -0.10073730471791031,
+          "diff_top1_share": 0.6712909763587421,
+          "diff_without_top1": -0.06622652215615236,
+          "top1_record": "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "own_base_rate": {
+          "baseline_mean": 0.0038861591251671077,
+          "baseline_median": 0.0038861591251671077,
+          "baseline_trimmed_mean": 0.0038861591251671077,
+          "baseline_top1_share": 0.8553872180203835,
+          "diff": 0.011329236069357165,
+          "diff_median": 0.011329236069357165,
+          "diff_trimmed_mean": 0.011329236069357165,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": 0.0,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         }
+        }
+       },
+       "brier": {
+        "agent_mean": 0.005161716341322446,
+        "agent_median": 0.005161716341322446,
+        "agent_trimmed_mean": 0.005161716341322446,
+        "agent_top1_share": 0.9612531982048516,
+        "vs": {
+         "anchor": {
+          "baseline_mean": 0.001450000000000002,
+          "baseline_median": 0.001450000000000002,
+          "baseline_trimmed_mean": 0.001450000000000002,
+          "baseline_top1_share": 0.8620689655172417,
+          "diff": 0.0037117163413224446,
+          "diff_median": 0.0037117163413224446,
+          "diff_trimmed_mean": 0.0037117163413224446,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": 0.0,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "uniform": {
+          "baseline_mean": 0.055624999999999994,
+          "baseline_median": 0.055624999999999994,
+          "baseline_trimmed_mean": 0.055624999999999994,
+          "baseline_top1_share": 0.584494382022472,
+          "diff": -0.05046328365867755,
+          "diff_median": -0.05046328365867755,
+          "diff_trimmed_mean": -0.05046328365867755,
+          "diff_top1_share": 0.6403170316572061,
+          "diff_without_top1": -0.03630156731735509,
+          "top1_record": "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "own_base_rate": {
+          "baseline_mean": 0.001450000000000002,
+          "baseline_median": 0.001450000000000002,
+          "baseline_trimmed_mean": 0.001450000000000002,
+          "baseline_top1_share": 0.8620689655172417,
+          "diff": 0.0037117163413224446,
+          "diff_median": 0.0037117163413224446,
+          "diff_trimmed_mean": 0.0037117163413224446,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": 0.0,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         }
+        }
+       }
+      }
+     },
+     "all": {
+      "n_records": 6,
+      "n_events": 6,
+      "n_clusters": 6,
+      "label": "SMOKE (n clusters < 20): no interval, no claim",
+      "n_trimmed_each_end": 0,
+      "n_clipped": {
+       "q": 0,
+       "y": 0,
+       "anchor": 0,
+       "uniform": 0,
+       "own_base_rate": 0
+      },
+      "losses": {
+       "kl": {
+        "agent_mean": 0.00609101939846757,
+        "agent_median": 0.0005619882823058881,
+        "agent_trimmed_mean": 0.00609101939846757,
+        "agent_top1_share": 0.8019132186589879,
+        "vs": {
+         "anchor": {
+          "baseline_mean": 0.0023146073753485224,
+          "baseline_median": 0.0005619882823058881,
+          "baseline_trimmed_mean": 0.0023146073753485224,
+          "baseline_top1_share": 0.47872350162781313,
+          "diff": 0.003776412023119047,
+          "diff_median": 0.0,
+          "diff_trimmed_mean": 0.003776412023119047,
+          "diff_top1_share": 0.9999999999999979,
+          "diff_without_top1": -9.714451465470119e-18,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "uniform": {
+          "baseline_mean": 0.18816530584828647,
+          "baseline_median": 0.1392196581586263,
+          "baseline_trimmed_mean": 0.18816530584828647,
+          "baseline_top1_share": 0.37800336904837845,
+          "diff": -0.1820742864498189,
+          "diff_median": -0.13560000687544196,
+          "diff_trimmed_mean": -0.1820742864498189,
+          "diff_top1_share": 0.39064889905952765,
+          "diff_without_top1": -0.1331366002813777,
+          "top1_record": "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "own_base_rate": {
+          "baseline_mean": 0.0023146073753485224,
+          "baseline_median": 0.0005619882823058881,
+          "baseline_trimmed_mean": 0.0023146073753485224,
+          "baseline_top1_share": 0.47872350162781313,
+          "diff": 0.003776412023119047,
+          "diff_median": 0.0,
+          "diff_trimmed_mean": 0.003776412023119047,
+          "diff_top1_share": 0.9999999999999979,
+          "diff_without_top1": -9.714451465470119e-18,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         }
+        }
+       },
+       "brier": {
+        "agent_mean": 0.0020580721137741487,
+        "agent_median": 0.0001999999999999998,
+        "agent_trimmed_mean": 0.0020580721137741487,
+        "agent_top1_share": 0.803618802294787,
+        "vs": {
+         "anchor": {
+          "baseline_mean": 0.0008208333333333337,
+          "baseline_median": 0.0001999999999999998,
+          "baseline_trimmed_mean": 0.0008208333333333337,
+          "baseline_top1_share": 0.5076142131979702,
+          "diff": 0.0012372387804408154,
+          "diff_median": 0.0,
+          "diff_trimmed_mean": 0.0012372387804408154,
+          "diff_top1_share": 0.9999999999999997,
+          "diff_without_top1": 5.204170427930421e-19,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "uniform": {
+          "baseline_mean": 0.08541249999999999,
+          "baseline_median": 0.0663125,
+          "baseline_trimmed_mean": 0.08541249999999999,
+          "baseline_top1_share": 0.35245621737645744,
+          "diff": -0.08335442788622584,
+          "diff_median": -0.0651,
+          "diff_trimmed_mean": -0.08335442788622584,
+          "diff_top1_share": 0.3611585782552209,
+          "diff_without_top1": -0.06390031346347101,
+          "top1_record": "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "own_base_rate": {
+          "baseline_mean": 0.0008208333333333337,
+          "baseline_median": 0.0001999999999999998,
+          "baseline_trimmed_mean": 0.0008208333333333337,
+          "baseline_top1_share": 0.5076142131979702,
+          "diff": 0.0012372387804408154,
+          "diff_median": 0.0,
+          "diff_trimmed_mean": 0.0012372387804408154,
+          "diff_top1_share": 0.9999999999999997,
+          "diff_without_top1": 5.204170427930421e-19,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         }
+        }
+       }
+      }
+     },
+     "flagged:near_target": {
+      "n_records": 2,
+      "n_events": 2,
+      "n_clusters": 2,
+      "label": "SMOKE (n clusters < 20): no interval, no claim",
+      "n_trimmed_each_end": 0,
+      "n_clipped": {
+       "q": 0,
+       "y": 0,
+       "anchor": 0,
+       "uniform": 0,
+       "own_base_rate": 0
+      },
+      "losses": {
+       "kl": {
+        "agent_mean": 0.015215395194524273,
+        "agent_median": 0.015215395194524273,
+        "agent_trimmed_mean": 0.015215395194524273,
+        "agent_top1_share": 0.9630644965102099,
+        "vs": {
+         "anchor": {
+          "baseline_mean": 0.0038861591251671077,
+          "baseline_median": 0.0038861591251671077,
+          "baseline_trimmed_mean": 0.0038861591251671077,
+          "baseline_top1_share": 0.8553872180203835,
+          "diff": 0.011329236069357165,
+          "diff_median": 0.011329236069357165,
+          "diff_trimmed_mean": 0.011329236069357165,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": 0.0,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "uniform": {
+          "baseline_mean": 0.11595269991243459,
+          "baseline_median": 0.11595269991243459,
+          "baseline_trimmed_mean": 0.11595269991243459,
+          "baseline_top1_share": 0.5880504030836099,
+          "diff": -0.10073730471791031,
+          "diff_median": -0.10073730471791031,
+          "diff_trimmed_mean": -0.10073730471791031,
+          "diff_top1_share": 0.6712909763587421,
+          "diff_without_top1": -0.06622652215615236,
+          "top1_record": "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "own_base_rate": {
+          "baseline_mean": 0.0038861591251671077,
+          "baseline_median": 0.0038861591251671077,
+          "baseline_trimmed_mean": 0.0038861591251671077,
+          "baseline_top1_share": 0.8553872180203835,
+          "diff": 0.011329236069357165,
+          "diff_median": 0.011329236069357165,
+          "diff_trimmed_mean": 0.011329236069357165,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": 0.0,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         }
+        }
+       },
+       "brier": {
+        "agent_mean": 0.005161716341322446,
+        "agent_median": 0.005161716341322446,
+        "agent_trimmed_mean": 0.005161716341322446,
+        "agent_top1_share": 0.9612531982048516,
+        "vs": {
+         "anchor": {
+          "baseline_mean": 0.001450000000000002,
+          "baseline_median": 0.001450000000000002,
+          "baseline_trimmed_mean": 0.001450000000000002,
+          "baseline_top1_share": 0.8620689655172417,
+          "diff": 0.0037117163413224446,
+          "diff_median": 0.0037117163413224446,
+          "diff_trimmed_mean": 0.0037117163413224446,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": 0.0,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "uniform": {
+          "baseline_mean": 0.055624999999999994,
+          "baseline_median": 0.055624999999999994,
+          "baseline_trimmed_mean": 0.055624999999999994,
+          "baseline_top1_share": 0.584494382022472,
+          "diff": -0.05046328365867755,
+          "diff_median": -0.05046328365867755,
+          "diff_trimmed_mean": -0.05046328365867755,
+          "diff_top1_share": 0.6403170316572061,
+          "diff_without_top1": -0.03630156731735509,
+          "top1_record": "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "own_base_rate": {
+          "baseline_mean": 0.001450000000000002,
+          "baseline_median": 0.001450000000000002,
+          "baseline_trimmed_mean": 0.001450000000000002,
+          "baseline_top1_share": 0.8620689655172417,
+          "diff": 0.0037117163413224446,
+          "diff_median": 0.0037117163413224446,
+          "diff_trimmed_mean": 0.0037117163413224446,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": 0.0,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         }
+        }
+       }
+      }
+     },
+     "flagged:odds_pattern": {
+      "n_records": 1,
+      "n_events": 1,
+      "n_clusters": 1,
+      "label": "SMOKE (n clusters < 20): no interval, no claim",
+      "n_trimmed_each_end": 0,
+      "n_clipped": {
+       "q": 0,
+       "y": 0,
+       "anchor": 0,
+       "uniform": 0,
+       "own_base_rate": 0
+      },
+      "losses": {
+       "kl": {
+        "agent_mean": 0.02930681382443677,
+        "agent_median": 0.02930681382443677,
+        "agent_trimmed_mean": 0.02930681382443677,
+        "agent_top1_share": 1.0,
+        "vs": {
+         "anchor": {
+          "baseline_mean": 0.006648341685722439,
+          "baseline_median": 0.006648341685722439,
+          "baseline_trimmed_mean": 0.006648341685722439,
+          "baseline_top1_share": 1.0,
+          "diff": 0.02265847213871433,
+          "diff_median": 0.02265847213871433,
+          "diff_trimmed_mean": 0.02265847213871433,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": null,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "uniform": {
+          "baseline_mean": 0.09553333598058913,
+          "baseline_median": 0.09553333598058913,
+          "baseline_trimmed_mean": 0.09553333598058913,
+          "baseline_top1_share": 1.0,
+          "diff": -0.06622652215615236,
+          "diff_median": -0.06622652215615236,
+          "diff_trimmed_mean": -0.06622652215615236,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": null,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "own_base_rate": {
+          "baseline_mean": 0.006648341685722439,
+          "baseline_median": 0.006648341685722439,
+          "baseline_trimmed_mean": 0.006648341685722439,
+          "baseline_top1_share": 1.0,
+          "diff": 0.02265847213871433,
+          "diff_median": 0.02265847213871433,
+          "diff_trimmed_mean": 0.02265847213871433,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": null,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         }
+        }
+       },
+       "brier": {
+        "agent_mean": 0.009923432682644893,
+        "agent_median": 0.009923432682644893,
+        "agent_trimmed_mean": 0.009923432682644893,
+        "agent_top1_share": 1.0,
+        "vs": {
+         "anchor": {
+          "baseline_mean": 0.0025000000000000044,
+          "baseline_median": 0.0025000000000000044,
+          "baseline_trimmed_mean": 0.0025000000000000044,
+          "baseline_top1_share": 1.0,
+          "diff": 0.007423432682644889,
+          "diff_median": 0.007423432682644889,
+          "diff_trimmed_mean": 0.007423432682644889,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": null,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "uniform": {
+          "baseline_mean": 0.04622499999999999,
+          "baseline_median": 0.04622499999999999,
+          "baseline_trimmed_mean": 0.04622499999999999,
+          "baseline_top1_share": 1.0,
+          "diff": -0.03630156731735509,
+          "diff_median": -0.03630156731735509,
+          "diff_trimmed_mean": -0.03630156731735509,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": null,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         },
+         "own_base_rate": {
+          "baseline_mean": 0.0025000000000000044,
+          "baseline_median": 0.0025000000000000044,
+          "baseline_trimmed_mean": 0.0025000000000000044,
+          "baseline_top1_share": 1.0,
+          "diff": 0.007423432682644889,
+          "diff_median": 0.007423432682644889,
+          "diff_trimmed_mean": 0.007423432682644889,
+          "diff_top1_share": 1.0,
+          "diff_without_top1": null,
+          "top1_record": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+          "ci95": null
+         }
+        }
+       }
+      }
+     }
+    },
+    "left_out": {
+     "other_mode": 20,
+     "no_target": [],
+     "pending": [],
+     "replaced_by_later_record": []
+    },
+    "rows": [
+     {
+      "record_id": "stale_anchor:kalshi:KXMJSCHEDULE-28:20261212T082147Z|frontier:sonnet",
+      "task_id": "stale_anchor:kalshi:KXMJSCHEDULE-28:20261212T082147Z",
+      "ticker": "KXMJSCHEDULE-28",
+      "event": "KXMJSCHEDULE",
+      "cluster": "cluster:KXMJSCHEDULE",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.71,
+      "q": 0.71,
+      "q_raw": 0.71,
+      "baselines": {
+       "anchor": 0.71,
+       "uniform": 0.5,
+       "own_base_rate": 0.71
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.0,
+        "anchor": 0.0,
+        "uniform": 0.09099549796726533,
+        "own_base_rate": 0.0
+       },
+       "brier": {
+        "agent": 0.0,
+        "anchor": 0.0,
+        "uniform": 0.044099999999999986,
+        "own_base_rate": 0.0
+       }
+      }
+     },
+     {
+      "record_id": "stale_anchor:kalshi:KXNEWSCOTUSCONF-29JAN20-0:20261212T082147Z|frontier:sonnet",
+      "task_id": "stale_anchor:kalshi:KXNEWSCOTUSCONF-29JAN20-0:20261212T082147Z",
+      "ticker": "KXNEWSCOTUSCONF-29JAN20-0",
+      "event": "KXNEWSCOTUSCONF-29JAN20",
+      "cluster": "cluster:KXNEWSCOTUSCONF-29JAN20",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.83,
+      "q": 0.83,
+      "q_raw": 0.83,
+      "baselines": {
+       "anchor": 0.83,
+       "uniform": 0.5,
+       "own_base_rate": 0.83
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.0,
+        "anchor": 0.0,
+        "uniform": 0.23726096753258688,
+        "own_base_rate": 0.0
+       },
+       "brier": {
+        "agent": 0.0,
+        "anchor": 0.0,
+        "uniform": 0.10889999999999997,
+        "own_base_rate": 0.0
+       }
+      }
+     },
+     {
+      "record_id": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z|frontier:sonnet",
+      "task_id": "stale_anchor:kalshi:KXRONI-27AUG-B20:20261212T082147Z",
+      "ticker": "KXRONI-27AUG-B20",
+      "event": "KXRONI-27AUG",
+      "cluster": "cluster:KXRONI-27AUG",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.715,
+      "q": 0.8146164277749653,
+      "q_raw": 0.8146164277749653,
+      "baselines": {
+       "anchor": 0.765,
+       "uniform": 0.5,
+       "own_base_rate": 0.765
+      },
+      "clipped": [],
+      "flagged": true,
+      "reasons": [
+       "odds_pattern",
+       "near_target"
+      ],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.02930681382443677,
+        "anchor": 0.006648341685722439,
+        "uniform": 0.09553333598058913,
+        "own_base_rate": 0.006648341685722439
+       },
+       "brier": {
+        "agent": 0.009923432682644893,
+        "anchor": 0.0025000000000000044,
+        "uniform": 0.04622499999999999,
+        "own_base_rate": 0.0025000000000000044
+       }
+      }
+     },
+     {
+      "record_id": "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z|frontier:sonnet",
+      "task_id": "stale_anchor:kalshi:KXRSA2048-RSAB-28JAN01:20261212T082147Z",
+      "ticker": "KXRSA2048-RSAB-28JAN01",
+      "event": "KXRSA2048-RSAB",
+      "cluster": "cluster:KXRSA2048-RSAB",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.24,
+      "q": 0.19499999999999998,
+      "q_raw": 0.19499999999999998,
+      "baselines": {
+       "anchor": 0.195,
+       "uniform": 0.5,
+       "own_base_rate": 0.195
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.00611532600175687,
+        "anchor": 0.006115326001756918,
+        "uniform": 0.14206725247297253,
+        "own_base_rate": 0.006115326001756918
+       },
+       "brier": {
+        "agent": 0.002025000000000001,
+        "anchor": 0.0020249999999999986,
+        "uniform": 0.06760000000000001,
+        "own_base_rate": 0.0020249999999999986
+       }
+      }
+     },
+     {
+      "record_id": "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z|frontier:sonnet",
+      "task_id": "stale_anchor:kalshi:KXTRUMPRESIGN:20261212T082147Z",
+      "ticker": "KXTRUMPRESIGN",
+      "event": "KXTRUMPRESIGN",
+      "cluster": "cluster:KXTRUMPRESIGN",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.245,
+      "q": 0.225,
+      "q_raw": 0.225,
+      "baselines": {
+       "anchor": 0.225,
+       "uniform": 0.5,
+       "own_base_rate": 0.225
+      },
+      "clipped": [],
+      "flagged": true,
+      "reasons": [
+       "near_target"
+      ],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.0011239765646117762,
+        "anchor": 0.0011239765646117762,
+        "uniform": 0.13637206384428005,
+        "own_base_rate": 0.0011239765646117762
+       },
+       "brier": {
+        "agent": 0.0003999999999999996,
+        "anchor": 0.0003999999999999996,
+        "uniform": 0.065025,
+        "own_base_rate": 0.0003999999999999996
+       }
+      }
+     },
+     {
+      "record_id": "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z|frontier:sonnet",
+      "task_id": "stale_anchor:kalshi:POPVOTEMOV-28NOV07-DEM600T699:20261212T082147Z",
+      "ticker": "POPVOTEMOV-28NOV07-DEM600T699",
+      "event": "POPVOTEMOV-28NOV07",
+      "cluster": "cluster:POPVOTEMOV-28NOV07",
+      "stratum": "liquid",
+      "as_of": "2026-12-12T08:21:47Z",
+      "y": 0.075,
+      "q": 0.075,
+      "q_raw": 0.075,
+      "baselines": {
+       "anchor": 0.075,
+       "uniform": 0.5,
+       "own_base_rate": 0.075
+      },
+      "clipped": [],
+      "flagged": false,
+      "reasons": [],
+      "scan": "complete",
+      "loss": {
+       "kl": {
+        "agent": 0.0,
+        "anchor": 0.0,
+        "uniform": 0.426762717292025,
+        "own_base_rate": 0.0
+       },
+       "brier": {
+        "agent": 0.0,
+        "anchor": 0.0,
+        "uniform": 0.18062499999999998,
+        "own_base_rate": 0.0
+       }
+      }
+     }
+    ]
+   }
+  }
+ },
+ "invalid_records": []
+}

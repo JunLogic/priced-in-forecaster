@@ -1,0 +1,45 @@
+{
+  "question": "What is the probability that Taiwan builds a military strong enough to deter China on its own?",
+  "operationalised": {
+    "statement": "By 31 Dec 2029: no PRC invasion or blockade of Taiwan, no US combat deployment to defend Taiwan, and Taiwan's defence spending reached >= 3% of GDP.",
+    "resolution_source": "Official budget data; major wire services",
+    "deadline": "2029-12-31",
+    "kind": "probability",
+    "refuse": false,
+    "refusal_reason": null
+  },
+  "atoms": [
+    {"symbol": "T", "market_id": null, "meaning": "target (operationalised proxy)", "measure": "P"},
+    {"symbol": "I", "market_id": "demo:china-invade-taiwan-2029", "meaning": "PRC invasion before 2030", "measure": "P"},
+    {"symbol": "B", "market_id": "demo:china-blockade-taiwan-2029", "meaning": "PRC blockade before 2030", "measure": "P"},
+    {"symbol": "S", "market_id": "demo:taiwan-defence-3pct", "meaning": "2027 defence budget >= 3% GDP", "measure": "P"},
+    {"symbol": "U", "market_id": "demo:us-defend-taiwan", "meaning": "US combat deployment to defend Taiwan", "measure": "P"},
+    {"symbol": "A", "market_id": "demo:us-taiwan-arms", "meaning": "US arms sale > $5bn in 2027", "measure": "P"}
+  ],
+  "constraints": [
+    {"formula": "T -> (~I & ~B & ~U)", "justification": "true by the definition of the target"}
+  ],
+  "target_formula": null,
+  "structural": {
+    "target": "T",
+    "baseline": -1.1,
+    "baseline_sd": 0.7,
+    "drivers": [
+      {"symbol": "S", "effect": 1.6, "effect_sd": 0.6, "rationale": "sustained 3% spending is part of the definition and signals capability"},
+      {"symbol": "A", "effect": 0.4, "effect_sd": 0.5, "rationale": "large arms sales add capability but also signal reliance on the US"},
+      {"symbol": "I", "effect": -6.0, "effect_sd": 1.0, "rationale": "excluded by definition (constraint does the work)"},
+      {"symbol": "B", "effect": -6.0, "effect_sd": 1.0, "rationale": "excluded by definition"},
+      {"symbol": "U", "effect": -6.0, "effect_sd": 1.0, "rationale": "excluded by definition"}
+    ],
+    "interactions": [],
+    "dependence": [
+      {"a": "I", "b": "B", "rho": 0.6},
+      {"a": "I", "b": "U", "rho": 0.7},
+      {"a": "B", "b": "U", "rho": 0.5}
+    ]
+  },
+  "caveats": [
+    "'Deter on its own' has no resolution criterion; this proxy is one defensible choice among several",
+    "Spending in 2027 is used as a proxy for sustained spending through 2029"
+  ]
+}

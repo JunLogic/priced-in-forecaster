@@ -1,0 +1,113 @@
+{
+ "albanese-next-pm": {
+  "title": "Will Albanese still be Prime Minister after the next election?",
+  "old_names": {},
+  "old_starts": {
+   "0": "Of 3,150 past questions about elections of any kind, 26% ended in Yes"
+  },
+  "old_say": "Less likely than not. One list of pushes, starting from elections in general.",
+  "new_starts": {
+   "0": "In 21 of 30 past terms, the Prime Minister was still there at the next election",
+   "1": "People who bet on the election give Labor 49.5%"
+  },
+  "new_say": "Less likely than not. Two things must both happen, so each gets its own chance.",
+  "why": [
+   "<b>The old sum had a mistake in its logic.</b> Albanese stays only if he is still Labor’s leader <i>and</i> Labor keeps government. Those two chances have to be multiplied. The old version took Labor’s chance of winning, about even, and used it as a push towards Yes. It never said how likely it is that he is still leader.",
+   "<b>The new version asks the two questions one by one.</b> Will he still lead the party at the election? 76%. If so, will he form the government? 51%. Together that makes 39%.",
+   "<b>The starting points now fit the question.</b> Before, it was all sorts of elections anywhere. Now it is Australian prime ministers since 1946, and you can open the list and check every one.",
+   "<b>Better sources.</b> Two of the old steps came from sites that repackage other people’s stories. And the old version said that 60 per cent of Labor’s MPs can force a vote on a sitting Prime Minister; the article that the new version cites says 75.",
+   "The two results, 37% and 39%, are nearly the same. That is partly luck. To get 37% from Labor’s 49.5%, you would have to believe that he is still leader with a chance of about 75%. The old version assumed that without saying so, and the new version arrives at nearly the same, 76%, from past cases and news.",
+   "<b>One of the three new runs had to be done again.</b> A web search had shown it bookmakers’ odds on Albanese. Its 35% was thrown away, and the repeat, which saw no odds on him, said 38%. The answer stayed at 39%."
+  ]
+ },
+ "darwin-port": {
+  "title": "Will the government formally move to end the Darwin Port lease by the end of 2027?",
+  "old_names": {},
+  "old_starts": {
+   "0": "Of 444 past questions about world politics, 14% ended in Yes"
+  },
+  "old_say": "Unlikely. The main reason was not in the article that it cited.",
+  "new_starts": {
+   "0": "Of 103 past events in world politics, 14% ended in Yes"
+  },
+  "new_say": "Unlikely. The same number, with reasons that are on the pages it cites.",
+  "why": [
+   "<b>The old forecast’s main reason was not in the article it cited.</b> Its strongest step said that the Prime Minister had suggested letting Landbridge’s legal case run its course first, and gave an ABC article of 19 November as the source. In our notes on that article, it is the company that hopes the government will wait. The Prime Minister says there that he is determined to get the port back before the next election.",
+   "<b>But the reason itself may well be right.</b> Other reports of the same time say that he did indicate the government would let the case play out before acting. The new version’s own searches showed this. It is a clear reason for No, and the new version should have opened that report and used it. It did not.",
+   "<b>The new version gives other reasons.</b> Landbridge says that it will not sell and is suing. And the government’s own target is the next election, which can come after the end of 2027.",
+   "<b>The starting point is still weak, and the page says so.</b> The program searched twice for similar cases, such as governments that promised to take back a port, and found no honest list. So it begins with world politics in general.",
+   "<b>The same 10% does not prove that the number is right.</b> On the same morning, earlier runs of the new version gave 9%, 17% and 21%."
+  ]
+ },
+ "page": {
+  "h1": "Two forecasts, before and after",
+  "lede": [
+   "Priced In is a program that uses an AI model to put a chance on questions about the future, and shows how it got there. On 23 December 2026 we rebuilt the way it reasons. This page puts two old forecasts next to the new ones and says what changed.",
+   "In both cases the number hardly moved. The reasons did."
+  ],
+  "warn": "<b>A different number is not a better number.</b> Nobody knows yet how any of these questions will end. For most of them we may have to wait until the end of 2027 or longer. So this page can show that the reasoning is clearer. It cannot show that the forecasts are more accurate.",
+  "again_h": "Ask again, and the number can change",
+  "again": [
+   "While we rebuilt it, we found a problem that no single page shows. We asked the same question about Li Qiang, China’s premier, twice. The first answer was 9%. The second was 48%. The articles were mostly the same. But the AI had picked a different set of past cases to start from, and had given the news about twice as much weight.",
+   "So one answer is not enough. The program now looks for past cases twice and puts them together, weighs the news three times, and shows the middle answer. The page also gives all three. If they lie more than 15 points apart, it says that the forecast is not stable."
+  ],
+  "again_after": [
+   "The three answers share one starting point, so they lie closer together than completely new runs would. You can see that in the picture: several of the earlier single runs fall outside the three.",
+   "The old forecasts were single runs too. Nobody ran them a second time. So we do not know how much they would have moved. They may have been just as unsteady."
+  ],
+  "new_h": "Three new questions",
+  "new": "These have no old version. Each page shows every step, with links to the sources, and lets you change the answers to your own. One warning: while it searched the web, the Li Qiang run was shown what people bet on this very question (about 80% for Yes). We threw that run away and asked again, and the search brought the odds up a second time. The page shows that second run, 39%. The two runs that saw no odds said 30% and 46%, so the forecast is not stable.",
+  "rules_h": "What is different now",
+  "rules": [
+   [
+    "It splits the question",
+    "If two things must both happen, each gets its own chance, and the two are multiplied."
+   ],
+   [
+    "It looks for real past cases",
+    "It counts how often something like this happened before, and lists the cases so that you can check them. If it finds none, it says that the starting point is weak."
+   ],
+   [
+    "It picks the markets before it sees their prices",
+    "Some websites let people bet on such questions. If one of them asks the very same question, our program keeps its price back until the forecast is finished. This does not always work. The AI also searches the web, and a search result can quote a price. So the program reads what every search brought up. If a run saw such a price, that run is thrown away and asked again; if it happens twice, the run is kept and the page says so at the top. It happened in two of these five forecasts. For Albanese the repeat was clean. For Li Qiang it was not, and his page says so."
+   ],
+   [
+    "It checks what it is allowed to count",
+    "A report that only repeats another counts half. The same fact counts once. News that a market price already contains is shown but not counted."
+   ],
+   [
+    "It says what would change its mind",
+    "Each page ends with events to watch for and with what we do not know."
+   ]
+  ],
+  "aside_h": "The runs we set aside",
+  "aside": "We ran these questions several times while we repaired the program. We never repeated a run because we disliked its number; each time there was a fault that we could name. All of these runs are kept, in the folder DEMO\\forecasts_v04\\_earlier_runs.",
+  "asides": [
+   [
+    "Albanese: 44%, then 32%",
+    "First, a market with hardly any money in it moved the answer by 11 points. Then: only a single run. Later, one of the three runs behind the 39% had seen betting odds; only that one was done again."
+   ],
+   [
+    "Darwin Port: 17%, 9%, then 21%",
+    "First, it counted eleven years of one lease as eleven separate cases. Then it offered headlines about another port and did not explain its starting point. Then: only a single run. We stopped one more run halfway. It was about to start from 70% instead of 15%, because it had found a list of election promises of every kind, most of them kept. That has little to do with taking back a port."
+   ],
+   [
+    "First AUKUS submarine: 79%, then 86%",
+    "First, its main sentence rested on a report that the program had to leave out, because it was too new. Then: only a single run."
+   ],
+   [
+    "Li Qiang: 9%, 48%, then 30%",
+    "First, one item under “what would change our mind” could be read both ways, and the past cases were not fully sourced. Then: only a single run. Then: the run that was shown had seen betting odds on the same question."
+   ],
+   [
+    "China and Australian trade: 20%",
+    "Only a single run. It also said that China had answered Australia’s steel duties with a letter; the letter came before the final decision."
+   ]
+  ],
+  "unknown_h": "What we do not know yet",
+  "unknown": [
+   "We do not know whether the new version forecasts as well as the old one. We tested both on other questions, with the market’s price hidden, and measured who came closer to it. Fifteen of the 20 planned questions were finished, and only six of those were free of any hint of the price. By the rule we had fixed first, there is no clear difference. But the new version was on average a little further from the market. So it explains itself better, and we cannot say that it forecasts better.",
+   "Two AI reviews checked the five new pages. The sums were right. The second review, by a fresh AI assistant, also found mistakes, and we corrected this page and the five reports: the betting odds that two forecasts had seen, the Prime Minister’s statement about the Darwin Port, a list of trade measures that ends in 2024, and a sentence about how old past Chinese leaders were. No person has checked the pages yet. And correct sources do not make the weights right: how much a report should move a forecast is still the AI’s judgement."
+  ]
+ }
+}

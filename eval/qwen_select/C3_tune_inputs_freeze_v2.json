@@ -1,0 +1,81 @@
+{
+ "code_commit": "d186f7fdf7d0c56fa5a687a00f8ecb2116c155b8",
+ "d74": {
+  "applied_to": "shown clues (data.shown_clue_order, as cap_context)",
+  "by": {
+   "count": 4,
+   "fed": 10
+  },
+  "contexts_tune_sha256": "6ecdc4c4f31f5dc5625befa7e02defa192578f566ade083d1142ccab6bb3fd08",
+  "excluded": {
+   "masked:kalshi:KXFEDCOMBO-26DEC-0-T0:2026-11-13:h7": "fed",
+   "masked:kalshi:KXFEDCOMBO-26DEC-25H-T0:2026-11-20:h7": "fed",
+   "masked:kalshi:KXFEDHIKE-2-26DEC31:2026-10-04:h7": "fed",
+   "masked:kalshi:KXFEDHIKE-2-26DEC31:2026-10-29:h7": "fed",
+   "masked:kalshi:KXFEDHIKE-2-27JUN30:2026-10-21:h7": "fed",
+   "masked:kalshi:KXFEDHIKE-2-27JUN30:2026-11-05:h7": "fed",
+   "masked:kalshi:KXHOUSESEATSD-29-235:2026-11-15:h7": "count",
+   "masked:kalshi:KXHOUSESEATSD-29-235:2026-11-23:h7": "count",
+   "masked:kalshi:KXMEGATSUNAMICOMBO-27FEB-240H54S:2026-11-04:h7": "count",
+   "masked:kalshi:KXRATEHIKE-2026-1:2026-10-07:h7": "fed",
+   "masked:kalshi:KXRATEHIKE-2026-2:2026-11-08:h7": "fed",
+   "masked:kalshi:KXRATEHIKE-2026-2:2026-11-18:h7": "fed",
+   "masked:kalshi:KXRATEHIKE-2026-3:2026-10-24:h7": "fed",
+   "masked:kalshi:KXSENATESEATSR-29-55:2026-11-21:h7": "count"
+  },
+  "excluded_file_sha256_lf": "0ff9c32dc7382cc16aee4e7b3bd9ada4ef1a8e275dc15941bacac627dd8405d9",
+  "max_clues": 40,
+  "max_clues_in_tune": 30,
+  "n": 14,
+  "rule_sha256": "79f048bfe9fd11bd83a877d27acdf7f8d9c1740416a165d72787d39b3185b721"
+ },
+ "data_sha256": "700b891aee9e8efab2bde09bd37bc8a582aa5293eeb001809999680658bdb8f4",
+ "format": 2,
+ "frozen_at_utc": "2026-12-23T04:27:04Z",
+ "inputs": {
+  "contexts_sha256": "6ecdc4c4f31f5dc5625befa7e02defa192578f566ade083d1142ccab6bb3fd08",
+  "data_sha256": "700b891aee9e8efab2bde09bd37bc8a582aa5293eeb001809999680658bdb8f4",
+  "n_tune": 604,
+  "tune_data_sha256": "700b891aee9e8efab2bde09bd37bc8a582aa5293eeb001809999680658bdb8f4",
+  "tune_task_ids_sha256": "443ffaea49dae39ce13d2cf15a86229704be6f8ff04f77c2ebfee9294f2afdcd",
+  "v12_complete": true
+ },
+ "main_adapter_sha256": "beb0ce9b0867b3b591d523042821f79771cf74fa1d6aeb6219ceb15e854d76c5",
+ "main_head_sha256": "bf0931b2bd7ab6d06da4ad720016aab95c018d86622e514b8c15ce9d27abf77e",
+ "main_manifest": "E:\\priced-in-pc\\priced-in-c25\\runs\\qwen_c\\C3\\main\\run_manifest.json",
+ "main_manifest_sha256": "c1ff8d73504054d8ab2b114d791e41192dc58e38d168c6d1b2cf62e4c152a8d4",
+ "oof": [
+  {
+   "adapter_sha256": "a8349bfc655961ee47f402a7d93102e6e24dc1ada44f9b34a84335e015273cba",
+   "file": "E:\\priced-in-pc\\priced-in-c25\\runs\\qwen_c\\C3\\oof0\\oof_fold0.jsonl",
+   "fold": 0,
+   "n": 1364,
+   "run_manifest_sha256": "a875a4ca84044cc6b016f4cf62c3f0a44d698971b12ebf78702a1c078b37cde1",
+   "sha256": "afc855f97b72d74bd208ab902b904035bb771edff50068212752da4456b0fd09"
+  },
+  {
+   "adapter_sha256": "877ee046a946db23d1b1f99af10cce4642599eea3f9c6df70de749983676ee7e",
+   "file": "E:\\priced-in-pc\\priced-in-c25\\runs\\qwen_c\\C3\\oof1\\oof_fold1.jsonl",
+   "fold": 1,
+   "n": 1383,
+   "run_manifest_sha256": "8839dc85e579bc7203f54d792e67c388e4cab4ad7102b584b2db7076c4d56c9d",
+   "sha256": "8a4f6ee190573986a5e575b04c832642ce94474444c3aab97dec16c69e5d932c"
+  },
+  {
+   "adapter_sha256": "23c8cf10863af39113267ba8a1e51f621ea4979bc8caebd0301a1ed333d1c975",
+   "file": "E:\\priced-in-pc\\priced-in-c25\\runs\\qwen_c\\C3\\oof2\\oof_fold2.jsonl",
+   "fold": 2,
+   "n": 1408,
+   "run_manifest_sha256": "b0c3b426d083d4b7f0510ac2726aeda34fea7fb22669f35f06e62813cacd2532",
+   "sha256": "06acfd55934924dc95fc9fa75f87be8b4a3a50899ca76b0d08615f0fafc0b71e"
+  }
+ ],
+ "tune_pred": {
+  "fallback_rate": 0.0,
+  "fallbacks": 0,
+  "file": "runs\\qwen_select\\C3\\tune_pred.jsonl",
+  "n": 604,
+  "sha256": "2524284fe00a36bf026bf02ab01b5a84cee002ba85d770f124206232bba96603"
+ },
+ "written_before_truth": true
+}

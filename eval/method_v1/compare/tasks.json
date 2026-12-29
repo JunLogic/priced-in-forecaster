@@ -1,0 +1,874 @@
+{
+ "snapshot_id": "20261223T173004Z",
+ "as_of": "2026-12-23T17:30:04Z",
+ "seed": "compare-20261224",
+ "n": 42,
+ "quotas": {
+  "politics": 14,
+  "geopolitics": 14,
+  "economics": 14
+ },
+ "tasks": [
+  {
+   "task_id": "bench:KXHKRIDELOTTERY-28-27JUL01",
+   "ticker": "KXHKRIDELOTTERY-28-27JUL01",
+   "event_ticker": "KXHKRIDELOTTERY-28",
+   "series_ticker": "KXHKRIDELOTTERY",
+   "title": "Will it be reported by the Hong Kong Transport Department that Hong Kong has held a lottery to select applicants for ride-hailing vehicle permits before Jul 1, 2027?",
+   "outcome": "Before Jul 1, 2027",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-06-30",
+   "days_to_deadline": 189.27,
+   "related": {
+    "siblings": 3,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXHKRIDELOTTERY"
+  },
+  {
+   "task_id": "bench:KXECCOMPACT-30-28",
+   "ticker": "KXECCOMPACT-30-28",
+   "event_ticker": "KXECCOMPACT-30",
+   "series_ticker": "KXECCOMPACT",
+   "title": "Will the National Popular Vote Interstate Compact reach 270 electoral votes before 2028?",
+   "outcome": "Before 2028",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 373.27,
+   "related": {
+    "siblings": 4,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXECCOMPACT"
+  },
+  {
+   "task_id": "bench:KXLAHOMELESSDEPT-28JAN01-27APR01",
+   "ticker": "KXLAHOMELESSDEPT-28JAN01-27APR01",
+   "event_ticker": "KXLAHOMELESSDEPT-28JAN01",
+   "series_ticker": "KXLAHOMELESSDEPT",
+   "title": "Will LA create a standalone homelessness department before Apr 2027?",
+   "outcome": "Before Apr 1, 2027",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-03-31",
+   "days_to_deadline": 98.27,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXLAHOMELESSDEPT"
+  },
+  {
+   "task_id": "bench:KXBLUESLIP-26-28JAN01",
+   "ticker": "KXBLUESLIP-26-28JAN01",
+   "event_ticker": "KXBLUESLIP-26",
+   "series_ticker": "KXBLUESLIP",
+   "title": "Will it be reported by any of the Source Agencies that the Senate Judiciary Committee holds a hearing for, or votes to report, a district-court or U.S.-attorney nomination associated with a state where a sitting home-state senator has not returned an affirmative blue slip before Jan 1, 2028?",
+   "outcome": "Before Jan 1, 2028",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 373.27,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXBLUESLIP"
+  },
+  {
+   "task_id": "bench:KXSTEVENSCAUCUS-27JAN-JAN03",
+   "ticker": "KXSTEVENSCAUCUS-27JAN-JAN03",
+   "event_ticker": "KXSTEVENSCAUCUS-27JAN",
+   "series_ticker": "KXSTEVENSCAUCUS",
+   "title": "Will Haley Stevens leave the House Democratic Caucus before Jan 3, 2027?",
+   "outcome": "Before Jan 3, 2027",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-01-02",
+   "days_to_deadline": 10.27,
+   "related": {
+    "siblings": 0,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXSTEVENSCAUCUS"
+  },
+  {
+   "task_id": "bench:KXNEXTJUDICIARYCHAIR-28JAN01-SWHI",
+   "ticker": "KXNEXTJUDICIARYCHAIR-28JAN01-SWHI",
+   "event_ticker": "KXNEXTJUDICIARYCHAIR-28JAN01",
+   "series_ticker": "KXNEXTJUDICIARYCHAIR",
+   "title": "Will Sheldon Whitehouse be the next chair of the United States Senate Committee on the Judiciary before Jan 1, 2028?",
+   "outcome": "Sheldon Whitehouse",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 373.27,
+   "related": {
+    "siblings": 4,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXNEXTJUDICIARYCHAIR"
+  },
+  {
+   "task_id": "bench:KXUKCABOUT-BURNN28JAN01-MFAH",
+   "ticker": "KXUKCABOUT-BURNN28JAN01-MFAH",
+   "event_ticker": "KXUKCABOUT-BURNN28JAN01",
+   "series_ticker": "KXUKCABOUT",
+   "title": "Will Miatta Fahnbulleh be the next to leave the Burnham Cabinet?",
+   "outcome": "Miatta Fahnbulleh",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 373.27,
+   "related": {
+    "siblings": 22,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXUKCABOUT"
+  },
+  {
+   "task_id": "bench:KXTRUMPNATIONALADDRESS-27-27JAN01",
+   "ticker": "KXTRUMPNATIONALADDRESS-27-27JAN01",
+   "event_ticker": "KXTRUMPNATIONALADDRESS-27",
+   "series_ticker": "KXTRUMPNATIONALADDRESS",
+   "title": "Will it be reported by at least four of the seven Source Agencies named in Additional Details that President Donald Trump gives his next qualifying address to the nation, as defined in Additional Details before Jan 1, 2027?",
+   "outcome": "Before Jan 1, 2027",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 8.27,
+   "related": {
+    "siblings": 3,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXTRUMPNATIONALADDRESS"
+  },
+  {
+   "task_id": "bench:KXCHIPREVIEWLAW-26NOV-28JAN01",
+   "ticker": "KXCHIPREVIEWLAW-26NOV-28JAN01",
+   "event_ticker": "KXCHIPREVIEWLAW-26NOV",
+   "series_ticker": "KXCHIPREVIEWLAW",
+   "title": "Will congressional chip export license review become law before Jan 1, 2028?",
+   "outcome": "Before Jan 1, 2028",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 373.27,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXCHIPREVIEWLAW"
+  },
+  {
+   "task_id": "bench:KXDCCCCHAIR-27MAR02-JCRO",
+   "ticker": "KXDCCCCHAIR-27MAR02-JCRO",
+   "event_ticker": "KXDCCCCHAIR-27MAR02",
+   "series_ticker": "KXDCCCCHAIR",
+   "title": "Will Jason Crow be the next Chair of the Democratic Congressional Campaign Committee (DCCC) before Mar 2, 2027?",
+   "outcome": "Jason Crow",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-03-01",
+   "days_to_deadline": 68.27,
+   "related": {
+    "siblings": 10,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXDCCCCHAIR"
+  },
+  {
+   "task_id": "bench:KXIDGROUNDWATER-26AUG17-A1100",
+   "ticker": "KXIDGROUNDWATER-26AUG17-A1100",
+   "event_ticker": "KXIDGROUNDWATER-26AUG17",
+   "series_ticker": "KXIDGROUNDWATER",
+   "title": "Will the total number of ground water rights listed as subject to curtailment for the 2027 irrigation season under the Idaho Department of Water Resources' operative curtailment orders in the Surface Water Coalition delivery call be above 1100 as of October 31, 2027?",
+   "outcome": "Above 1,100",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-10-31",
+   "days_to_deadline": 312.27,
+   "related": {
+    "siblings": 11,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXIDGROUNDWATER"
+  },
+  {
+   "task_id": "bench:KXDJTATTACKVANCE-26NOV-27JAN01",
+   "ticker": "KXDJTATTACKVANCE-26NOV-27JAN01",
+   "event_ticker": "KXDJTATTACKVANCE-26NOV",
+   "series_ticker": "KXDJTATTACKVANCE",
+   "title": "Will Trump publicly criticize JD Vance before Jan 1, 2027?",
+   "outcome": "Before Jan 1, 2027",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 8.27,
+   "related": {
+    "siblings": 3,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXDJTATTACKVANCE"
+  },
+  {
+   "task_id": "bench:KXKOSA-26-27",
+   "ticker": "KXKOSA-26-27",
+   "event_ticker": "KXKOSA-26",
+   "series_ticker": "KXKOSA",
+   "title": "Will the Kids Online Safety Act become law?",
+   "outcome": "Before 2027",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 8.27,
+   "related": {
+    "siblings": 0,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXKOSA"
+  },
+  {
+   "task_id": "bench:KXCCAPR-28JAN01-10",
+   "ticker": "KXCCAPR-28JAN01-10",
+   "event_ticker": "KXCCAPR-28JAN01",
+   "series_ticker": "KXCCAPR",
+   "title": "Will the US cap credit card interest rates at 10% or lower?",
+   "outcome": "10% or lower",
+   "topic": "politics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 373.27,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXCCAPR"
+  },
+  {
+   "task_id": "bench:KXCHINALIST-26JUL-MOON",
+   "ticker": "KXCHINALIST-26JUL-MOON",
+   "event_ticker": "KXCHINALIST-26JUL",
+   "series_ticker": "KXCHINALIST",
+   "title": "Will the United States Department of Defense announce the inclusion of Moonshot AI as an expressly named entity on the unclassified \u00a71260H list of Chinese military companies before Jul 1, 2027?",
+   "outcome": "Moonshot AI",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-06-30",
+   "days_to_deadline": 189.27,
+   "related": {
+    "siblings": 5,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXCHINALIST"
+  },
+  {
+   "task_id": "bench:KXINDIATARIFF-FOODPREP27FEB01-T39.9",
+   "ticker": "KXINDIATARIFF-FOODPREP27FEB01-T39.9",
+   "event_ticker": "KXINDIATARIFF-FOODPREP27FEB01",
+   "series_ticker": "KXINDIATARIFF",
+   "title": "Will the additional U.S. tariff on Indian HTSUS 2106.90 goods be above 39.9% before Feb 1, 2027?",
+   "outcome": "Above 39.9%",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-01-31",
+   "days_to_deadline": 39.27,
+   "related": {
+    "siblings": 4,
+    "series": 5,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXINDIATARIFF"
+  },
+  {
+   "task_id": "bench:KXUSCHINAOILDEAL-28-27JUL01",
+   "ticker": "KXUSCHINAOILDEAL-28-27JUL01",
+   "event_ticker": "KXUSCHINAOILDEAL-28",
+   "series_ticker": "KXUSCHINAOILDEAL",
+   "title": "Will the US and China agree to ship US crude for refining before Jul 1, 2027?",
+   "outcome": "Before Jul 1, 2027",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-06-30",
+   "days_to_deadline": 189.27,
+   "related": {
+    "siblings": 3,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXUSCHINAOILDEAL"
+  },
+  {
+   "task_id": "bench:KXH200REVOKE-27APR01-27JAN01",
+   "ticker": "KXH200REVOKE-27APR01-27JAN01",
+   "event_ticker": "KXH200REVOKE-27APR01",
+   "series_ticker": "KXH200REVOKE",
+   "title": "Will the U.S. suspend or revoke any Nvidia H200 export license to China before Jan 1, 2027?",
+   "outcome": "Before Jan 1, 2027",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 8.27,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXH200REVOKE"
+  },
+  {
+   "task_id": "bench:KXNETANYAHUOPPANNOUNCEOUT-28JAN01-28JAN01",
+   "ticker": "KXNETANYAHUOPPANNOUNCEOUT-28JAN01-28JAN01",
+   "event_ticker": "KXNETANYAHUOPPANNOUNCEOUT-28JAN01",
+   "series_ticker": "KXNETANYAHUOPPANNOUNCEOUT",
+   "title": "Will Benjamin Netanyahu be out as Israel's Leader of the Opposition before Jan 1, 2028?",
+   "outcome": "Before Jan 1, 2028",
+   "topic": "geopolitics",
+   "category": "elections",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 373.27,
+   "related": {
+    "siblings": 3,
+    "series": 0,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXNETANYAHUOPPANNOUNCEOUT"
+  },
+  {
+   "task_id": "bench:KXBRFINMIN-26OCT25-RFON",
+   "ticker": "KXBRFINMIN-26OCT25-RFON",
+   "event_ticker": "KXBRFINMIN-26OCT25",
+   "series_ticker": "KXBRFINMIN",
+   "title": "Will Rafael Fonteles be Minister of Finance as a result of the government formation following the 2026 Brazilian general election?",
+   "outcome": "Rafael Fonteles",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-06-30",
+   "days_to_deadline": 189.27,
+   "related": {
+    "siblings": 10,
+    "series": 0,
+    "keyword_ge_0.5": 3
+   },
+   "cluster": "KXBRFINMIN"
+  },
+  {
+   "task_id": "bench:KXLORDSINTRO-28-27JUL01",
+   "ticker": "KXLORDSINTRO-28-27JUL01",
+   "event_ticker": "KXLORDSINTRO-28",
+   "series_ticker": "KXLORDSINTRO",
+   "title": "Will the UK government introduce a Lords abolition bill before Jul 1, 2027?",
+   "outcome": "Before Jul 1, 2027",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-06-30",
+   "days_to_deadline": 189.27,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXLORDSINTRO"
+  },
+  {
+   "task_id": "bench:KXVENEZDEFACTO-27JAN01-EGON",
+   "ticker": "KXVENEZDEFACTO-27JAN01-EGON",
+   "event_ticker": "KXVENEZDEFACTO-27JAN01",
+   "series_ticker": "KXVENEZDEFACTO",
+   "title": "Will Edmundo Gonz\u00e1lez Urrutia de facto hold head of state of Venezuela at the end of 2026?",
+   "outcome": "Edmundo Gonz\u00e1lez Urrutia",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 8.27,
+   "related": {
+    "siblings": 7,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXVENEZDEFACTO"
+  },
+  {
+   "task_id": "bench:KXARGFALKLANDS-28JAN01-28JAN01",
+   "ticker": "KXARGFALKLANDS-28JAN01-28JAN01",
+   "event_ticker": "KXARGFALKLANDS-28JAN01",
+   "series_ticker": "KXARGFALKLANDS",
+   "title": "Will Argentina pass its Falklands sovereignty bill before Jan 1, 2028?",
+   "outcome": "Before Jan 1, 2028",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 373.27,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXARGFALKLANDS"
+  },
+  {
+   "task_id": "bench:KXFRANCEBUDGET-27JAN01",
+   "ticker": "KXFRANCEBUDGET-27JAN01",
+   "event_ticker": "KXFRANCEBUDGET-27JAN01",
+   "series_ticker": "KXFRANCEBUDGET",
+   "title": "Will France enact its 2027 budget before Jan 1, 2027?",
+   "outcome": "Yes",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 8.27,
+   "related": {
+    "siblings": 0,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXFRANCEBUDGET"
+  },
+  {
+   "task_id": "bench:KXUSKRTARIFFRAISE-28-27APR01",
+   "ticker": "KXUSKRTARIFFRAISE-28-27APR01",
+   "event_ticker": "KXUSKRTARIFFRAISE-28",
+   "series_ticker": "KXUSKRTARIFFRAISE",
+   "title": "Will the U.S. raise its general tariff on South Korean goods above 15% before Apr 1, 2027?",
+   "outcome": "Before Apr 1, 2027",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-03-31",
+   "days_to_deadline": 98.27,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXUSKRTARIFFRAISE"
+  },
+  {
+   "task_id": "bench:KXISRPMTERMLIMIT-28JAN01",
+   "ticker": "KXISRPMTERMLIMIT-28JAN01",
+   "event_ticker": "KXISRPMTERMLIMIT-28JAN01",
+   "series_ticker": "KXISRPMTERMLIMIT",
+   "title": "Will Israel enact term limits for its prime minister?",
+   "outcome": "Yes",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 373.27,
+   "related": {
+    "siblings": 0,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXISRPMTERMLIMIT"
+  },
+  {
+   "task_id": "bench:KXCHIPCEILING-RAISE-28JAN01-28JAN01",
+   "ticker": "KXCHIPCEILING-RAISE-28JAN01-28JAN01",
+   "event_ticker": "KXCHIPCEILING-RAISE-28JAN01",
+   "series_ticker": "KXCHIPCEILING",
+   "title": "Will the U.S. raise its AI chip export ceiling for China before Jan 1, 2028?",
+   "outcome": "Before Jan 1, 2028",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 373.27,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXCHIPCEILING"
+  },
+  {
+   "task_id": "bench:KXUKSOCIALBAN-27-27APR01",
+   "ticker": "KXUKSOCIALBAN-27-27APR01",
+   "event_ticker": "KXUKSOCIALBAN-27",
+   "series_ticker": "KXUKSOCIALBAN",
+   "title": "Will it be reported by any of the Source Agencies that a UK ban on social media platforms offering accounts to users under age 16 is in effect before Apr 1, 2027?",
+   "outcome": "Before Apr 1, 2027",
+   "topic": "geopolitics",
+   "category": "politics",
+   "stratum": "thin",
+   "deadline": "2027-03-31",
+   "days_to_deadline": 98.27,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXUKSOCIALBAN"
+  },
+  {
+   "task_id": "bench:KXRGTIEARN-Q42026-05MAR27",
+   "ticker": "KXRGTIEARN-Q42026-05MAR27",
+   "event_ticker": "KXRGTIEARN-Q42026",
+   "series_ticker": "KXRGTIEARN",
+   "title": "Will Rigetti Computing release Q4 FY2026 earnings the week ending Mar 5, 2027?",
+   "outcome": "week ending Mar 5",
+   "topic": "economics",
+   "category": "companies",
+   "stratum": "thin",
+   "deadline": "2027-03-05",
+   "days_to_deadline": 72.27,
+   "related": {
+    "siblings": 4,
+    "series": 0,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXRGTIEARN"
+  },
+  {
+   "task_id": "bench:KXCTMFPERMITS-27MAY03-T3500",
+   "ticker": "KXCTMFPERMITS-27MAY03-T3500",
+   "event_ticker": "KXCTMFPERMITS-27MAY03",
+   "series_ticker": "KXCTMFPERMITS",
+   "title": "Will the number of privately owned housing units authorized by building permits in Connecticut in structures with 5 units or more in 2026 be above 3,500 units?",
+   "outcome": "Above 3,500 units",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "middle",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 8.27,
+   "related": {
+    "siblings": 9,
+    "series": 0,
+    "keyword_ge_0.5": 4
+   },
+   "cluster": "KXCTMFPERMITS"
+  },
+  {
+   "task_id": "bench:COSTCOHOTDOG-28",
+   "ticker": "COSTCOHOTDOG-28",
+   "event_ticker": "COSTCOHOTDOG",
+   "series_ticker": "KXCOSTCOHOTDOG",
+   "title": "Will Costco change the price of hot dog combo before 2028?",
+   "outcome": "Before 2028",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "middle",
+   "deadline": "2027-12-31",
+   "days_to_deadline": 373.27,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXCOSTCOHOTDOG"
+  },
+  {
+   "task_id": "bench:KXBALANCESHEET-EO26-6.8",
+   "ticker": "KXBALANCESHEET-EO26-6.8",
+   "event_ticker": "KXBALANCESHEET-EO26",
+   "series_ticker": "KXBALANCESHEET",
+   "title": "Size of Fed balance sheet on Dec 30, 2026?",
+   "outcome": "Above $6.8 trillion",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2026-12-30",
+   "days_to_deadline": 7.27,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXBALANCESHEET"
+  },
+  {
+   "task_id": "bench:KXWENBACONATOR-27JAN02-T8.76",
+   "ticker": "KXWENBACONATOR-27JAN02-T8.76",
+   "event_ticker": "KXWENBACONATOR-27JAN02",
+   "series_ticker": "KXWENBACONATOR",
+   "title": "Will the average U.S. price of a Wendy's Baconator for December 2026 be at least $8.76?",
+   "outcome": "At least $8.76",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2027-01-02",
+   "days_to_deadline": 10.27,
+   "related": {
+    "siblings": 6,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXWENBACONATOR"
+  },
+  {
+   "task_id": "bench:KXUSDTTBILL-27FEB28-T64.0",
+   "ticker": "KXUSDTTBILL-27FEB28-T64.0",
+   "event_ticker": "KXUSDTTBILL-27FEB28",
+   "series_ticker": "KXUSDTTBILL",
+   "title": "Will percentage of USDT reserves held in U.S. Treasury Bills at the end of 2026 be above 64.0%?",
+   "outcome": "Above 64.0%",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 8.27,
+   "related": {
+    "siblings": 7,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXUSDTTBILL"
+  },
+  {
+   "task_id": "bench:KXNVVISIT-27JUN30-T51",
+   "ticker": "KXNVVISIT-27JUN30-T51",
+   "event_ticker": "KXNVVISIT-27JUN30",
+   "series_ticker": "KXNVVISIT",
+   "title": "Will Nevada\u2019s statewide visitor volume for 2026 be above 51 million?",
+   "outcome": "Above 51 million",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2027-06-30",
+   "days_to_deadline": 189.27,
+   "related": {
+    "siblings": 7,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXNVVISIT"
+  },
+  {
+   "task_id": "bench:KXTRUMPTRADEGAP-27FEB04-T150",
+   "ticker": "KXTRUMPTRADEGAP-27FEB04-T150",
+   "event_ticker": "KXTRUMPTRADEGAP-27FEB04",
+   "series_ticker": "KXTRUMPTRADEGAP",
+   "title": "Will the U.S. goods trade deficit with China before January 1, 2027 be below $150B?",
+   "outcome": "Below $150B",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 8.27,
+   "related": {
+    "siblings": 0,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXTRUMPTRADEGAP"
+  },
+  {
+   "task_id": "bench:KXMUGUIDREV-Q3FY27-T74B",
+   "ticker": "KXMUGUIDREV-Q3FY27-T74B",
+   "event_ticker": "KXMUGUIDREV-Q3FY27",
+   "series_ticker": "KXMUGUIDREV",
+   "title": "Micron Technology revenue guidance \u00b7 Above $74 billion",
+   "outcome": "Above $74 billion",
+   "topic": "economics",
+   "category": "companies",
+   "stratum": "thin",
+   "deadline": "2027-06-04",
+   "days_to_deadline": 163.27,
+   "related": {
+    "siblings": 8,
+    "series": 0,
+    "keyword_ge_0.5": 3
+   },
+   "cluster": "KXMUGUIDREV"
+  },
+  {
+   "task_id": "bench:KXGDP-27JUL29-T0.0",
+   "ticker": "KXGDP-27JUL29-T0.0",
+   "event_ticker": "KXGDP-27JUL29",
+   "series_ticker": "KXGDP",
+   "title": "Will **real GDP** increase by more than 0.0% in Q2 2027?",
+   "outcome": "Above 0.0%",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2027-06-30",
+   "days_to_deadline": 189.27,
+   "related": {
+    "siblings": 8,
+    "series": 18,
+    "keyword_ge_0.5": 3
+   },
+   "cluster": "KXGDP"
+  },
+  {
+   "task_id": "bench:KXWAGESBEAT-27JAN13-T0.0",
+   "ticker": "KXWAGESBEAT-27JAN13-T0.0",
+   "event_ticker": "KXWAGESBEAT-27JAN13",
+   "series_ticker": "KXWAGESBEAT",
+   "title": "Will U.S. real average hourly earnings growth (all private employees, YoY, seasonally adjusted) for December 2026 be above 0.0%?",
+   "outcome": "Above 0.0%",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2027-01-13",
+   "days_to_deadline": 21.27,
+   "related": {
+    "siblings": 0,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXWAGESBEAT"
+  },
+  {
+   "task_id": "bench:KXNYCRENTSY-26-T6",
+   "ticker": "KXNYCRENTSY-26-T6",
+   "event_ticker": "KXNYCRENTSY-26",
+   "series_ticker": "KXNYCRENTSY",
+   "title": "Will New York City rent grow above 6% in December 2026?",
+   "outcome": "Above 6%",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "days_to_deadline": 8.27,
+   "related": {
+    "siblings": 7,
+    "series": 0,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXNYCRENTSY"
+  },
+  {
+   "task_id": "bench:KXUSEDCARCPI-27JAN13-T176",
+   "ticker": "KXUSEDCARCPI-27JAN13-T176",
+   "event_ticker": "KXUSEDCARCPI-27JAN13",
+   "series_ticker": "KXUSEDCARCPI",
+   "title": "Will US used cars and trucks CPI for December 2026 be above 176?",
+   "outcome": "Above 176",
+   "topic": "economics",
+   "category": "economics",
+   "stratum": "thin",
+   "deadline": "2027-01-13",
+   "days_to_deadline": 21.27,
+   "related": {
+    "siblings": 3,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXUSEDCARCPI"
+  },
+  {
+   "task_id": "bench:KXAMZNGUIDCAPEXA-FY27-T285B",
+   "ticker": "KXAMZNGUIDCAPEXA-FY27-T285B",
+   "event_ticker": "KXAMZNGUIDCAPEXA-FY27",
+   "series_ticker": "KXAMZNGUIDCAPEXA",
+   "title": "Amazon CAPEX guidance \u00b7 Above $285 billion",
+   "outcome": "Above $285 billion",
+   "topic": "economics",
+   "category": "companies",
+   "stratum": "thin",
+   "deadline": "2027-03-31",
+   "days_to_deadline": 98.27,
+   "related": {
+    "siblings": 8,
+    "series": 0,
+    "keyword_ge_0.5": 3
+   },
+   "cluster": "KXAMZNGUIDCAPEXA"
+  }
+ ],
+ "funnel": {
+  "filter": {
+   "priced_in_scope": 44465,
+   "sports_fallback": 66,
+   "d54_excluded": 3430,
+   "out_of_band": 8247,
+   "wording_links_market_site": 0,
+   "kept": 32722,
+   "sports_reasons": {
+    "ticker": 43,
+    "keyword:mls": 1,
+    "keyword:football": 1,
+    "keyword:golf": 21
+   }
+  },
+  "eligibility": {
+   "not_thin_or_middle": 27892,
+   "market_derived": 1236,
+   "excluded_pilot_m5": 1519,
+   "deadline": 1133,
+   "no_related": 70,
+   "twin_of_excluded": 246
+  },
+  "eligible": 626,
+  "sealed_or_named": 0,
+  "eligible_series_per_topic": {
+   "politics": 145,
+   "geopolitics": 32,
+   "economics": 72
+  }
+ },
+ "exclusions": {
+  "events": 850,
+  "series": 476,
+  "tickers": 493,
+  "sources": [
+   "method-pilot-launch:eval/method_v1/pilot/pilot_pull_1_20261212T192911Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/pilot_pull_2_20261213T010830Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/pilot_pull_3_20261217T133053Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/live/pilot_pull_1_20261220T010005Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/pilot_drop_m5.json",
+   "bank:skill-bench-1",
+   "bank:skill-bench-2",
+   "demo:_superseded_d1_home_sales_before_bound_rule",
+   "demo:albanese-next-pm",
+   "demo:d1_home_sales",
+   "demo:d2_mcconnell_veto",
+   "demo:d3_christie_run",
+   "demo:d4_ai_pareto_google",
+   "demo:d5_rba_february",
+   "demo:d6_australia_russia_sanctions",
+   "demo:d7_natural_gas_4usd",
+   "demo:darwin-port",
+   "demo:local_d1_home_sales",
+   "demo:local_d5_rba_february",
+   "track:batch-20261221",
+   "bank:a5-20261223b",
+   "bank:l-20261224",
+   "bank:left-out-compare"
+  ],
+  "ref": "method-pilot-launch",
+  "sha256": "2c4c9b04c168cece670b0a7365a655fbaf6d720c1f86ba4fd2f76f236998cffe"
+ }
+}

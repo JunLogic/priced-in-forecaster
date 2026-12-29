@@ -1,0 +1,816 @@
+{
+ "as_of": 1797728405,
+ "as_of_utc": "2026-12-20T01:00:05+00:00",
+ "bank_version": "bank-v0.3.1",
+ "base_rate_refuse_events": [
+  "KXC4POS-03JAN27B",
+  "KXCASINOADS-10JAN27",
+  "KXCRYPTOSTRUCTURE-26JAN",
+  "KXDOJEPSTEINFILES-28",
+  "KXEMPLOYMENTCOMBO-26DEC",
+  "KXEUREF-30",
+  "KXFULLTERMSKPRES-29",
+  "KXGAVOTECHARGE",
+  "KXIMMLEGALSTATUS-26NOV",
+  "KXISRBUDGETPASS-27",
+  "KXMEDICAREAGEHOUSE-26NOV",
+  "KXMEDICAREAGELAW-26NOV",
+  "KXMTSB542-SB54227",
+  "KXNYCDELIVERYACT-27",
+  "KXNYCGROCERY",
+  "KXOKEMOCLOSE-27",
+  "KXPARAMOUNTAPP-07JAN27",
+  "KXSENATEFASTTRACK-28",
+  "KXSENATENOM-HID-28",
+  "KXTAKEOVERNEE-28JAN01",
+  "KXTOP3WEALTH-26DEC31",
+  "KXTSX-26DEC31",
+  "KXUNAMBNOM-28",
+  "KXYUMTBFT-06JAN27",
+  "KXZECMAXMON-ZEC-26DEC31",
+  "NYTOAI-27DEC31"
+ ],
+ "candidates": [
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2028-01-01T04:59:00+00:00",
+   "cluster_id": "cluster:KXNYCGROCERY",
+   "cluster_links": [
+    "event:KXNYCGROCERY"
+   ],
+   "deadline": "2027-12-31",
+   "event_ticker": "KXNYCGROCERY",
+   "liquidity": "middle",
+   "market_id": "kalshi:KXNYCGROCERY-28-JAN01",
+   "primary_thin": false,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXNYCGROCERY",
+   "split": "explore",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXNYCGROCERY-28-JAN01:20261220T010005Z",
+   "ticker": "KXNYCGROCERY-28-JAN01",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2030-07-01T03:59:00+00:00",
+   "cluster_id": "cluster:KXFULLTERMSKPRES-29",
+   "cluster_links": [
+    "event:KXFULLTERMSKPRES-29"
+   ],
+   "deadline": "2030-06-03",
+   "event_ticker": "KXFULLTERMSKPRES-29",
+   "liquidity": "middle",
+   "market_id": "kalshi:KXFULLTERMSKPRES-29",
+   "primary_thin": false,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXFULLTERMSKPRES",
+   "split": "confirm",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXFULLTERMSKPRES-29:20261220T010005Z",
+   "ticker": "KXFULLTERMSKPRES-29",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "science and technology",
+   "close_time_utc": "2028-01-01T04:59:00+00:00",
+   "cluster_id": "cluster:NYTOAI-27DEC31",
+   "cluster_links": [
+    "event:NYTOAI-27DEC31",
+    "who:new-time-wins-york"
+   ],
+   "deadline": "2027-12-31",
+   "event_ticker": "NYTOAI-27DEC31",
+   "liquidity": "middle",
+   "market_id": "kalshi:NYTOAI-27DEC31",
+   "primary_thin": false,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXNYTOAI",
+   "split": "explore",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:NYTOAI-27DEC31:20261220T010005Z",
+   "ticker": "NYTOAI-27DEC31",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "economics",
+   "close_time_utc": "2027-01-01T04:59:00+00:00",
+   "cluster_id": "cluster:KXTOP3WEALTH-26DEC31",
+   "cluster_links": [
+    "event:KXTOP3WEALTH-26DEC31",
+    "who:larry-page"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXTOP3WEALTH-26DEC31",
+   "liquidity": "middle",
+   "market_id": "kalshi:KXTOP3WEALTH-26DEC31-LARRP",
+   "primary_thin": false,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXTOP3WEALTH",
+   "split": "explore",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXTOP3WEALTH-26DEC31-LARRP:20261220T010005Z",
+   "ticker": "KXTOP3WEALTH-26DEC31-LARRP",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2027-03-01T04:59:00+00:00",
+   "cluster_id": "cluster:KXMTSB542-SB54227",
+   "cluster_links": [
+    "event:KXMTSB542-SB54227"
+   ],
+   "deadline": "2027-02-28",
+   "event_ticker": "KXMTSB542-SB54227",
+   "liquidity": "middle",
+   "market_id": "kalshi:KXMTSB542-SB54227",
+   "primary_thin": false,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXMTSB542",
+   "split": "explore",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXMTSB542-SB54227:20261220T010005Z",
+   "ticker": "KXMTSB542-SB54227",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2027-01-01T04:59:00+00:00",
+   "cluster_id": "cluster:KXNYCDELIVERYACT-27",
+   "cluster_links": [
+    "event:KXNYCDELIVERYACT-27"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXNYCDELIVERYACT-27",
+   "liquidity": "middle",
+   "market_id": "kalshi:KXNYCDELIVERYACT-27-DPA",
+   "primary_thin": false,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXNYCDELIVERYACT",
+   "split": "explore",
+   "stratum": "no_sibling",
+   "task_id": "forecast:kalshi:KXNYCDELIVERYACT-27-DPA:20261220T010005Z",
+   "ticker": "KXNYCDELIVERYACT-27-DPA",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "financials",
+   "close_time_utc": "2027-01-31T15:00:00+00:00",
+   "cluster_id": "cluster:KXC4POS-03JAN27B",
+   "cluster_links": [
+    "event:KXC4POS-03JAN27B"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXC4POS-03JAN27B",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXC4POS-03JAN27B-T160",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXC4POS",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXC4POS-03JAN27B-T160:20261220T010005Z",
+   "ticker": "KXC4POS-03JAN27B-T160",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "financials",
+   "close_time_utc": "2027-01-31T15:00:00+00:00",
+   "cluster_id": "cluster:KXC4POS-03JAN27B",
+   "cluster_links": [
+    "event:KXC4POS-03JAN27B"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXC4POS-03JAN27B",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXC4POS-03JAN27B-T143",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXC4POS",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXC4POS-03JAN27B-T143:20261220T010005Z",
+   "ticker": "KXC4POS-03JAN27B-T143",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "economics",
+   "close_time_utc": "2027-01-08T13:29:00+00:00",
+   "cluster_id": "cluster:KXEMPLOYMENTCOMBO-26DEC",
+   "cluster_links": [
+    "event:KXEMPLOYMENTCOMBO-26DEC",
+    "who:100k-growth-nfp-u3"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXEMPLOYMENTCOMBO-26DEC",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXEMPLOYMENTCOMBO-26DEC-4.1-100K",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXEMPLOYMENTCOMBO",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXEMPLOYMENTCOMBO-26DEC-4.1-100K:20261220T010005Z",
+   "ticker": "KXEMPLOYMENTCOMBO-26DEC-4.1-100K",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "economics",
+   "close_time_utc": "2027-01-08T13:29:00+00:00",
+   "cluster_id": "cluster:KXEMPLOYMENTCOMBO-26DEC",
+   "cluster_links": [
+    "event:KXEMPLOYMENTCOMBO-26DEC",
+    "who:100k-growth-nfp-u3"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXEMPLOYMENTCOMBO-26DEC",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXEMPLOYMENTCOMBO-26DEC-4.0-100K",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXEMPLOYMENTCOMBO",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXEMPLOYMENTCOMBO-26DEC-4.0-100K:20261220T010005Z",
+   "ticker": "KXEMPLOYMENTCOMBO-26DEC-4.0-100K",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "financials",
+   "close_time_utc": "2027-01-31T15:00:00+00:00",
+   "cluster_id": "cluster:KXPARAMOUNTAPP-07JAN27",
+   "cluster_links": [
+    "event:KXPARAMOUNTAPP-07JAN27"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXPARAMOUNTAPP-07JAN27",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXPARAMOUNTAPP-07JAN27-T90P5",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXPARAMOUNTAPP",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXPARAMOUNTAPP-07JAN27-T90P5:20261220T010005Z",
+   "ticker": "KXPARAMOUNTAPP-07JAN27-T90P5",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "financials",
+   "close_time_utc": "2027-01-31T15:00:00+00:00",
+   "cluster_id": "cluster:KXPARAMOUNTAPP-07JAN27",
+   "cluster_links": [
+    "event:KXPARAMOUNTAPP-07JAN27"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXPARAMOUNTAPP-07JAN27",
+   "liquidity": "middle",
+   "market_id": "kalshi:KXPARAMOUNTAPP-07JAN27-T60P5",
+   "primary_thin": false,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXPARAMOUNTAPP",
+   "split": "confirm",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXPARAMOUNTAPP-07JAN27-T60P5:20261220T010005Z",
+   "ticker": "KXPARAMOUNTAPP-07JAN27-T60P5",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2028-11-07T15:00:00+00:00",
+   "cluster_id": "cluster:KXUNAMBNOM-28",
+   "cluster_links": [
+    "event:KXUNAMBNOM-28",
+    "who:lawler-mike"
+   ],
+   "deadline": "2028-11-06",
+   "event_ticker": "KXUNAMBNOM-28",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXUNAMBNOM-28-MLAW",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXUNAMBNOM",
+   "split": "explore",
+   "stratum": "ladder_siblings",
+   "task_id": "forecast:kalshi:KXUNAMBNOM-28-MLAW:20261220T010005Z",
+   "ticker": "KXUNAMBNOM-28-MLAW",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "crypto",
+   "close_time_utc": "2027-01-01T04:59:59+00:00",
+   "cluster_id": "cluster:KXZECMAXMON-ZEC-26DEC31",
+   "cluster_links": [
+    "event:KXZECMAXMON-ZEC-26DEC31",
+    "event:KXZECMINMON-ZEC-26DEC31",
+    "event:KXZECMINY-ZEC-26DEC31",
+    "event:KXZECY-27JAN0100"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXZECMAXMON-ZEC-26DEC31",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXZECMAXMON-ZEC-26DEC31-100000",
+   "primary_thin": false,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXZECMAXMON",
+   "split": "explore",
+   "stratum": "crypto_threshold",
+   "task_id": "forecast:kalshi:KXZECMAXMON-ZEC-26DEC31-100000:20261220T010005Z",
+   "ticker": "KXZECMAXMON-ZEC-26DEC31-100000",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2028-01-01T15:00:00+00:00",
+   "cluster_id": "cluster:KXCRYPTOSTRUCTURE-26JAN",
+   "cluster_links": [
+    "event:KXCRYPTOSTRUCTURE-26JAN"
+   ],
+   "deadline": "2027-12-31",
+   "event_ticker": "KXCRYPTOSTRUCTURE-26JAN",
+   "liquidity": "liquid",
+   "market_id": "kalshi:KXCRYPTOSTRUCTURE-27JAN-28",
+   "primary_thin": false,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXCRYPTOSTRUCTURE",
+   "split": "explore",
+   "stratum": "crypto_event",
+   "task_id": "forecast:kalshi:KXCRYPTOSTRUCTURE-27JAN-28:20261220T010005Z",
+   "ticker": "KXCRYPTOSTRUCTURE-27JAN-28",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "financials",
+   "close_time_utc": "2028-01-01T04:59:00+00:00",
+   "cluster_id": "cluster:KXTAKEOVERNEE-28JAN01",
+   "cluster_links": [
+    "event:KXTAKEOVERNEE-28JAN01"
+   ],
+   "deadline": "2027-12-31",
+   "event_ticker": "KXTAKEOVERNEE-28JAN01",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXTAKEOVERNEE-28JAN01",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXTAKEOVERNEE",
+   "split": "confirm",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXTAKEOVERNEE-28JAN01:20261220T010005Z",
+   "ticker": "KXTAKEOVERNEE-28JAN01",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "elections",
+   "close_time_utc": "2030-01-01T15:00:00+00:00",
+   "cluster_id": "cluster:KXEUREF-30",
+   "cluster_links": [
+    "event:KXEUREF-30",
+    "who:france"
+   ],
+   "deadline": "2029-12-31",
+   "event_ticker": "KXEUREF-30",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXEUREF-30-FRA",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXEUREF",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXEUREF-30-FRA:20261220T010005Z",
+   "ticker": "KXEUREF-30-FRA",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2028-01-01T04:59:00+00:00",
+   "cluster_id": "cluster:KXMEDICAREAGELAW-26NOV",
+   "cluster_links": [
+    "event:KXMEDICAREAGEHOUSE-26NOV",
+    "event:KXMEDICAREAGELAW-26NOV"
+   ],
+   "deadline": "2027-12-31",
+   "event_ticker": "KXMEDICAREAGELAW-26NOV",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXMEDICAREAGELAW-26NOV",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXMEDICAREAGELAW",
+   "split": "confirm",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXMEDICAREAGELAW-26NOV:20261220T010005Z",
+   "ticker": "KXMEDICAREAGELAW-26NOV",
+   "twin_events": [
+    "KXMEDICAREAGEHOUSE-26NOV"
+   ]
+  },
+  {
+   "as_of": 1797728405,
+   "category": "elections",
+   "close_time_utc": "2028-11-07T15:00:00+00:00",
+   "cluster_id": "cluster:KXSENATENOM-HID-28",
+   "cluster_links": [
+    "event:KXSENATENOM-HID-28",
+    "event:KXSENATENOM-HIR-28",
+    "event:KXSTATELEGHI-28NOV07HIS001",
+    "event:KXSTATELEGHI-28NOV07HIS003",
+    "event:KXSTATELEGHI-28NOV07HIS004",
+    "event:KXSTATELEGHI-28NOV07HIS006",
+    "event:KXSTATELEGHI-28NOV07HIS007",
+    "event:KXSTATELEGHI-28NOV07HIS012",
+    "event:KXSTATELEGHI-28NOV07HIS016",
+    "event:KXSTATELEGHI-28NOV07HIS018",
+    "event:KXSTATELEGHI-28NOV07HIS019",
+    "event:KXSTATELEGHI-28NOV07HIS022",
+    "event:KXSTATELEGHI-28NOV07HIS023",
+    "event:KXSTATELEGHI-28NOV07HIS024",
+    "who:brian-schatz"
+   ],
+   "deadline": "2028-11-07",
+   "event_ticker": "KXSENATENOM-HID-28",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXSENATENOM-HID-28-BSCH",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXSENATENOM",
+   "split": "confirm",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXSENATENOM-HID-28-BSCH:20261220T010005Z",
+   "ticker": "KXSENATENOM-HID-28-BSCH",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "financials",
+   "close_time_utc": "2027-01-01T15:00:00+00:00",
+   "cluster_id": "cluster:KXTSX-26DEC31",
+   "cluster_links": [
+    "event:KXTSX-26DEC31"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXTSX-26DEC31",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXTSX-26DEC31-38000",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXTSX",
+   "split": "confirm",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXTSX-26DEC31-38000:20261220T010005Z",
+   "ticker": "KXTSX-26DEC31-38000",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2028-01-01T05:00:00+00:00",
+   "cluster_id": "cluster:KXIMMLEGALSTATUS-26NOV",
+   "cluster_links": [
+    "event:KXIMMLEGALSTATUS-26NOV"
+   ],
+   "deadline": "2027-12-31",
+   "event_ticker": "KXIMMLEGALSTATUS-26NOV",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXIMMLEGALSTATUS-26NOV",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXIMMLEGALSTATUS",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXIMMLEGALSTATUS-26NOV:20261220T010005Z",
+   "ticker": "KXIMMLEGALSTATUS-26NOV",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "financials",
+   "close_time_utc": "2027-01-31T15:00:00+00:00",
+   "cluster_id": "cluster:KXYUMTBFT-06JAN27",
+   "cluster_links": [
+    "event:KXYUMTBFT-06JAN27"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXYUMTBFT-06JAN27",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXYUMTBFT-06JAN27-T102P5",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXYUMTBFT",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXYUMTBFT-06JAN27-T102P5:20261220T010005Z",
+   "ticker": "KXYUMTBFT-06JAN27-T102P5",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2028-01-01T04:59:00+00:00",
+   "cluster_id": "cluster:KXSENATEFASTTRACK-28",
+   "cluster_links": [
+    "event:KXSENATEFASTTRACK-28"
+   ],
+   "deadline": "2027-12-31",
+   "event_ticker": "KXSENATEFASTTRACK-28",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXSENATEFASTTRACK-28-28JAN01",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXSENATEFASTTRACK",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXSENATEFASTTRACK-28-28JAN01:20261220T010005Z",
+   "ticker": "KXSENATEFASTTRACK-28-28JAN01",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "climate and weather",
+   "close_time_utc": "2027-09-07T14:00:00+00:00",
+   "cluster_id": "cluster:KXOKEMOCLOSE-27",
+   "cluster_links": [
+    "event:KXOKEMOCLOSE-27"
+   ],
+   "deadline": "2027-04-11",
+   "event_ticker": "KXOKEMOCLOSE-27",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXOKEMOCLOSE-27-12APR27",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXOKEMOCLOSE",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXOKEMOCLOSE-27-12APR27:20261220T010005Z",
+   "ticker": "KXOKEMOCLOSE-27-12APR27",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2027-04-01T03:59:00+00:00",
+   "cluster_id": "cluster:KXISRBUDGETPASS-27",
+   "cluster_links": [
+    "event:KXISRBUDGETPASS-27"
+   ],
+   "deadline": "2027-03-31",
+   "event_ticker": "KXISRBUDGETPASS-27",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXISRBUDGETPASS-27-27APR01",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXISRBUDGETPASS",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXISRBUDGETPASS-27-27APR01:20261220T010005Z",
+   "ticker": "KXISRBUDGETPASS-27-27APR01",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2027-02-01T04:59:00+00:00",
+   "cluster_id": "cluster:KXDOJEPSTEINFILES-28",
+   "cluster_links": [
+    "event:KXDOJEPSTEINFILES-28"
+   ],
+   "deadline": "2027-01-31",
+   "event_ticker": "KXDOJEPSTEINFILES-28",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXDOJEPSTEINFILES-28-FEB01",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXDOJEPSTEINFILES",
+   "split": "confirm",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXDOJEPSTEINFILES-28-FEB01:20261220T010005Z",
+   "ticker": "KXDOJEPSTEINFILES-28-FEB01",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "financials",
+   "close_time_utc": "2027-01-31T15:00:00+00:00",
+   "cluster_id": "cluster:KXCASINOADS-10JAN27",
+   "cluster_links": [
+    "event:KXCASINOADS-10JAN27"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXCASINOADS-10JAN27",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXCASINOADS-10JAN27-T61",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXCASINOADS",
+   "split": "explore",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXCASINOADS-10JAN27-T61:20261220T010005Z",
+   "ticker": "KXCASINOADS-10JAN27-T61",
+   "twin_events": []
+  },
+  {
+   "as_of": 1797728405,
+   "category": "politics",
+   "close_time_utc": "2027-01-01T04:59:00+00:00",
+   "cluster_id": "cluster:KXGAVOTECHARGE",
+   "cluster_links": [
+    "event:KXGAVOTECHARGE"
+   ],
+   "deadline": "2026-12-31",
+   "event_ticker": "KXGAVOTECHARGE",
+   "liquidity": "thin",
+   "market_id": "kalshi:KXGAVOTECHARGE-27JAN01",
+   "primary_thin": true,
+   "pull_id": "20261220T010005Z",
+   "series_ticker": "KXGAVOTECHARGE",
+   "split": "confirm",
+   "stratum": "thin",
+   "task_id": "forecast:kalshi:KXGAVOTECHARGE-27JAN01:20261220T010005Z",
+   "ticker": "KXGAVOTECHARGE-27JAN01",
+   "twin_events": []
+  }
+ ],
+ "command": "sample --pilot --out E:\\priced-in-pc\\priced-in-launch74\\runs\\method\\live-pilot\\banks --candidates eval/method_v1/pilot/live --pulls 8",
+ "counts": {
+  "by_stratum": {
+   "crypto_event": {
+    "clusters": 1,
+    "questions": 1
+   },
+   "crypto_threshold": {
+    "clusters": 1,
+    "questions": 1
+   },
+   "ladder_siblings": {
+    "clusters": 4,
+    "questions": 7
+   },
+   "no_sibling": {
+    "clusters": 6,
+    "questions": 6
+   },
+   "thin": {
+    "clusters": 13,
+    "questions": 13
+   }
+  },
+  "clusters": 25,
+  "max_questions_per_cluster": 2,
+  "primary_clusters": 23,
+  "primary_questions": 26,
+  "primary_thin_questions": 19,
+  "questions": 28,
+  "split_clusters": {
+   "confirm": 9,
+   "explore": 16
+  },
+  "split_questions": {
+   "confirm": 11,
+   "explore": 17
+  }
+ },
+ "draw": {
+  "crypto_event": {
+   "clusters": 1,
+   "pairs": 0,
+   "pool_events": 7,
+   "shortfall": 0,
+   "skipped_has_sibling": 0,
+   "skipped_linked_to_earlier": 0,
+   "taken": 1,
+   "wanted": 1
+  },
+  "crypto_threshold": {
+   "clusters": 1,
+   "pairs": 0,
+   "pool_events": 43,
+   "shortfall": 0,
+   "skipped_has_sibling": 0,
+   "skipped_linked_to_earlier": 0,
+   "taken": 1,
+   "wanted": 1
+  },
+  "ladder_siblings": {
+   "clusters": 4,
+   "pairs": 3,
+   "pool_events": 778,
+   "shortfall": 0,
+   "skipped_has_sibling": 0,
+   "skipped_linked_to_earlier": 0,
+   "taken": 7,
+   "wanted": 7
+  },
+  "no_sibling": {
+   "clusters": 6,
+   "pairs": 0,
+   "pool_events": 78,
+   "shortfall": 1,
+   "skipped_has_sibling": 10,
+   "skipped_linked_to_earlier": 6,
+   "taken": 6,
+   "wanted": 7
+  },
+  "thin": {
+   "clusters": 13,
+   "pairs": 0,
+   "pool_events": 712,
+   "shortfall": 0,
+   "skipped_has_sibling": 0,
+   "skipped_linked_to_earlier": 5,
+   "taken": 13,
+   "wanted": 13
+  }
+ },
+ "drop_files_applied": [
+  {
+   "decision": "D-90.1",
+   "dropped_clusters": 34,
+   "frozen_events": 76,
+   "name": "m5"
+  }
+ ],
+ "funnel": {
+  "d54_excluded": 3216,
+  "eligible": 3967,
+  "kept": 29391,
+  "out_of_band": 11549,
+  "priced_in_scope": 44208,
+  "pull": {
+   "events": 17989,
+   "markets": 172937,
+   "no_price": 10453,
+   "not_binary_or_not_open": 4990,
+   "out_of_scope": 113286,
+   "pages": 90,
+   "priced_in_scope_markets": 44208,
+   "series_listed": 18226
+  },
+  "sports_fallback": 52,
+  "too_close": 333,
+  "tune_excluded": 458,
+  "untraded": 24633,
+  "wording_links_market_site": 0
+ },
+ "pilot_version": "pilot-sample-v1",
+ "pull": 1,
+ "pull_id": "20261220T010005Z",
+ "quotas": {
+  "dropped_clusters_excluded": 0,
+  "have_before": {
+   "clusters": 0,
+   "crypto_event": 0,
+   "crypto_threshold": 0,
+   "ladder_siblings": 0,
+   "no_sibling": 0,
+   "pairs": 0,
+   "questions": 0,
+   "thin": 0
+  },
+  "pull": 1,
+  "pulls_left_including_this": 8,
+  "pulls_planned": 8,
+  "want": {
+   "clusters": 19,
+   "crypto_event": 1,
+   "crypto_threshold": 1,
+   "ladder_siblings": 7,
+   "no_sibling": 7,
+   "pairs": 7,
+   "questions": 27,
+   "thin": 13
+  }
+ },
+ "raw_dir": "E:\\priced-in-pc\\priced-in-launch74\\runs\\method\\live-pilot\\banks\\20261220T010005Z\\raw",
+ "raw_manifest_sha256": "FC092D62874A156D50E0E4171510D75475ADB8A9321D329CB62B9D15F31C34EF",
+ "seal_version": "seal-v1",
+ "sealed_target_file_sha256": "155A4759616637144CFAFBF8E57E96496D9FFCAEFAED2C73B0B6F2894698B328",
+ "sealed_task_file_sha256": "33C8E8CD96D5B7DD6270A93CDFD269467AE3468A041830924E21C6872674674F",
+ "seconds": 107.9,
+ "seed": 20261220,
+ "shortfalls": {
+  "no_sibling": 1,
+  "questions": 1
+ },
+ "split_version": "split-v1:method-v1-pilot-split-seed-20261213:0.7",
+ "status": "CANDIDATE (dry run; nothing registered)",
+ "target_file_sha256": "00716A7C5EE63C40D6AB186CA3D28233B0EF5E3971E15159AA0CCE14E8F00322",
+ "task_file": "E:/priced-in-pc/priced-in-launch74/runs/method/live-pilot/banks/20261220T010005Z/tasks/forecast.jsonl (not committed: it holds the visible prices)",
+ "task_file_sha256": "9936385A0042D21B8BF838F043A6236AECEF398F3907C611F970927C94E50116",
+ "venue": "kalshi"
+}

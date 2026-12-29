@@ -1,0 +1,37 @@
+{
+ "about": "The map of linked questions. Format and rules: docs/method/WHAT_IF.md. Numbers are chances; code checks them against both headline numbers.",
+ "nodes": [
+  {"id": "aukus", "forecast": "aukus-first-submarine-rotation"},
+  {"id": "taiwan", "p": 0.05, "short": "A military crisis over Taiwan draws in US forces", "by": "by the end of 2027", "from": "assumption",
+   "says": "Our assumption: 5%. It is a round number for “unlikely, but nobody would rule it out”."},
+  {"id": "china", "forecast": "china-trade-measure-australia"},
+  {"id": "darwin", "forecast": "darwin-port"},
+  {"id": "labor", "p": 0.495, "short": "Labor wins the next election", "by": "and governs; due by May 2028", "from": "market",
+   "says": "The price on a prediction market on 22 December 2026, taken from our Albanese report."},
+  {"id": "albanese", "forecast": "albanese-next-pm"},
+  {"id": "congress", "p": 0.97, "short": "The Party Congress meets in 2027", "by": "as planned", "from": "assumption",
+   "says": "Our assumption: 97%. The congress has met every five years since 1977."},
+  {"id": "li", "forecast": "li-qiang-standing-committee"}
+ ],
+ "rows": [["aukus", "taiwan", "china", "darwin"], ["labor", "albanese"], ["congress", "li"]],
+ "links": [
+  {"from": "taiwan", "to": "aukus", "title": "A Taiwan crisis and the US submarine", "if_yes": 0.72, "if_no": 0.96, "kind": "assumption", "scenario": ["aukus-first-submarine-rotation", "taiwan"],
+   "reason": "In a crisis the US Navy might keep its submarines near Taiwan instead of starting a rotation in Western Australia."},
+  {"from": "taiwan", "to": "china", "title": "A Taiwan crisis and Chinese trade measures", "if_yes": 0.24, "if_no": 0.06, "kind": "assumption", "scenario": ["china-trade-measure-australia", "taiwan"],
+   "reason": "If Australia sided with Washington, Beijing could answer with trade measures, as it did in the quarrel of 2020."},
+  {"from": "darwin", "to": "china", "title": "Darwin Port and Chinese trade measures", "if_yes": 0.16, "if_no": 0.06, "kind": "assumption", "scenario": ["china-trade-measure-australia", "darwin"],
+   "reason": "The port is leased to a Chinese company, and China’s ambassador has warned that taking it back would harm trade."},
+  {"from": "labor", "to": "albanese", "title": "A Labor win and Albanese", "if_yes": 0.79, "if_no": 0.0, "kind": "logic",
+   "reason": "He can only be prime minister after the election if Labor wins it. A Labor win is not quite enough, because Labor may have replaced him first.",
+   "clash": "If Labor does not win the election, Albanese cannot be the prime minister who follows it."},
+  {"from": "congress", "to": "li", "title": "The Party Congress and Li Qiang", "if_yes": 0.4037, "if_no": 0.0, "kind": "logic",
+   "reason": "The new leadership is chosen at the congress. If it does not meet in 2027, the question ends in No.",
+   "clash": "If the congress does not meet in 2027, Li cannot be chosen by the deadline."}
+ ],
+ "left_out": [
+  {"pair": "Labor winning, and Darwin Port", "why": "Both big parties have promised to end the lease, and the election may come after the port question’s deadline."},
+  {"pair": "Labor winning, and the submarines", "why": "Both big parties support AUKUS."},
+  {"pair": "A Taiwan crisis, and Darwin Port", "why": "It could go either way: a stronger reason to take the port back, or a government too busy to do it."},
+  {"pair": "Li Qiang, and any question about Australia", "why": "We know of no reason why one would tell us anything about the other."}
+ ]
+}

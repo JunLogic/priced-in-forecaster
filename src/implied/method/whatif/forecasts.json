@@ -1,0 +1,307 @@
+{
+ "darwin-port": {
+  "question": {
+   "text": "Will the Australian Government formally move to end Landbridge's lease of Darwin Port by 31 December 2027?",
+   "yes_if": "YES if, by 31 December 2027, the Commonwealth introduces legislation to acquire or terminate Landbridge's Darwin Port lease, issues a formal compulsory acquisition or termination notice, or signs a binding agreement for the lease to pass to the Commonwealth or an Australian owner. Statements of intent, reviews and non-binding talks do not count. NO otherwise.",
+   "deadline": "2027-12-31",
+   "edge_cases": [
+    "A sale by Landbridge to a private Australian buyer under a binding agreement counts",
+    "Northern Territory (not Commonwealth) action alone may not count unless the Commonwealth is party",
+    "Draft legislation released for consultation but not introduced in Parliament does not count",
+    "A non-binding MOU or heads of agreement does not count",
+    "Legislation introduced but not passed still counts"
+   ]
+  },
+  "as_of": "2026-12-24T17:30:03Z",
+  "made_at": "2026-12-25T00:39:44Z",
+  "kind": "single",
+  "q": 0.09710561692110392,
+  "because": "Landbridge refuses to sell and is fighting in an international tribunal, and although the government still promises to reclaim the port, we found no date or legislation for forcing it.",
+  "parts": [
+   {
+    "id": "A",
+    "name": "The whole question",
+    "question": "Will the Australian Government formally move to end Landbridge's lease of Darwin Port by 31 December 2027?",
+    "start": 0.147442,
+    "start_says": "Of 103 past questions about geopolitics, 14% ended in Yes. With only 103 cases we start a little closer to the middle, at 15%.",
+    "p": 0.09710561692110392,
+    "steps": [
+     {
+      "id": "w1",
+      "name": "Landbridge refuses to sell",
+      "learned": "Landbridge says it is not a willing seller and denies any commercial talks about giving up the lease.",
+      "log_lr": -0.4
+     },
+     {
+      "id": "w2",
+      "name": "International arbitration under way",
+      "learned": "Landbridge has taken Australia to an international investment tribunal, in a case that experts say could run for years.",
+      "log_lr": -0.3
+     },
+     {
+      "id": "w3",
+      "name": "Prime minister restates the commitment",
+      "learned": "In November 2026 the prime minister again said the port should be in Australian hands, with the next election as the reported target.",
+      "log_lr": 0.3
+     },
+     {
+      "id": "w4",
+      "name": "Ministers give no timeline",
+      "learned": "The government gave no date for acting, and Marles said the legal processes run on their own schedule.",
+      "log_lr": -0.075
+     }
+    ]
+   }
+  ]
+ },
+ "albanese-next-pm": {
+  "question": {
+   "text": "Will Anthony Albanese be Prime Minister of Australia immediately after the first government is sworn in following the next Australian federal election?",
+   "yes_if": "YES if Anthony Albanese holds the office of Prime Minister of Australia when the first government is sworn in (or continues in office) after the next federal election, as reported by the Governor-General's office and major Australian media. NO if anyone else holds it, including a different Labor leader or if he is replaced before the election.",
+   "deadline": "2028-12-31",
+   "edge_cases": [
+    "Albanese replaced as Labor leader before the election",
+    "Labor wins under a different leader",
+    "Coalition or other party forms government",
+    "Hung parliament with delayed government formation",
+    "Election not held before the deadline"
+   ]
+  },
+  "as_of": "2026-12-22T17:30:06Z",
+  "made_at": "2026-12-23T04:57:34Z",
+  "kind": "chain",
+  "q": 0.39005555922307983,
+  "because": "Albanese will probably still be leader at the election, but after Labor's slump in the polls it is far from clear that Labor will keep government.",
+  "parts": [
+   {
+    "id": "A",
+    "name": "Albanese still leads at election",
+    "question": "Will Anthony Albanese still be Prime Minister and Labor leader on the day of the next Australian federal election?",
+    "start": 0.6875,
+    "start_says": "We counted past cases twice, each time with a rule of its own. Of the 29 completed federal terms that began with elections from 1949 to 2022, 20 ended with the same prime minister still in office and leading the party at the next election. Of the 30 completed federal terms that began with an election from 1946 to 2022, 21 ended with the same prime minister still in office and leading the party at the next election. Together that is 21 of 30 different cases. With only 30 cases we start a little closer to the middle, at 69%.",
+    "p": 0.7573962959351844,
+    "steps": [
+     {
+      "id": "w1",
+      "name": "Albanese says he will stay",
+      "learned": "Albanese has publicly committed to leading Labor into the next election.",
+      "log_lr": 0.25
+     },
+     {
+      "id": "w2",
+      "name": "Labor rules protect a sitting PM",
+      "learned": "An opinion article sets out that removing a Labor prime minister needs 75 per cent of caucus to back a petition, though caucus could change that rule.",
+      "log_lr": 0.25
+     },
+     {
+      "id": "w3",
+      "name": "No ready challenger",
+      "learned": "A political columnist sees no viable challenger and thinks Albanese's close allies are unlikely to push him out.",
+      "log_lr": 0.2
+     },
+     {
+      "id": "w4",
+      "name": "Labor hits record Newspoll low",
+      "learned": "Newspoll had Labor third on first-preference votes and Albanese behind Taylor as better prime minister.",
+      "log_lr": -0.2
+     },
+     {
+      "id": "w5",
+      "name": "Some Labor MPs speak out",
+      "learned": "A few Labor MPs have publicly criticised how Albanese runs the party room, without calling for a challenge.",
+      "log_lr": -0.15
+     }
+    ]
+   },
+   {
+    "id": "B",
+    "name": "Albanese forms government after election",
+    "question": "Will Anthony Albanese be Prime Minister when the first government is sworn in after the next Australian federal election?",
+    "start": 0.495,
+    "start_says": "The prediction market “Who will win the next Australian House election?” (Australian Labor Party) stands at 49.5%. It asks nearly the same as this step, but does not assume what comes before in the chain. People traded in it during the day before we took this price.",
+    "p": 0.51499533509266,
+    "steps": [
+     {
+      "id": "m2",
+      "name": "Rival leaders' prices leave room",
+      "learned": "The prices for Taylor and Hanson becoming prime minister together leave a little more than half for everyone else.",
+      "log_lr": 0.08
+     }
+    ]
+   }
+  ]
+ },
+ "aukus-first-submarine-rotation": {
+  "question": {
+   "text": "Will the first American submarine have started its AUKUS rotation at HMAS Stirling in Western Australia by 31 December 2027?",
+   "yes_if": "YES if, by 31 December 2027, the Australian or the United States government publicly says that a US nuclear-powered attack submarine has arrived at HMAS Stirling to start its rotation under Submarine Rotational Force-West, or that this force has been established there with a submarine present. NO otherwise.",
+   "deadline": "2027-12-31",
+   "edge_cases": [
+    "A port visit or a maintenance stay that is not described as the start of the rotational force does not count",
+    "Another submarine than USS Colorado counts",
+    "A British submarine alone does not count",
+    "The boat leaves the United States in 2027 but arrives in 2028: NO"
+   ]
+  },
+  "as_of": "2026-12-22T17:30:06Z",
+  "made_at": "2026-12-23T00:02:11Z",
+  "kind": "single",
+  "q": 0.9445086615306214,
+  "because": "The three governments have committed to a 2027 start, the US Navy has named the submarine and said in December it is on track, and preparations at Stirling are advancing.",
+  "parts": [
+   {
+    "id": "A",
+    "name": "The whole question",
+    "question": "Will the first American submarine have started its AUKUS rotation at HMAS Stirling in Western Australia by 31 December 2027?",
+    "start": 0.8333333333333334,
+    "start_says": "We counted past cases twice, each time with a rule of its own. Of the 5 dated US deployments to Europe under the missile defence plan announced in 2009, 4 were in place by the planned year. Of the 5 dated submarine steps that AUKUS ministers set out in December 2023 and that have since fallen due, 5 were carried out. Together that is 9 of 10 different cases. With so few cases we start a little closer to the middle, at 83%.",
+    "p": 0.9445086615306214,
+    "steps": [
+     {
+      "id": "n1",
+      "name": "Stirling maintenance rehearsal completed",
+      "learned": "USS Colorado finished a maintenance period at Stirling, and a further demonstration is planned in 2027 to certify workers, equipment and buildings.",
+      "log_lr": 0.2
+     },
+     {
+      "id": "w1",
+      "name": "Three governments commit to 2027 start",
+      "learned": "The three defence ministers said the arrangements were complete and the rotational force would be established in 2027.",
+      "log_lr": 0.5
+     },
+     {
+      "id": "w2",
+      "name": "Navy: named submarine on track, late 2027",
+      "learned": "In early December the US Pacific submarine commander said USS Colorado remained on track to start the rotation in late 2027.",
+      "log_lr": 0.375
+     },
+     {
+      "id": "w3",
+      "name": "US support base open at Stirling",
+      "learned": "The US Navy opened a support activity at Stirling in mid-2026 and had staff working there.",
+      "log_lr": 0.15
+     }
+    ]
+   }
+  ]
+ },
+ "li-qiang-standing-committee": {
+  "question": {
+   "text": "Will Li Qiang be a member of the new Politburo Standing Committee chosen after China's 21st Communist Party Congress, by 31 December 2027?",
+   "yes_if": "YES if the first full meeting of the new Central Committee after the 21st National Congress of the Chinese Communist Party takes place by 31 December 2027 and Li Qiang is on the list of Politburo Standing Committee members that Xinhua publishes. NO if he is not on that list, or if the congress and that meeting have not taken place by 31 December 2027.",
+   "deadline": "2027-12-31",
+   "edge_cases": [
+    "He keeps the title of premier until March 2028 but is not on the new Standing Committee: NO",
+    "The congress is postponed to 2028: NO",
+    "The Standing Committee has fewer or more than seven members: only his name on the list matters"
+   ]
+  },
+  "as_of": "2026-12-22T17:30:06Z",
+  "made_at": "2026-12-23T04:59:27Z",
+  "kind": "single",
+  "q": 0.3916349300151823,
+  "because": "Li is slightly over the customary retirement age, but he is one of Xi's most relied-on aides and purges have thinned the field of replacements, so retirement is far from certain.",
+  "parts": [
+   {
+    "id": "A",
+    "name": "The whole question",
+    "question": "Will Li Qiang be a member of the new Politburo Standing Committee chosen after China's 21st Communist Party Congress, by 31 December 2027?",
+    "start": 0.17647058823529413,
+    "start_says": "We counted past cases twice, each time with a rule of its own. Of the 25 times since 1997 that a sitting Standing Committee member other than the top leader was 68 or older at a party congress, 2 ended with that person staying on, both in 1997 when the age limit applied was 70. Of the 32 times since 1992 that a sitting Standing Committee member was 68 or older at a party congress, 5 ended with that member staying on the new committee. Together that is 5 of 32 different cases. With only 32 cases we start a little closer to the middle, at 18%.",
+    "p": 0.3916349300151823,
+    "steps": [
+     {
+      "id": "m1",
+      "name": "Market gives Li some succession chance",
+      "learned": "A thinly traded market puts some chance on Li one day leading the party.",
+      "log_lr": 0.1
+     },
+     {
+      "id": "w1",
+      "name": "Xi relies on Li to run government",
+      "learned": "A Foreign Policy author calls Li one of Xi's two most indispensable aides, only slightly over the customary age limit, with a real prospect of staying.",
+      "log_lr": 0.8
+     },
+     {
+      "id": "w2",
+      "name": "A leading replacement candidate has fallen",
+      "learned": "Shanghai party chief Chen Jining, widely tipped for the next Standing Committee, was placed under investigation in November.",
+      "log_lr": 0.4
+     },
+     {
+      "id": "w3",
+      "name": "One analyst expects Li to retire",
+      "learned": "A Jamestown analyst expects Li to retire on age grounds, while noting that some doubt the rule will hold.",
+      "log_lr": -0.1
+     },
+     {
+      "id": "w4",
+      "name": "Unverified claim about Li's nephew",
+      "learned": "One outlet, relying on a single anonymous source, says Li's nephew is under investigation; nobody has confirmed it.",
+      "log_lr": -0.15
+     },
+     {
+      "id": "w5",
+      "name": "Li still working normally in December",
+      "learned": "Li chaired a government cabinet meeting on 18 December as usual.",
+      "log_lr": 0.05
+     }
+    ]
+   }
+  ]
+ },
+ "china-trade-measure-australia": {
+  "question": {
+   "text": "Will China announce a new trade measure aimed at Australian goods by 31 December 2027?",
+   "yes_if": "YES if, between 23 December 2026 and 31 December 2027, China's Ministry of Commerce, its customs administration or its tariff commission publicly announces a new anti-dumping or anti-subsidy investigation, a new tariff, or an import ban or suspension on a type of goods, and the announcement names Australia as a target, alone or among a few named countries. NO otherwise.",
+   "deadline": "2027-12-31",
+   "edge_cases": [
+    "The suspension of single companies or single meat works does not count",
+    "Quotas and safeguard duties that apply to all countries do not count",
+    "An unofficial slowdown at the border that China does not announce does not count",
+    "Extending a measure that already existed on 23 December 2026 does not count"
+   ]
+  },
+  "as_of": "2026-12-22T17:30:06Z",
+  "made_at": "2026-12-23T00:04:08Z",
+  "kind": "single",
+  "q": 0.06569338908323738,
+  "because": "China's earlier restrictions on Australia have been wound back, relations are steady, and we found no sign of a new formal measure being prepared.",
+  "parts": [
+   {
+    "id": "A",
+    "name": "The whole question",
+    "question": "Will China announce a new trade measure aimed at Australian goods by 31 December 2027?",
+    "start": 0.147442,
+    "start_says": "Of 103 past questions about geopolitics, 14% ended in Yes. With only 103 cases we start a little closer to the middle, at 15%.",
+    "p": 0.06569338908323738,
+    "steps": [
+     {
+      "id": "w1",
+      "name": "The list we read shows no new measure",
+      "learned": "China’s earlier measures against Australia were wound back by December 2024. The Wikipedia list that we read names no new one after 2020, but its last entry is from December 2024, so it says nothing about 2025 and 2026.",
+      "log_lr": -0.35
+     },
+     {
+      "id": "w2",
+      "name": "Relations are steady and trade is up",
+      "learned": "On 4 December the head of the Chinese delegation said that ties were back on a steady track. The Australian head said that a stable relationship serves both countries and that differences must be managed. Trade in goods was up 35% in January to August, says China’s foreign ministry.",
+      "log_lr": -0.6
+     },
+     {
+      "id": "w3",
+      "name": "Australia's duties unlikely to draw retaliation",
+      "learned": "Australia is moving to tax Chinese windows and doors, and an expert quoted by the ABC thought retaliation unlikely, noting China has brought far fewer such cases than Australia.",
+      "log_lr": -0.15
+     },
+     {
+      "id": "w4",
+      "name": "Darwin Port dispute could flare",
+      "learned": "Australia plans to take back a port leased to a Chinese company, which is fighting the move, and China's ambassador has warned of harm to trade.",
+      "log_lr": 0.2
+     }
+    ]
+   }
+  ]
+ }
+}

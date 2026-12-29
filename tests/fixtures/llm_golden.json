@@ -1,0 +1,297 @@
+{
+ "model": "qwen3:4b",
+ "outputs": {
+  "Will there be a Russia x Ukraine ceasefire agreement by March 15, 2027?": {
+   "parse": {
+    "kind": "by_deadline",
+    "event_text": "Russia Ukraine ceasefire agreement",
+    "entities": [],
+    "deadline": "2027-03-15",
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M1",
+      "part": 1
+     },
+     {
+      "ref": "M2",
+      "part": 2
+     },
+     {
+      "ref": "M3",
+      "part": 3
+     }
+    ],
+    "exact": "M1"
+   }
+  },
+  "Will the Israel x Iran ceasefire continue through November 20?": {
+   "parse": {
+    "kind": "by_deadline",
+    "event_text": "Israel-Iran ceasefire continues through 2026-11-20",
+    "entities": [],
+    "deadline": null,
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M1",
+      "part": 1
+     },
+     {
+      "ref": "M2",
+      "part": 1
+     },
+     {
+      "ref": "M3",
+      "part": 1
+     }
+    ],
+    "exact": "M1"
+   }
+  },
+  "Will Trump be impeached by March 31, 2027?": {
+   "parse": {
+    "kind": "by_deadline",
+    "event_text": "Trump impeachment",
+    "entities": [],
+    "deadline": "2027-03-31",
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M4",
+      "part": 1
+     },
+     {
+      "ref": "M5",
+      "part": 1
+     },
+     {
+      "ref": "M6",
+      "part": 1
+     }
+    ],
+    "exact": "M4"
+   }
+  },
+  "Will Bitcoin dip to $27,500 by December 31, 2026?": {
+   "parse": {
+    "kind": "by_deadline",
+    "event_text": "Bitcoin dips to $27,500",
+    "entities": [],
+    "deadline": "2026-12-31",
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M2",
+      "part": 1
+     },
+     {
+      "ref": "M3",
+      "part": 1
+     }
+    ],
+    "exact": "M2"
+   }
+  },
+  "Will OpenAI's valuation hit $1.35T by December 31?": {
+   "parse": {
+    "kind": "by_deadline",
+    "event_text": "OpenAI's valuation reaches $1.35T",
+    "entities": [],
+    "deadline": "2026-12-31",
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M1",
+      "part": 1
+     },
+     {
+      "ref": "M2",
+      "part": 1
+     },
+     {
+      "ref": "M3",
+      "part": 1
+     }
+    ],
+    "exact": "M1"
+   }
+  },
+  "Will gold hit $5,500 by end of December?": {
+   "parse": {
+    "kind": "by_deadline",
+    "event_text": "gold hits $5500",
+    "entities": [],
+    "deadline": "2026-12-31",
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M2",
+      "part": 1
+     },
+     {
+      "ref": "M3",
+      "part": 1
+     }
+    ],
+    "exact": "M2"
+   }
+  },
+  "Will the US enter a recession by the end of 2026?": {
+   "parse": {
+    "kind": "by_deadline",
+    "event_text": "US recession by end of 2026",
+    "entities": [],
+    "deadline": null,
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M1",
+      "part": 1
+     }
+    ],
+    "exact": "M1"
+   }
+  },
+  "Will there be no US recession by end of 2026?": {
+   "parse": {
+    "kind": "complement",
+    "event_text": "US recession by end of 2026",
+    "entities": [],
+    "deadline": null,
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M1",
+      "part": 1
+     }
+    ],
+    "exact": "M1"
+   }
+  },
+  "Will someone other than Alexandria Ocasio-Cortez and Gavin Newsom win the 2028 US Presidential Election?": {
+   "parse": {
+    "kind": "one_of",
+    "event_text": "someone other than Alexandria Ocasio-Cortez and Gavin Newsom wins 2028 US Presidential Election",
+    "entities": [],
+    "deadline": null,
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M1",
+      "part": 1
+     },
+     {
+      "ref": "M2",
+      "part": 2
+     }
+    ],
+    "exact": null
+   }
+  },
+  "Will someone other than Benjamin Netanyahu and Gadi Eizenkot be the next Prime Minister of Israel?": {
+   "parse": {
+    "kind": "one_of",
+    "event_text": "someone other than Netanyahu and Eizenkot becomes Israeli PM",
+    "entities": [],
+    "deadline": null,
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M1",
+      "part": 2
+     },
+     {
+      "ref": "M2",
+      "part": 1
+     }
+    ],
+    "exact": null
+   }
+  },
+  "Will both a Russia x Ukraine ceasefire agreement and a US recession happen by December 31, 2026?": {
+   "parse": {
+    "kind": "by_deadline",
+    "event_text": "Russia Ukraine ceasefire and US recession",
+    "entities": [],
+    "deadline": null,
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M1",
+      "part": 1
+     },
+     {
+      "ref": "M7",
+      "part": 2
+     }
+    ],
+    "exact": null
+   }
+  },
+  "Will a human land on Mars by 2030?": {
+   "parse": {
+    "kind": "by_deadline",
+    "event_text": "human lands on Mars",
+    "entities": [],
+    "deadline": "2030-01-01",
+    "threshold": null,
+    "excluded": [],
+    "parts": []
+   },
+   "label": {
+    "matches": [
+     {
+      "ref": "M1",
+      "part": 1
+     }
+    ],
+    "exact": null
+   }
+  }
+ }
+}

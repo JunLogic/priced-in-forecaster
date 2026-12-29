@@ -1,0 +1,39 @@
+{
+ "b_by_venue_stratum": {
+  "kalshi/hidden-event": 0.37575,
+  "kalshi/isolated": 0.293825,
+  "kalshi/ladder": 0.377183,
+  "kalshi/siblings": 0.38288,
+  "polymarket/hidden-event": 0.254601,
+  "polymarket/isolated": 0.163064,
+  "polymarket/ladder": 0.254768,
+  "polymarket/siblings": 0.249139
+ },
+ "by_split_venue": {
+  "train/kalshi": 3621,
+  "train/polymarket": 534,
+  "tune/kalshi": 604
+ },
+ "guards": "concat_rows + load_rows (windows, seal D-49, TRAIN/TUNE event-disjoint, D-54 events and market ids, sports D-48, duplicate task ids, no event in both venues)",
+ "implied": "E:\\priced-in-pc\\priced-in-c25\\src\\implied\\__init__.py",
+ "inputs": {
+  "kalshi": {
+   "file": "E:\\priced-in-pc\\priced-in-ddata\\runs\\distill_data\\dataset.jsonl",
+   "rows": 4225,
+   "sha256": "35dbc72bf46a2f6e35552f8191ec02d1dd78ca9173effdc81ade992935f8b0f1"
+  },
+  "polymarket": {
+   "file": "E:\\priced-in-pc\\priced-in-ddata\\runs\\distill_data\\dataset_pm.jsonl",
+   "rows": 534,
+   "sha256": "cc5ca0b02074508bcce1b790982945043f4fbd1f4fcc64bfb9b9b711ab4d5858"
+  }
+ },
+ "out": "E:\\priced-in-pc\\priced-in-c25\\runs\\qwen_c\\data\\dataset_kpm.jsonl",
+ "rows": 4759,
+ "rows_sha256": "700b891aee9e8efab2bde09bd37bc8a582aa5293eeb001809999680658bdb8f4",
+ "sha256": "700b891aee9e8efab2bde09bd37bc8a582aa5293eeb001809999680658bdb8f4",
+ "train_events": {
+  "kalshi": 1065,
+  "polymarket": 215
+ }
+}

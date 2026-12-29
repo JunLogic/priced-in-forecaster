@@ -1,0 +1,52 @@
+{
+ "verdict": "Good for seeing the main facts and arguments on both sides, not for exact odds. A second AI, which had not seen the project, found that seven of the ten hold together and three have a fault you should know about. Many starting numbers are rough, and several forecasts count one fact more than once",
+ "reviewer": "The critical reading was done by an AI assistant on 25 December 2026, after the runs, which had not seen the project before. It is not the view of a specialist",
+ "questions": {
+  "taiwan-named-exercise": {
+   "grade": "sound",
+   "note": "The case for restraint hangs together: no named drill for about a year, and quieter pressure in its place. But three of the steps describe that same quiet year in different ways, so the evidence is thinner than it looks. The planned Trump-Xi meeting is a weak sign, because it could take place after this question closes in June"
+  },
+  "south-china-sea-code": {
+   "grade": "sound",
+   "note": "The reasons fit the low number: the 2026 target was missed and the hardest disputes are still open. The starting figure is only an average of unrelated world-politics questions. The forecast also leaves out the best sign for Yes, that about 80 percent of the draft is provisionally agreed"
+  },
+  "china-growth-target-2027": {
+   "grade": "mixed",
+   "note": "The evidence is relevant and shows forecasters truly split between a lower target and an unchanged one. But the main reason reads as if a cut is the likelier outcome, while 42% means the forecast thinks a cut is slightly less likely than not. The three separate judgements ran from 23% to 64%, so treat this as close to a coin toss"
+  },
+  "central-military-commission": {
+   "grade": "mixed",
+   "note": "The key fact is right and matters: only two of the usual seven seats are filled. But three of the five steps repeat one point, that Xi Jinping has been slow to refill them, and each pushes the number down again. New commissions are normally named at a party congress, and one is due in late 2027, so empty seats today say less about the end of 2027 than the forecast suggests. The start says 19 different past cases, but nine of them are the state commission, which has almost the same members as the Party's: only about ten are really different"
+  },
+  "beef-quota-2027": {
+   "grade": "mixed",
+   "note": "A much faster start than in 2026 is well supported, because beef is already waiting to enter in January. But all four steps rest on the same trade expectation, and each pushes the number up as if it were new evidence. One of the forecast's own sources gives a range running to about June, which would be too late, so 79% looks too sure"
+  },
+  "aukus-undersea-drones": {
+   "grade": "sound",
+   "note": "The forecast weighs an official promise of deliveries from 2027 against the lack of any reported contracts, and it notes that only a clear public statement of delivery will count. The starting figure is an average of unrelated questions, so the number is a rough judgement"
+  },
+  "solomon-islands-treaty": {
+   "grade": "sound",
+   "note": "Splitting the question into approval and then entry into force makes sense, and past Pacific treaties are a fair guide. Two points are rosier than the facts: the prime minister survived September's challenge but then adjourned parliament indefinitely, and the end of the China security deal comes from media reports that Matthew Wale would not confirm. Australia's own approval process is named as an unknown but gets no step of its own"
+  },
+  "xi-takaichi-meeting": {
+   "grade": "sound",
+   "note": "The reasons fit the number: Xi Jinping held no formal meeting with Sanae Takaichi even when China hosted the November summit, and the quarrel goes on. The starting figure is shaky, because it uses past outcomes that the AI model recalled from memory and nobody checked. The last two steps are both about the same quarrel"
+  },
+  "rare-earth-controls": {
+   "grade": "sound",
+   "note": "The main argument is sensible: China has already renewed the pause once, and the trade truce is reported to run to July 2027. That leaves almost half of 2027 uncovered, and no Chinese notice extending the pause past 10 January had been seen. The two betting-market steps say little about these particular controls and mostly repeat that relations are calm"
+  },
+  "blackwell-chips-china": {
+   "grade": "sound",
+   "note": "A bill passed without opposition and Donald Trump's own words both point to No, so a very low number makes sense. The forecast is too sure that the bill will become law: it was still unsigned, and with this Congress ending in early January, wide support may not be enough to save it if it is not signed. Two of the steps are about the same bill"
+  }
+ },
+ "weakest": [
+  "The military commission: the number falls from 95% to 14% largely by counting the same slowness to fill seats three times",
+  "China’s growth target: the main reason sounds as if a lower target is the likelier outcome, but 42% says that it is slightly less likely than not. The three answers ran from 23% to 64%",
+  "The beef quota: four steps rest on one and the same expectation of the trade, so 79% looks too sure",
+  "One fact counted several times is the commonest fault here. We let another run of the same AI model mark it, and counted each repeat only a quarter or a half: the beef quota then falls from 79% to 51%, and the military commission rises from 14% to 27%. How much a repeat still counts is our own choice, not measured. No other number moves by more than about five points. Nobody knows yet which numbers are nearer to the truth, so the pages keep the first ones"
+ ]
+}

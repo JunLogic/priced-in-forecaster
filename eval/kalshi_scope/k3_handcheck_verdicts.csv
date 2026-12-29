@@ -1,0 +1,53 @@
+row,kind,sim,kalshi_event,pm_slug,situation_twin,same_question,note
+0,match,0.977,KXACQANNOUNCEEBAY-27JAN01,will-gamestop-acquire-ebay,1,1,
+1,match,0.576,KXMAXSHIPSHORMUZ-26JUL31,strait-of-hormuz-traffic-returns-to-normal-by-july-15,1,0,"same situation (Hormuz traffic), different question"
+2,match,0.706,KXMISENATE-26,michigan-senate-election-winner,1,1,
+3,match,0.519,KXAKSENGOVCOMBO-26NOV,alaska-senate-election-winner,1,0,combo vs Senate winner
+4,match,0.592,KXMAXSHIPSHORMUZ-26SEP01,strait-of-hormuz-traffic-returns-to-normal-by-september-30-20260702154339440,1,0,
+5,match,0.683,KXPRIMARYPLACE-KXGOVFLNOMR-4,republican-nominee-for-florida-governor,1,0,
+6,match,0.550,HOUSEWI3-26,nc-03-house-election-winner,0,0,different district (WI-03 vs NC-03)
+7,match,0.668,KXPRIMARYPLACE-KXGOVFLNOMR-3RD,republican-nominee-for-florida-governor,1,0,
+8,match,0.550,HOUSEWA3-26,nc-03-house-election-winner,0,0,different district (WA-03 vs NC-03)
+9,match,0.615,KXMAXSHIPSHORMUZ-26JUN30,strait-of-hormuz-traffic-returns-to-normal-by-end-of-june,1,0,
+10,match,0.622,KXYASHARCOUNT-26OCT27,israeli-legislative-election-winner,1,0,
+11,match,0.720,KXARGENTINAPRES-27,presidential-election-winner-2028,0,0,Argentina 2027 vs US 2028
+12,match,0.911,SENATEMI-26,michigan-senate-election-winner,1,1,
+13,match,0.732,KXGOVFLNOMR-26,republican-nominee-for-florida-governor,1,1,
+14,match,0.913,KXRECSSNBER-26,us-recession-by-end-of-2026,1,1,
+15,match,0.679,KXBRPRESIDENT4-BRPRES26-4,brazil-presidential-election-first-round-2nd-place,1,0,
+16,match,0.619,KXOAIANTH-40,anthropic-ipo-by,1,0,related IPO situation
+17,match,0.557,KXEMERCUTS-26,how-many-fed-rate-cuts-in-2026,1,0,emergency cuts subset of Fed cuts
+18,match,0.689,KXPAHLAVIVISITA,will-reza-pahlavi-enter-iran-by-june-30,1,1,
+19,match,0.562,KXMAKERFIELDMOV-MAKERFIELDBY27JAN01,makerfield-by-election-winner,1,0,
+20,match,0.710,KXPRIMARYPLACE-KXGOVFLNOMR-2,republican-nominee-for-florida-governor,1,0,
+21,match,0.567,KXLEAVEWALZ-27JAN01,will-tim-walz-resign-by,1,1,
+22,near,0.353,KXPOKEMON-26JULCHA,what-price-will-bitcoin-hit-in-july-2026,0,0,
+23,near,0.306,KXAAAGASDKS-26OCT28,kansas-governor-winner-2026,0,0,
+24,near,0.347,KXIBONDFIX-26NOV02,what-price-will-bitcoin-hit-in-november-2026,0,0,
+25,near,0.319,KXOPENADOPT-26OCT17,what-price-will-bitcoin-hit-in-september-2026,0,0,
+26,near,0.301,KXAAAGASDKS-26OCT14,kansas-governor-winner-2026,0,0,
+27,near,0.305,KXAAAGASDKS-26OCT21,kansas-governor-winner-2026,0,0,
+28,near,0.311,KXHIGHTATL-26MAY02,what-price-will-bitcoin-hit-in-may-2026,0,0,
+29,near,0.323,KXOPENADOPT-26OCT01,what-price-will-bitcoin-hit-in-august-2026,0,0,
+30,near,0.311,KXHIGHTATL-26MAY08,what-price-will-bitcoin-hit-in-may-2026,0,0,
+31,near,0.362,KXEXUSHOME-26SEP10,elon-musk-of-tweets-august-14-august-21,0,0,
+32,near,0.328,KXPOKEMON-26JULPIKEX,what-price-will-bitcoin-hit-in-july-2026,0,0,
+33,near,0.342,KXHIGHTATL-26MAY29,elon-musk-of-tweets-may-29-june-5,0,0,
+34,near,0.304,KXCHICKENWINGM-26SEP25,what-price-will-bitcoin-hit-in-september-2026,0,0,
+35,near,0.460,KXMAXSHIPSHORMUZ-26OCT01,strait-of-hormuz-traffic-returns-to-normal-by-november-30-20260810151158765,1,0,Hormuz traffic: missed situation twin
+36,near,0.311,KXHIGHTATL-26MAY05,what-price-will-bitcoin-hit-in-may-2026,0,0,
+37,near,0.321,KXLOWTMIA-26MAY03,what-price-will-bitcoin-hit-in-may-2026,0,0,
+38,near,0.321,KXLOWTMIA-26MAY02,what-price-will-bitcoin-hit-in-may-2026,0,0,
+39,near,0.305,KXAAAGASDKS-26OCT29,kansas-governor-winner-2026,0,0,
+40,near,0.499,KXMAXSHIPSHORMUZ-26AUG31,strait-of-hormuz-traffic-returns-to-normal-by-august-31-20260702154212320,1,0,Hormuz traffic: missed situation twin
+41,near,0.311,KXHIGHTATL-26MAY04,what-price-will-bitcoin-hit-in-may-2026,0,0,
+42,near,0.363,KXMUSKTRILLION,elon-musk-of-tweets-may-2026,0,0,
+43,near,0.320,KXLOWTDC-26MAY26,elon-musk-of-tweets-may-26-june-2,0,0,
+44,near,0.328,KXSHEINCC-26OCT07,what-price-will-bitcoin-hit-in-september-2026,0,0,
+45,near,0.373,KXBRPRESADVANCE-26OCT04,brazil-presidential-election,1,0,Brazil 2026 presidential: missed situation twin
+46,near,0.363,KXSUPERVOTEALTMAN-29SEP26,openai-ipo-closing-market-cap-above,1,0,"OpenAI IPO: related, missed"
+47,near,0.350,KXTBCRUNCHWRAP-26SEP02,elon-musk-of-tweets-august-14-august-21,0,0,
+48,near,0.305,KXAAAGASDKS-26OCT27,kansas-governor-winner-2026,0,0,
+49,near,0.321,KXLOWTMIA-26MAY09,what-price-will-bitcoin-hit-in-may-2026,0,0,
+50,near,0.393,KXCBDTHAILAND-26OCT28,fed-decision-in-october-20260617190323537,0,0,
+51,near,0.336,KXSATRADEBAL-26NOV30,what-price-will-bitcoin-hit-in-october-2026,0,0,

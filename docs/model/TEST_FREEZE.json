@@ -1,0 +1,262 @@
+{
+ "adapters": {
+  "G2": "6797d3885386595023dc0c96fbbf692a1bf3b3cabc80bd23ffa6942e15882266",
+  "G2-s1": "77fabd72abbf2efa6f38155fc4861b0fb571afceba5bf9b3612afd6fd38d5bd6",
+  "G2-s2": "74f679da0ff8b06837a6e274136512564cec31eea666b40f68f062d6d8e04d4d"
+ },
+ "beside_p1": [
+  "U3"
+ ],
+ "candidate": "G2",
+ "candidate_is_average": false,
+ "dataset": "E:\\priced-in-pc\\model_data\\snapshots\\07ecc5af",
+ "locked": "E:\\priced-in-pc\\model_data\\outcome-v1\\test_LOCKED",
+ "methods": {
+  "A": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\A.jsonl",
+     "sha256": "7b498052d54c8b15b4ab3ce7ca538e0e477e74d598e87c9f7cd864df4d1eeb91"
+    }
+   ]
+  },
+  "B0": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\B0.jsonl",
+     "sha256": "1d65f71b85332eda2526520d978ab69bb2dc3a844a0144d7f63636c33b9721f5"
+    }
+   ]
+  },
+  "B1": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\B1.jsonl",
+     "sha256": "ed99233d8bb97373cc789be2da8967133936d9598006495df8e555c465a9f9d0"
+    }
+   ]
+  },
+  "B2": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\B2.jsonl",
+     "sha256": "4132a7d996e4f7f439694c02710485960b994ac9a614c9cfb6a51daa02a11ece"
+    }
+   ]
+  },
+  "B3": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\B3.jsonl",
+     "sha256": "8c00f65d4d904575eeca3f948511158f64a26e3e1423e0d22f9a22e90b8ec33b"
+    }
+   ]
+  },
+  "B4": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\B4.jsonl",
+     "sha256": "ea134e3ba36683988829e83d31d780decd9f17833dce8330a25d96ae70fad04a"
+    }
+   ]
+  },
+  "C2": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\C2.jsonl",
+     "sha256": "6434b2e6c3e5da08578332a6d5078cb6b26231e7e147e8455b5bb8781bbe60ee"
+    }
+   ]
+  },
+  "C3": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\C3.jsonl",
+     "sha256": "4f715fbbf11831a0b9573835da6d465feb2c8f28d844a8f128bef5588230cd24"
+    }
+   ]
+  },
+  "C4": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\C4.jsonl",
+     "sha256": "a75ce62726fe93aae6a860908c594ce4fe89ecbf3c112102e78365b51995df83"
+    }
+   ]
+  },
+  "C5": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\C5.jsonl",
+     "sha256": "65a8e2b480d899891d9c67dbd2ed0e5f514afd8aa9eab4cf6e529ae1341b985d"
+    }
+   ]
+  },
+  "G1": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\G1.jsonl",
+     "sha256": "90e97860a34111a0dee34c3652ef598b5ba16d46792ace2673a85d35a83960b0"
+    }
+   ]
+  },
+  "G2": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\G2.jsonl",
+     "sha256": "d358ab7dd68a95b1a29c494a38494f912d80b9fae11a3565582eaff633c527b5"
+    },
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\G2-s1.jsonl",
+     "sha256": "c7f75ef3bcdc4c8aa33ecd39c2efa365302d859f75150b37340e1287476918d4"
+    },
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\G2-s2.jsonl",
+     "sha256": "48398767c44719028f84414079df0d16c1eb88e0591179ee7b6b1c42b735ffec"
+    }
+   ]
+  },
+  "HT": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\HT.jsonl",
+     "sha256": "d43013a39967824eea59b5bc0fd309f4058669feed082c53706c5aa48e98b1b0"
+    }
+   ]
+  },
+  "S": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\S.jsonl",
+     "sha256": "89db62309160ab9710d89f5c4396bee0e8624a066afb8b779010bd9385d0303a"
+    }
+   ]
+  },
+  "T1": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\T1.jsonl",
+     "sha256": "090aa2f87e67973d327ce38c2b2279edfbae50106d992a50e336b955d8e538fa"
+    }
+   ]
+  },
+  "T2": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\T2.jsonl",
+     "sha256": "9dd4b901df38333d229192ea5e71180a27dfa81990ca5a7a33d912094cdce1e5"
+    }
+   ]
+  },
+  "T3": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\T3.jsonl",
+     "sha256": "cfc08321f135dcb4aef60ea11680516d018cb0751281ee4fad3c7818baf64214"
+    }
+   ]
+  },
+  "T4": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\T4.jsonl",
+     "sha256": "d765417789c77ecac667110a959d510bbc4270ceccb855b6a7797a747ae3ec40"
+    }
+   ]
+  },
+  "T5": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\T5.jsonl",
+     "sha256": "840a4b4c58c146599260a204ef6938ba1a2087fc97d07c39ff3568e59d4c06d3"
+    }
+   ]
+  },
+  "T6": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\T6.jsonl",
+     "sha256": "989e6d40c2abd85082cf34e0674a0b53e72ede5681941de9d0e7bca4db955d59"
+    }
+   ]
+  },
+  "U2": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\U2.jsonl",
+     "sha256": "0de934869e98e97f2f7e2dfaca3d2de25b50fc1dda21af7fdcf8c520daea9fb4"
+    }
+   ]
+  },
+  "U3": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\U3.jsonl",
+     "sha256": "ac19e8d78f6cc05dc60e8c4091e68c0a570b0491425c573acb2b1733c7f6dabd"
+    }
+   ]
+  },
+  "U4": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\U4.jsonl",
+     "sha256": "826fa0a7cb96d1ef283273a4a31024728894e394a888686c2daa7617cee81f9b"
+    }
+   ]
+  },
+  "U5": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\U5.jsonl",
+     "sha256": "ba74ffc016c4043a6f8b4002b387f8a35bcc476ba06d3e751eeba55f30893ead"
+    }
+   ]
+  },
+  "U7": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\U7.jsonl",
+     "sha256": "e3b23f007d86262d671e8cd4c925c3090e51c06735c2ce7d9ac91547789a8e2b"
+    }
+   ]
+  },
+  "constant": {
+   "calibration": null,
+   "files": [
+    {
+     "path": "E:\\priced-in-pc\\model_data\\runs\\07ecc5af\\TEST\\constant.jsonl",
+     "sha256": "c660e9cfd8e8ca9cd39733d35cbf785d36ea9b7ed8763a0f80b15b4b989eabc2"
+    }
+   ]
+  }
+ },
+ "p1_reference": "C3",
+ "p2_reference": "B1",
+ "rows_test_sha256": "74b7a8bb6199e1c6e4b46d0dd56e54e906eeed80bb1881dcbf62b4a39e91cd25",
+ "scorer_commit": "0f0007243d1f237a2e4c7f9fb1595b58548f4583"
+}

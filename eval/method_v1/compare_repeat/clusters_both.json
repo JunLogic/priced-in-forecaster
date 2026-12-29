@@ -1,0 +1,18 @@
+{
+ "KXCHIPREVIEWLAW-26NOV-28JAN01": "chips-to-china",
+ "KXH200REVOKE-27APR01-27JAN01": "chips-to-china",
+ "KXCHIPCEILING-RAISE-28JAN01-28JAN01": "chips-to-china",
+ "KXINDIATARIFF-FOODPREP27FEB01-T39.9": "us-tariffs",
+ "KXUSKRTARIFFRAISE-28-27APR01": "us-tariffs",
+ "KXWAGESBEAT-27JAN13-T0.0": "cpi-of-december",
+ "KXUSEDCARCPI-27JAN13-T176": "cpi-of-december",
+ "KXCHINACHIPRETAL-28JAN01-27FEB01": "chips-to-china",
+ "KXTARIFFRATEPRC-27JAN01-7.5": "us-tariffs",
+ "KXCANUSDEAL-26-27JUL01": "us-tariffs",
+ "KXSAMOMINF-27JAN20-T-0.2": "south-african-data-of-20-january",
+ "KXSARETAIL-27JAN20-T-2.0": "south-african-data-of-20-january",
+ "KXCFACHICKSAND-27JAN02-T5.40": "fast-food-prices-of-december",
+ "KXWENBACONATOR-27JAN02-T8.76": "fast-food-prices-of-december",
+ "KXKNESSET-28-JAN01": "israel-next-government",
+ "KXNETANYAHUOPPANNOUNCEOUT-28JAN01-28JAN01": "israel-next-government"
+}

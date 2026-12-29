@@ -1,0 +1,14 @@
+# LF in the repo and in every working tree, on every OS. Generated files (tasks, SFT data,
+# manifests) are compared by SHA-256 across the Mac and the Windows PC, so line endings matter.
+* text=auto eol=lf
+
+# Binary: never convert.
+*.db binary
+*.pdf binary
+*.png binary
+*.zip binary
+eval/track_record/** -text
+eval/method_v1/a5/*.json -text
+eval/method_v1/compare/*.json -text
+eval/method_v1/two_readers/*.json -text
+eval/method_v1/compare_repeat/*.json -text

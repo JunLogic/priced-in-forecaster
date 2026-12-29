@@ -1,0 +1,5 @@
+{"ticker": "KXFEDDECISION-26DEC-H25", "candlesticks": [
+  {"end_period_ts": 1767225600, "yes_bid": {"close_dollars": "0.0500"}, "yes_ask": {"close_dollars": "0.0700"}, "price": {"close_dollars": "0.0600"}, "volume_fp": "100.00", "open_interest_fp": "50.00"},
+  {"end_period_ts": 1767312000, "yes_bid": {"close_dollars": "0.0600"}, "yes_ask": {"close_dollars": "0.0800"}, "price": {"close_dollars": null}, "volume_fp": "0.00"},
+  {"end_period_ts": 1767398400, "yes_bid": {"close": 6}, "yes_ask": {"close": 9}, "price": {"close": 7}, "volume": 10}
+]}

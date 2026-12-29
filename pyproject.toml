@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "implied"
+version = "0.2.1"
+description = "Market-implied inference engine: probabilities and expected values for natural-language questions from prediction-market and financial-market prices."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Arjun Kapoor" }]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "scikit-learn>=1.3",
+  "pydantic>=2.6",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "tzdata; sys_platform == 'win32'",  # zoneinfo (feeds) has no system time zone database on Windows
+]
+
+[project.optional-dependencies]
+embeddings = ["sentence-transformers>=2.2"]
+figures = ["matplotlib>=3.7"]
+dev = ["pytest>=7", "httpx>=0.27"]
+train = ["torch>=2.2", "transformers>=4.45", "trl>=0.14", "peft>=0.12", "datasets>=2.19", "accelerate>=0.30", "bitsandbytes>=0.43; sys_platform == 'linux'"]
+
+[project.scripts]
+implied = "implied.cli:main"
+news-search = "implied.news.search:news_search_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"implied.feeds" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]  # tests import the repo-root `scripts` package; bare `pytest` (CI) does not add the cwd itself
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning:fastapi.testclient", "ignore:Using `httpx`:DeprecationWarning"]
+markers = ["network: needs internet (skipped unless IMPLIED_NETWORK_TESTS=1)"]

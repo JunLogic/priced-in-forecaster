@@ -1,0 +1,306 @@
+{
+ "_source": "historical/markets/KXDANCINGWITHTHESTARS-26DEC31-GDEL/candlesticks?end_ts=1790349820&period_interval=1440&start_ts=1788365280 (first 12 candles)",
+ "candlesticks": [
+  {
+   "end_period_ts": 1788408000,
+   "open_interest": "196.15",
+   "price": {
+    "close": "0.0200",
+    "high": "0.0400",
+    "low": "0.0100",
+    "mean": "0.0225",
+    "open": "0.0100",
+    "previous": null
+   },
+   "volume": "196.15",
+   "yes_ask": {
+    "close": "0.0300",
+    "high": "1.0000",
+    "low": "0.0300",
+    "open": "1.0000"
+   },
+   "yes_bid": {
+    "close": "0.0200",
+    "high": "0.0400",
+    "low": "0.0100",
+    "open": "0.0100"
+   }
+  },
+  {
+   "end_period_ts": 1788494400,
+   "open_interest": "2867.89",
+   "price": {
+    "close": "0.0100",
+    "high": "0.0200",
+    "low": "0.0100",
+    "mean": "0.0113",
+    "open": "0.0200",
+    "previous": "0.0200"
+   },
+   "volume": "3966.11",
+   "yes_ask": {
+    "close": "0.0200",
+    "high": "0.0300",
+    "low": "0.0100",
+    "open": "0.0300"
+   },
+   "yes_bid": {
+    "close": "0.0100",
+    "high": "0.0200",
+    "low": "0.0000",
+    "open": "0.0200"
+   }
+  },
+  {
+   "end_period_ts": 1788580800,
+   "open_interest": "2867.89",
+   "price": {
+    "close": "0.0100",
+    "high": "0.0200",
+    "low": "0.0100",
+    "mean": "0.0170",
+    "open": "0.0100",
+    "previous": "0.0100"
+   },
+   "volume": "1295.29",
+   "yes_ask": {
+    "close": "0.0200",
+    "high": "0.0200",
+    "low": "0.0200",
+    "open": "0.0200"
+   },
+   "yes_bid": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "open": "0.0100"
+   }
+  },
+  {
+   "end_period_ts": 1788667200,
+   "open_interest": "2782.60",
+   "price": {
+    "close": "0.0100",
+    "high": "0.0200",
+    "low": "0.0100",
+    "mean": "0.0111",
+    "open": "0.0100",
+    "previous": "0.0100"
+   },
+   "volume": "839.71",
+   "yes_ask": {
+    "close": "0.0200",
+    "high": "0.0200",
+    "low": "0.0200",
+    "open": "0.0200"
+   },
+   "yes_bid": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "open": "0.0100"
+   }
+  },
+  {
+   "end_period_ts": 1788753600,
+   "open_interest": "2782.60",
+   "price": {
+    "close": null,
+    "high": null,
+    "low": null,
+    "mean": null,
+    "open": null,
+    "previous": "0.0100"
+   },
+   "volume": "0.00",
+   "yes_ask": {
+    "close": "0.0200",
+    "high": "0.0200",
+    "low": "0.0200",
+    "open": "0.0200"
+   },
+   "yes_bid": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "open": "0.0100"
+   }
+  },
+  {
+   "end_period_ts": 1788840000,
+   "open_interest": "5782.60",
+   "price": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "mean": "0.0100",
+    "open": "0.0100",
+    "previous": "0.0100"
+   },
+   "volume": "3000.00",
+   "yes_ask": {
+    "close": "0.0200",
+    "high": "0.0200",
+    "low": "0.0200",
+    "open": "0.0200"
+   },
+   "yes_bid": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "open": "0.0100"
+   }
+  },
+  {
+   "end_period_ts": 1788926400,
+   "open_interest": "6182.60",
+   "price": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "mean": "0.0100",
+    "open": "0.0100",
+    "previous": "0.0100"
+   },
+   "volume": "935.19",
+   "yes_ask": {
+    "close": "0.0100",
+    "high": "0.0200",
+    "low": "0.0100",
+    "open": "0.0200"
+   },
+   "yes_bid": {
+    "close": "0.0000",
+    "high": "0.0100",
+    "low": "0.0000",
+    "open": "0.0100"
+   }
+  },
+  {
+   "end_period_ts": 1789012800,
+   "open_interest": "6652.98",
+   "price": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "mean": "0.0100",
+    "open": "0.0100",
+    "previous": "0.0100"
+   },
+   "volume": "935.19",
+   "yes_ask": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "open": "0.0100"
+   },
+   "yes_bid": {
+    "close": "0.0000",
+    "high": "0.0000",
+    "low": "0.0000",
+    "open": "0.0000"
+   }
+  },
+  {
+   "end_period_ts": 1789099200,
+   "open_interest": "6652.98",
+   "price": {
+    "close": null,
+    "high": null,
+    "low": null,
+    "mean": null,
+    "open": null,
+    "previous": "0.0100"
+   },
+   "volume": "0.00",
+   "yes_ask": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "open": "0.0100"
+   },
+   "yes_bid": {
+    "close": "0.0000",
+    "high": "0.0000",
+    "low": "0.0000",
+    "open": "0.0000"
+   }
+  },
+  {
+   "end_period_ts": 1789185600,
+   "open_interest": "6668.87",
+   "price": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "mean": "0.0100",
+    "open": "0.0100",
+    "previous": "0.0100"
+   },
+   "volume": "15.89",
+   "yes_ask": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "open": "0.0100"
+   },
+   "yes_bid": {
+    "close": "0.0000",
+    "high": "0.0000",
+    "low": "0.0000",
+    "open": "0.0000"
+   }
+  },
+  {
+   "end_period_ts": 1789272000,
+   "open_interest": "6855.90",
+   "price": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "mean": "0.0100",
+    "open": "0.0100",
+    "previous": "0.0100"
+   },
+   "volume": "187.03",
+   "yes_ask": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "open": "0.0100"
+   },
+   "yes_bid": {
+    "close": "0.0000",
+    "high": "0.0000",
+    "low": "0.0000",
+    "open": "0.0000"
+   }
+  },
+  {
+   "end_period_ts": 1789358400,
+   "open_interest": "6855.90",
+   "price": {
+    "close": null,
+    "high": null,
+    "low": null,
+    "mean": null,
+    "open": null,
+    "previous": "0.0100"
+   },
+   "volume": "0.00",
+   "yes_ask": {
+    "close": "0.0100",
+    "high": "0.0100",
+    "low": "0.0100",
+    "open": "0.0100"
+   },
+   "yes_bid": {
+    "close": "0.0000",
+    "high": "0.0000",
+    "low": "0.0000",
+    "open": "0.0000"
+   }
+  }
+ ],
+ "ticker": "KXDANCINGWITHTHESTARS-26DEC31-GDEL"
+}

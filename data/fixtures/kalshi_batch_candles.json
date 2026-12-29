@@ -1,0 +1,121 @@
+{
+ "_source": "constructed in the documented GET /markets/candlesticks shape from kalshi_live_candles.json (first 5 candles) plus one empty market",
+ "markets": [
+  {
+   "market_ticker": "KXBRPRESIDENT4-BRPRES26-4-RPIM",
+   "candlesticks": [
+    {
+     "end_period_ts": 1788235200,
+     "open_interest_fp": "0.00",
+     "price": {},
+     "volume_fp": "0.00",
+     "yes_ask": {
+      "close_dollars": "0.8000",
+      "high_dollars": "0.9900",
+      "low_dollars": "0.8000",
+      "open_dollars": "0.9900"
+     },
+     "yes_bid": {
+      "close_dollars": "0.0200",
+      "high_dollars": "0.0200",
+      "low_dollars": "0.0000",
+      "open_dollars": "0.0000"
+     }
+    },
+    {
+     "end_period_ts": 1788321600,
+     "open_interest_fp": "1276.00",
+     "price": {
+      "close_dollars": "0.0300",
+      "high_dollars": "0.1000",
+      "low_dollars": "0.0300",
+      "mean_dollars": "0.0825",
+      "open_dollars": "0.1000"
+     },
+     "volume_fp": "1470.00",
+     "yes_ask": {
+      "close_dollars": "0.0200",
+      "high_dollars": "0.8000",
+      "low_dollars": "0.0200",
+      "open_dollars": "0.8000"
+     },
+     "yes_bid": {
+      "close_dollars": "0.0100",
+      "high_dollars": "0.1400",
+      "low_dollars": "0.0100",
+      "open_dollars": "0.0200"
+     }
+    },
+    {
+     "end_period_ts": 1788408000,
+     "open_interest_fp": "2470.00",
+     "price": {
+      "close_dollars": "0.0100",
+      "high_dollars": "0.0100",
+      "low_dollars": "0.0100",
+      "mean_dollars": "0.0100",
+      "open_dollars": "0.0100",
+      "previous_dollars": "0.0300"
+     },
+     "volume_fp": "2000.00",
+     "yes_ask": {
+      "close_dollars": "0.0100",
+      "high_dollars": "0.0200",
+      "low_dollars": "0.0100",
+      "open_dollars": "0.0200"
+     },
+     "yes_bid": {
+      "close_dollars": "0.0000",
+      "high_dollars": "0.0100",
+      "low_dollars": "0.0000",
+      "open_dollars": "0.0100"
+     }
+    },
+    {
+     "end_period_ts": 1788494400,
+     "open_interest_fp": "2470.00",
+     "price": {
+      "previous_dollars": "0.0100"
+     },
+     "volume_fp": "0.00",
+     "yes_ask": {
+      "close_dollars": "0.0100",
+      "high_dollars": "0.0100",
+      "low_dollars": "0.0100",
+      "open_dollars": "0.0100"
+     },
+     "yes_bid": {
+      "close_dollars": "0.0000",
+      "high_dollars": "0.0000",
+      "low_dollars": "0.0000",
+      "open_dollars": "0.0000"
+     }
+    },
+    {
+     "end_period_ts": 1788580800,
+     "open_interest_fp": "2470.00",
+     "price": {
+      "previous_dollars": "0.0100"
+     },
+     "volume_fp": "0.00",
+     "yes_ask": {
+      "close_dollars": "0.0100",
+      "high_dollars": "0.0100",
+      "low_dollars": "0.0100",
+      "open_dollars": "0.0100"
+     },
+     "yes_bid": {
+      "close_dollars": "0.0000",
+      "high_dollars": "0.0000",
+      "low_dollars": "0.0000",
+      "open_dollars": "0.0000"
+     }
+    }
+   ]
+  },
+  {
+   "market_ticker": "KXEMPTY-26-X",
+   "candlesticks": []
+  }
+ ]
+}

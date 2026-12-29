@@ -1,0 +1,152 @@
+[
+{
+"case": "Menzies 1949",
+"yes": true,
+"how": "led into the 1951 election"
+},
+{
+"case": "Menzies 1951",
+"yes": true,
+"how": "led into the 1954 election"
+},
+{
+"case": "Menzies 1954",
+"yes": true,
+"how": "led into the 1955 election"
+},
+{
+"case": "Menzies 1955",
+"yes": true,
+"how": "led into the 1958 election"
+},
+{
+"case": "Menzies 1958",
+"yes": true,
+"how": "led into the 1961 election"
+},
+{
+"case": "Menzies 1961",
+"yes": true,
+"how": "led into the 1963 election"
+},
+{
+"case": "Menzies 1963",
+"yes": false,
+"how": "retired in January 1966"
+},
+{
+"case": "Holt 1966",
+"yes": false,
+"how": "disappeared and was presumed dead in 1967"
+},
+{
+"case": "Gorton 1969",
+"yes": false,
+"how": "lost the leadership in 1971"
+},
+{
+"case": "Whitlam 1972",
+"yes": true,
+"how": "led into the 1974 election"
+},
+{
+"case": "Whitlam 1974",
+"yes": false,
+"how": "dismissed in November 1975, before the election"
+},
+{
+"case": "Fraser 1975",
+"yes": true,
+"how": "led into the 1977 election"
+},
+{
+"case": "Fraser 1977",
+"yes": true,
+"how": "led into the 1980 election"
+},
+{
+"case": "Fraser 1980",
+"yes": true,
+"how": "led into the 1983 election"
+},
+{
+"case": "Hawke 1983",
+"yes": true,
+"how": "led into the 1984 election"
+},
+{
+"case": "Hawke 1984",
+"yes": true,
+"how": "led into the 1987 election"
+},
+{
+"case": "Hawke 1987",
+"yes": true,
+"how": "led into the 1990 election"
+},
+{
+"case": "Hawke 1990",
+"yes": false,
+"how": "lost a leadership spill in 1991"
+},
+{
+"case": "Keating 1993",
+"yes": true,
+"how": "led into the 1996 election"
+},
+{
+"case": "Howard 1996",
+"yes": true,
+"how": "led into the 1998 election"
+},
+{
+"case": "Howard 1998",
+"yes": true,
+"how": "led into the 2001 election"
+},
+{
+"case": "Howard 2001",
+"yes": true,
+"how": "led into the 2004 election"
+},
+{
+"case": "Howard 2004",
+"yes": true,
+"how": "led into the 2007 election"
+},
+{
+"case": "Rudd 2007",
+"yes": false,
+"how": "replaced after a 2010 leadership spill"
+},
+{
+"case": "Gillard 2010",
+"yes": false,
+"how": "replaced after a 2013 leadership spill"
+},
+{
+"case": "Abbott 2013",
+"yes": false,
+"how": "replaced after a 2015 leadership spill"
+},
+{
+"case": "Turnbull 2016",
+"yes": false,
+"how": "replaced after the 2018 leadership spills"
+},
+{
+"case": "Morrison 2019",
+"yes": true,
+"how": "led into the 2022 election"
+},
+{
+"case": "Albanese 2022",
+"yes": true,
+"how": "led into the 2025 election"
+},
+{
+"case": "Chifley 1946",
+"yes": true,
+"how": "led Labor into the 1949 election"
+}
+]

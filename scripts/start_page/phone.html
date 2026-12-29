@@ -1,0 +1,10 @@
+<style>#over{position:fixed;inset:0;background:var(--bg);display:none;flex-direction:column;z-index:9}#over.open{display:flex}#over iframe{flex:1;border:0;width:100%;background:var(--bg)}#over button{border:0;border-bottom:1px solid var(--ink);border-radius:0;text-align:left;padding:.8em 22px;flex:none}</style>
+<div id="over" role="dialog" aria-label="Page"><button type="button">← Back to the start</button><iframe title="Page"></iframe></div><!--PAGES-->
+<script>(()=>{const over=document.getElementById('over'),fr=over.querySelector('iframe'),store={};document.querySelectorAll('script[data-name]').forEach(s=>store[s.dataset.name]=s);let y=0,last=null;
+const read=async n=>{const b=Uint8Array.from(atob(store[n].textContent),c=>c.charCodeAt(0));return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).text()};
+const show=async()=>{const n=decodeURIComponent(location.hash.slice(1));if(!store[n]){over.classList.remove('open');fr.srcdoc='';document.body.style.overflow='';scrollTo(0,y);if(last)last.focus({preventScroll:true});return}
+ if(!over.classList.contains('open')){y=scrollY;last=document.activeElement}let t;try{t=await read(n)}catch(e){t='<p style="font:18px sans-serif;padding:20px">This phone’s browser is too old to open the page. The front page still works.</p>'}
+ fr.srcdoc=t;over.classList.add('open');document.body.style.overflow='hidden';over.querySelector('button').focus()};
+addEventListener('hashchange',show);addEventListener('message',e=>{if(e.data&&store[e.data.open])location.hash=e.data.open});
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-page]');if(a){e.preventDefault();location.hash=a.dataset.page}});
+over.querySelector('button').addEventListener('click',()=>{location.hash='start'});if(location.hash)show()})()</script>

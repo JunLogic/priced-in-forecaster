@@ -1,0 +1,733 @@
+{
+ "batch": "tr-20261221",
+ "snapshot_id": "20261221T100600Z",
+ "snapshot_path": "E:\\priced-in-pc\\skill_data\\snapshots\\20261221T100600Z",
+ "as_of": "2026-12-21T10:06:00Z",
+ "seed": "track-record-20261221",
+ "window": [
+  "2026-12-24",
+  "2027-01-15"
+ ],
+ "n": 30,
+ "quotas": {
+  "economics": 7,
+  "politics": 6,
+  "geopolitics": 6,
+  "tech": 6,
+  "culture": 5
+ },
+ "drawn_per_topic": {
+  "economics": 7,
+  "politics": 6,
+  "geopolitics": 6,
+  "tech": 6,
+  "culture": 5
+ },
+ "questions": [
+  {
+   "question_id": "tr:KXTRUTHSOCIAL-26DEC26-T60",
+   "ticker": "KXTRUTHSOCIAL-26DEC26-T60",
+   "event_ticker": "KXTRUTHSOCIAL-26DEC26",
+   "series_ticker": "KXTRUTHSOCIAL",
+   "title": "Will Donald Trump make below 60 Truth Social posts the week of Dec 20, 2026?",
+   "yes_sub_title": "<60",
+   "category": "politics",
+   "topic": "politics",
+   "stratum": "thin",
+   "deadline": "2026-12-26",
+   "deadline_source": "wording:title",
+   "resolves_by": "2026-12-27",
+   "close_time": 1798383540,
+   "related": {
+    "siblings": 6,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXTRUTHSOCIAL"
+  },
+  {
+   "question_id": "tr:KXBABELMANDEBWEEKLY-26DEC27-T190",
+   "ticker": "KXBABELMANDEBWEEKLY-26DEC27-T190",
+   "event_ticker": "KXBABELMANDEBWEEKLY-26DEC27",
+   "series_ticker": "KXBABELMANDEBWEEKLY",
+   "title": "Will there be more than 190 transit calls through the Bab el-Mandeb Strait from Dec 21, 2026 to Dec 27, 2026?",
+   "yes_sub_title": "Above 190",
+   "category": "politics",
+   "topic": "geopolitics",
+   "stratum": "thin",
+   "deadline": "2026-12-27",
+   "deadline_source": "wording:title",
+   "resolves_by": "2026-12-29",
+   "close_time": 1798556400,
+   "related": {
+    "siblings": 11,
+    "series": 13,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXBABELMANDEBWEEKLY"
+  },
+  {
+   "question_id": "tr:KXSUEZWEEKLY-26DEC27-T290",
+   "ticker": "KXSUEZWEEKLY-26DEC27-T290",
+   "event_ticker": "KXSUEZWEEKLY-26DEC27",
+   "series_ticker": "KXSUEZWEEKLY",
+   "title": "Will there be more than 290 transit calls through the Suez Canal from Dec 21, 2026 to Dec 27, 2026?",
+   "yes_sub_title": "Above 290",
+   "category": "politics",
+   "topic": "geopolitics",
+   "stratum": "thin",
+   "deadline": "2026-12-27",
+   "deadline_source": "wording:title",
+   "resolves_by": "2026-12-29",
+   "close_time": 1798556400,
+   "related": {
+    "siblings": 10,
+    "series": 12,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXSUEZWEEKLY"
+  },
+  {
+   "question_id": "tr:KXAAAGASMINM-26DEC31-3.20",
+   "ticker": "KXAAAGASMINM-26DEC31-3.20",
+   "event_ticker": "KXAAAGASMINM-26DEC31",
+   "series_ticker": "KXAAAGASMINM",
+   "title": "Will average gas prices go below $3.20 by Dec 31, 2026?",
+   "yes_sub_title": "Below $3.20",
+   "category": "economics",
+   "topic": "economics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2026-12-31",
+   "close_time": 1798693140,
+   "related": {
+    "siblings": 6,
+    "series": 0,
+    "keyword_ge_0.5": 5
+   },
+   "cluster": "KXAAAGASMINM"
+  },
+  {
+   "question_id": "tr:KXCHINAAI-26DEC31-ALIB",
+   "ticker": "KXCHINAAI-26DEC31-ALIB",
+   "event_ticker": "KXCHINAAI-26DEC31",
+   "series_ticker": "KXCHINAAI",
+   "title": "Top Chinese AI company on December 31st?",
+   "yes_sub_title": "Alibaba",
+   "category": "science and technology",
+   "topic": "tech",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2026-12-31",
+   "close_time": 1798729200,
+   "related": {
+    "siblings": 5,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXCHINAAI"
+  },
+  {
+   "question_id": "tr:KXLASTEXAM-26DEC31-T70",
+   "ticker": "KXLASTEXAM-26DEC31-T70",
+   "event_ticker": "KXLASTEXAM-26DEC31",
+   "series_ticker": "KXLASTEXAM",
+   "title": "Will any LLM score at least 70% on Humanity's Last Exam before Dec 31, 2026?",
+   "yes_sub_title": "At least 70%",
+   "category": "science and technology",
+   "topic": "tech",
+   "stratum": "thin",
+   "deadline": "2026-12-30",
+   "deadline_source": "wording:title",
+   "resolves_by": "2026-12-31",
+   "close_time": 1798729200,
+   "related": {
+    "siblings": 1,
+    "series": 6,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXLASTEXAM"
+  },
+  {
+   "question_id": "tr:KXNYCBILLIONAIRES-26-120",
+   "ticker": "KXNYCBILLIONAIRES-26-120",
+   "event_ticker": "KXNYCBILLIONAIRES-26",
+   "series_ticker": "KXNYCBILLIONAIRES",
+   "title": "How many billionaires will New York City lose this year?",
+   "yes_sub_title": "At least 3",
+   "category": "economics",
+   "topic": "economics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:rules",
+   "resolves_by": "2026-12-31",
+   "close_time": 1798729200,
+   "related": {
+    "siblings": 5,
+    "series": 0,
+    "keyword_ge_0.5": 2
+   },
+   "cluster": "KXNYCBILLIONAIRES"
+  },
+  {
+   "question_id": "tr:KXAIMILLENNIUM-29-27JAN01",
+   "ticker": "KXAIMILLENNIUM-29-27JAN01",
+   "event_ticker": "KXAIMILLENNIUM-29",
+   "series_ticker": "KXAIMILLENNIUM",
+   "title": "Will any AI lab solve a Millennium Prize Problem before 2027?",
+   "yes_sub_title": "Before 2027",
+   "category": "science and technology",
+   "topic": "tech",
+   "stratum": "liquid",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 0,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXAIMILLENNIUM"
+  },
+  {
+   "question_id": "tr:KXALTASNOW-26DEC-90",
+   "ticker": "KXALTASNOW-26DEC-90",
+   "event_ticker": "KXALTASNOW-26DEC",
+   "series_ticker": "KXALTASNOW",
+   "title": "Will Alta Ski Area have above 90 inches of snowfall in December 2026?",
+   "yes_sub_title": "Above 90 inches",
+   "category": "climate and weather",
+   "topic": "culture",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXALTASNOW"
+  },
+  {
+   "question_id": "tr:KXBILLS-NIL",
+   "ticker": "KXBILLS-NIL",
+   "event_ticker": "KXBILLS",
+   "series_ticker": "KXBILLS",
+   "title": "Will legislation principally aimed at establishing a federal framework for college sports, including through NIL preemption, antitrust treatment of association rules, athlete-compensation standards, student-athlete protections, or employment-status rules become law before Jan 1, 2027?",
+   "yes_sub_title": "Protect College Sports Act",
+   "category": "politics",
+   "topic": "politics",
+   "stratum": "liquid",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798815600,
+   "related": {
+    "siblings": 20,
+    "series": 14,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXBILLS"
+  },
+  {
+   "question_id": "tr:KXCANADAUSTARIFFLOWER-27-27JAN01",
+   "ticker": "KXCANADAUSTARIFFLOWER-27-27JAN01",
+   "event_ticker": "KXCANADAUSTARIFFLOWER-27",
+   "series_ticker": "KXCANADAUSTARIFFLOWER",
+   "title": "Will the Prime Minister of Canada announce lower tariffs on U.S. goods before Jan 1, 2027?",
+   "yes_sub_title": "Before Jan 1, 2027",
+   "category": "politics",
+   "topic": "geopolitics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXCANADAUSTARIFFLOWER"
+  },
+  {
+   "question_id": "tr:KXFISAEXTEND-26JUN-27",
+   "ticker": "KXFISAEXTEND-26JUN-27",
+   "event_ticker": "KXFISAEXTEND-26MAY",
+   "series_ticker": "KXFISAEXTEND",
+   "title": "Will legislation that reauthorizes FISA Section 702 authority become law before Jan 1, 2027?",
+   "yes_sub_title": "Before Jan 1, 2027",
+   "category": "politics",
+   "topic": "politics",
+   "stratum": "liquid",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798815600,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXFISAEXTEND"
+  },
+  {
+   "question_id": "tr:KXH5N1COUNT-27JAN01-A7",
+   "ticker": "KXH5N1COUNT-27JAN01-A7",
+   "event_ticker": "KXH5N1COUNT-27JAN01",
+   "series_ticker": "KXH5N1COUNT",
+   "title": "Above 7 human H5N1 cases in the United States during 2026",
+   "yes_sub_title": "Above 7",
+   "category": "science and technology",
+   "topic": "tech",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798815540,
+   "related": {
+    "siblings": 3,
+    "series": 8,
+    "keyword_ge_0.5": 4
+   },
+   "cluster": "KXH5N1COUNT"
+  },
+  {
+   "question_id": "tr:KXHDDCVG-KCVG-01OCT26-31DEC26-T1250",
+   "ticker": "KXHDDCVG-KCVG-01OCT26-31DEC26-T1250",
+   "event_ticker": "KXHDDCVG-KCVG-01OCT26-31DEC26",
+   "series_ticker": "KXHDDCVG",
+   "title": "HDD at Cincinnati below 1,250.00?",
+   "yes_sub_title": "Below 1,250.00",
+   "category": "climate and weather",
+   "topic": "culture",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:rules",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 3,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXHDDCVG"
+  },
+  {
+   "question_id": "tr:KXHOUSECONTEMPTANY-26NOV-27JAN01",
+   "ticker": "KXHOUSECONTEMPTANY-26NOV-27JAN01",
+   "event_ticker": "KXHOUSECONTEMPTANY-26NOV",
+   "series_ticker": "KXHOUSECONTEMPTANY",
+   "title": "Will a resolution finding anyone in contempt of Congress pass the House before Jan 1, 2027?",
+   "yes_sub_title": "Before Jan 1, 2027",
+   "category": "politics",
+   "topic": "politics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXHOUSECONTEMPTANY"
+  },
+  {
+   "question_id": "tr:KXMODELHIGH-27-1550-CLAU",
+   "ticker": "KXMODELHIGH-27-1550-CLAU",
+   "event_ticker": "KXMODELHIGH-27-1550",
+   "series_ticker": "KXMODELHIGH",
+   "title": "Will Claude be the first to hit 1550 on Text Arena?",
+   "yes_sub_title": "Claude",
+   "category": "science and technology",
+   "topic": "tech",
+   "stratum": "liquid",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:rules",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798815600,
+   "related": {
+    "siblings": 3,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXMODELHIGH"
+  },
+  {
+   "question_id": "tr:KXOILRIGS-26-480",
+   "ticker": "KXOILRIGS-26-480",
+   "event_ticker": "KXOILRIGS-26",
+   "series_ticker": "KXOILRIGS",
+   "title": "How many oil rigs will the US have at the end of the year?",
+   "yes_sub_title": "At least 480",
+   "category": "economics",
+   "topic": "economics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:rules",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 4,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXOILRIGS"
+  },
+  {
+   "question_id": "tr:KXONTARIOALCOHOL-27-27JAN01",
+   "ticker": "KXONTARIOALCOHOL-27-27JAN01",
+   "event_ticker": "KXONTARIOALCOHOL-27",
+   "series_ticker": "KXONTARIOALCOHOL",
+   "title": "Will it be reported by the government of Ontario that Ontario ends its broad restrictions on U.S.-produced beverage alcohol by putting into effect a policy authorizing the LCBO to generally resume purchasing and supplying those products for ordinary commercial sale in the province before Jan 1, 2027?",
+   "yes_sub_title": "Before Jan 1, 2027",
+   "category": "politics",
+   "topic": "politics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXONTARIOALCOHOL"
+  },
+  {
+   "question_id": "tr:KXSNOWNYE-31DEC26-CLE",
+   "ticker": "KXSNOWNYE-31DEC26-CLE",
+   "event_ticker": "KXSNOWNYE-31DEC26",
+   "series_ticker": "KXSNOWNYE",
+   "title": "Will it snow in Cleveland on New Year's Eve?",
+   "yes_sub_title": "Cleveland",
+   "category": "climate and weather",
+   "topic": "culture",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:rules",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 22,
+    "series": 0,
+    "keyword_ge_0.5": 3
+   },
+   "cluster": "KXSNOWNYE"
+  },
+  {
+   "question_id": "tr:KXTARIFFSECTOR-27JAN01-CAN",
+   "ticker": "KXTARIFFSECTOR-27JAN01-CAN",
+   "event_ticker": "KXTARIFFSECTOR-27JAN01",
+   "series_ticker": "KXTARIFFSECTOR",
+   "title": "Will Trump issue any executive action on imposing tariffs specifically on Canadian aircraft, where the executive action must explicitly reference Canadian aircraft in its title, operative text, or fact sheet (not merely in an attached tariff schedule annex) during in 2026?",
+   "yes_sub_title": "Canadian aircraft",
+   "category": "politics",
+   "topic": "geopolitics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 3,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXTARIFFSECTOR"
+  },
+  {
+   "question_id": "tr:KXTRADEDEALCUBA-27-B270101",
+   "ticker": "KXTRADEDEALCUBA-27-B270101",
+   "event_ticker": "KXTRADEDEALCUBA-27",
+   "series_ticker": "KXTRADEDEALCUBA",
+   "title": "Will Trump announce a trade deal with Cuba before Jan 1, 2027?",
+   "yes_sub_title": "Before Jan 1, 2027",
+   "category": "politics",
+   "topic": "geopolitics",
+   "stratum": "liquid",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 0,
+    "series": 0,
+    "keyword_ge_0.5": 3
+   },
+   "cluster": "KXTRADEDEALCUBA"
+  },
+  {
+   "question_id": "tr:KXTRUTHAPIBLOCK-INT27",
+   "ticker": "KXTRUTHAPIBLOCK-INT27",
+   "event_ticker": "KXTRUTHAPIBLOCK-INT27",
+   "series_ticker": "KXTRUTHAPIBLOCK",
+   "title": "Will any federal or state court rule issues a preliminary or permanent injunction prohibiting Trump Media & Technology Group from providing paying customers faster access to Donald Trump's Truth Social posts than is available to the general public before Jan 1, 2027?",
+   "yes_sub_title": "Before Jan 1, 2027",
+   "category": "politics",
+   "topic": "politics",
+   "stratum": "middle",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 1,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXTRUTHAPIBLOCK"
+  },
+  {
+   "question_id": "tr:KXUKCHINAEVTARIFF-27JUL01-27JAN01",
+   "ticker": "KXUKCHINAEVTARIFF-27JUL01-27JAN01",
+   "event_ticker": "KXUKCHINAEVTARIFF-27JUL01",
+   "series_ticker": "KXUKCHINAEVTARIFF",
+   "title": "Will the UK agree to or announce an increase above 10% in the import duty on at least some new battery-electric passenger cars originating in China before Jan 1, 2027?",
+   "yes_sub_title": "Before Jan 1, 2027",
+   "category": "politics",
+   "topic": "geopolitics",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-01",
+   "close_time": 1798779540,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXUKCHINAEVTARIFF"
+  },
+  {
+   "question_id": "tr:KXLAUNCHES-27JAN-13",
+   "ticker": "KXLAUNCHES-27JAN-13",
+   "event_ticker": "KXLAUNCHES-27JAN",
+   "series_ticker": "KXLAUNCHES",
+   "title": "How many launches will all U.S.-licensed commercial operators combined have in December 2026?",
+   "yes_sub_title": "Above 13",
+   "category": "science and technology",
+   "topic": "tech",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-02",
+   "close_time": 1798902000,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXLAUNCHES"
+  },
+  {
+   "question_id": "tr:KXRAINDAYSLAX-19DEC26-05JAN27-T6",
+   "ticker": "KXRAINDAYSLAX-19DEC26-05JAN27-T6",
+   "event_ticker": "KXRAINDAYSLAX-19DEC26-05JAN27",
+   "series_ticker": "KXRAINDAYSLAX",
+   "title": "Will KLAX record at least 6 rainy days?",
+   "yes_sub_title": "6 or more days",
+   "category": "climate and weather",
+   "topic": "culture",
+   "stratum": "thin",
+   "deadline": "2027-01-05",
+   "deadline_source": "wording:rules",
+   "resolves_by": "2027-01-06",
+   "close_time": 1799222340,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXRAINDAYSLAX"
+  },
+  {
+   "question_id": "tr:KXMEAD-26DEC-A1033",
+   "ticker": "KXMEAD-26DEC-A1033",
+   "event_ticker": "KXMEAD-26DEC",
+   "series_ticker": "KXMEAD",
+   "title": "Will Lake Mead's end-of-month water elevation be above 1033 feet in Dec 2026?",
+   "yes_sub_title": "Above 1033 Ft",
+   "category": "climate and weather",
+   "topic": "culture",
+   "stratum": "thin",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-07",
+   "close_time": 1799334000,
+   "related": {
+    "siblings": 7,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXMEAD"
+  },
+  {
+   "question_id": "tr:KXEXUSHOME-27JAN12-T395000",
+   "ticker": "KXEXUSHOME-27JAN12-T395000",
+   "event_ticker": "KXEXUSHOME-27JAN12",
+   "series_ticker": "KXEXUSHOME",
+   "title": "Will Median Sales Price of Existing Homes (HOSMEDUSM052N) for December 2026 be above $395,000?",
+   "yes_sub_title": "Above $395,000",
+   "category": "economics",
+   "topic": "economics",
+   "stratum": "thin",
+   "deadline": "2027-01-12",
+   "deadline_source": "wording:ticker_release",
+   "resolves_by": "2027-01-12",
+   "close_time": 1799765940,
+   "related": {
+    "siblings": 8,
+    "series": 0,
+    "keyword_ge_0.5": 1
+   },
+   "cluster": "KXEXUSHOME"
+  },
+  {
+   "question_id": "tr:KXUSCORNYIELD-27JAN12-B181.2",
+   "ticker": "KXUSCORNYIELD-27JAN12-B181.2",
+   "event_ticker": "KXUSCORNYIELD-27JAN12",
+   "series_ticker": "KXUSCORNYIELD",
+   "title": "Will U.S. corn yield per harvested acre for the 2026/27 marketing year be below 181.2 bu/acre?",
+   "yes_sub_title": "Below 181.2 bu/acre",
+   "category": "economics",
+   "topic": "economics",
+   "stratum": "thin",
+   "deadline": "2027-01-12",
+   "deadline_source": "wording:ticker",
+   "resolves_by": "2027-01-12",
+   "close_time": 1799773140,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 4
+   },
+   "cluster": "KXUSCORNYIELD"
+  },
+  {
+   "question_id": "tr:KXECONPATH-26-OHEAT",
+   "ticker": "KXECONPATH-26-OHEAT",
+   "event_ticker": "KXECONPATH-26",
+   "series_ticker": "KXECONPATH",
+   "title": "State of the economy at the end of 2026?",
+   "yes_sub_title": "Overheating",
+   "category": "economics",
+   "topic": "economics",
+   "stratum": "liquid",
+   "deadline": "2026-12-31",
+   "deadline_source": "wording:title",
+   "resolves_by": "2027-01-13",
+   "close_time": 1799846700,
+   "related": {
+    "siblings": 2,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXECONPATH"
+  },
+  {
+   "question_id": "tr:KXGROCERYCPI-27JAN13-T2.5",
+   "ticker": "KXGROCERYCPI-27JAN13-T2.5",
+   "event_ticker": "KXGROCERYCPI-27JAN13",
+   "series_ticker": "KXGROCERYCPI",
+   "title": "Will U.S. grocery inflation for December 2026 be above 2.5%?",
+   "yes_sub_title": "Above 2.5%",
+   "category": "economics",
+   "topic": "economics",
+   "stratum": "thin",
+   "deadline": "2027-01-13",
+   "deadline_source": "wording:ticker_release",
+   "resolves_by": "2027-01-13",
+   "close_time": 1799846940,
+   "related": {
+    "siblings": 4,
+    "series": 0,
+    "keyword_ge_0.5": 0
+   },
+   "cluster": "KXGROCERYCPI"
+  }
+ ],
+ "funnel": {
+  "filter": {
+   "priced_in_scope": 42867,
+   "sports_fallback": 47,
+   "d54_excluded": 3190,
+   "out_of_band": 8232,
+   "wording_links_market_site": 0,
+   "kept": 31398,
+   "sports_reasons": {
+    "ticker": 33,
+    "keyword:mls": 1,
+    "keyword:football": 1,
+    "keyword:golf": 12
+   }
+  },
+  "eligibility": {
+   "untraded": 26880,
+   "market_derived": 1222,
+   "excluded": 1091,
+   "sealed": 0,
+   "window": 1886,
+   "already_closed": 0,
+   "no_related": 35,
+   "twin_of_excluded": 49
+  },
+  "eligible": 235,
+  "by_topic": {
+   "tech": {
+    "thin": 23,
+    "liquid": 4
+   },
+   "politics": {
+    "thin": 62,
+    "liquid": 5,
+    "middle": 6
+   },
+   "geopolitics": {
+    "thin": 50,
+    "liquid": 1
+   },
+   "economics": {
+    "thin": 67,
+    "liquid": 2
+   },
+   "culture": {
+    "thin": 15
+   }
+  }
+ },
+ "exclusions": {
+  "events": 687,
+  "series": 317,
+  "tickers": 325,
+  "sources": [
+   "method-pilot-launch:eval/method_v1/pilot/pilot_pull_1_20261212T192911Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/pilot_pull_2_20261213T010830Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/pilot_pull_3_20261217T133053Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/live/pilot_pull_1_20261220T010005Z.json",
+   "method-pilot-launch:eval/method_v1/pilot/pilot_drop_m5.json",
+   "bank:skill-bench-1",
+   "bank:skill-bench-2",
+   "demo:_superseded_d1_home_sales_before_bound_rule",
+   "demo:d1_home_sales",
+   "demo:d2_mcconnell_veto",
+   "demo:d3_christie_run",
+   "demo:d4_ai_pareto_google",
+   "demo:d5_rba_february",
+   "demo:d6_australia_russia_sanctions",
+   "demo:d7_natural_gas_4usd",
+   "demo:local_d1_home_sales",
+   "demo:local_d5_rba_february"
+  ],
+  "sha256": "34590343a0ecf9c3738fa901e70350fcb1771d5aaf5a20588a8427bd678987c6"
+ },
+ "drawn_at": "2026-12-21T10:12:58Z"
+}

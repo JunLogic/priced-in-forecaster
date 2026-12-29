@@ -1,0 +1,76 @@
+{
+ "schema": "update-sizes-v1",
+ "built": "2026-12-18T09:55:08Z",
+ "builder": "src/implied/method/signals/build_update_sizes.py",
+ "code_commit": "bea761bbe8390a05fb27cf6cb92d90d21f6aa94c",
+ "source": {
+  "kalshi.db": "552FBEE6CB1F8400A6B0D66E5150ABC504C5765191D9C835B0C832967AB65106",
+  "release_calendar.json": "DF7BCBCBBFFE4E8705299A2396E58C7E305AB19E4504E5EC08387383D020433B"
+ },
+ "funnel_markets": {
+  "markets": 58701,
+  "test_only_D54": 18925,
+  "kalshi_TUNE_split": 473,
+  "kept": 39303
+ },
+ "leak_check": {
+  "test_only_or_TUNE_events_checked": 3973,
+  "in_table": 0
+ },
+ "releases_in_calendar": 43,
+ "releases_without_a_usable_price": [],
+ "table_sha256": "55D946C53CF21F1B0CB344DCEC6EE0FAE42B2205B986B50A24C8E36A4C9BAD45",
+ "all_series": {
+  "cpi": {
+   "matched": "all series",
+   "mean_abs_move": 0.081,
+   "ci95": [
+    0.07,
+    0.095
+   ],
+   "median_release": 0.084,
+   "median_event": 0.025,
+   "n_releases": 16,
+   "n_event_releases": 3227,
+   "n_markets": 15520,
+   "other_days": {
+    "mean_abs_move": 0.077,
+    "n_event_days": 64310
+   }
+  },
+  "jobs": {
+   "matched": "all series",
+   "mean_abs_move": 0.083,
+   "ci95": [
+    0.07,
+    0.1
+   ],
+   "median_release": 0.099,
+   "median_event": 0.029,
+   "n_releases": 16,
+   "n_event_releases": 3180,
+   "n_markets": 16227,
+   "other_days": {
+    "mean_abs_move": 0.077,
+    "n_event_days": 64310
+   }
+  },
+  "fomc": {
+   "matched": "all series",
+   "mean_abs_move": 0.099,
+   "ci95": [
+    0.088,
+    0.111
+   ],
+   "median_release": 0.09,
+   "median_event": 0.024,
+   "n_releases": 11,
+   "n_event_releases": 2108,
+   "n_markets": 9420,
+   "other_days": {
+    "mean_abs_move": 0.077,
+    "n_event_days": 64310
+   }
+  }
+ }
+}
